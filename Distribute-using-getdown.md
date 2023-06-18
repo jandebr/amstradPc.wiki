@@ -40,7 +40,7 @@ To install a distribution on a client pc, follow these steps
 4. On the client pc, go into the folder and run either command (see [run modes](Run-modes))
     - `java -jar getdown.jar . default` for default mode
     - `java -jar getdown.jar . kiosk` for kiosk mode
-    - `java -jar getdown.jar . original` for original JavaCPC mode
+    - `java -jar getdown.jar . original` for original *JavaCPC* mode
     - `java -jar getdown.jar` to keep the same mode from previous run
 
 
