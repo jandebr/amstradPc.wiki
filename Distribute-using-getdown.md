@@ -37,11 +37,16 @@ To install a distribution on a client pc, follow these steps
     - `getdown.txt` as the launcher configuration
     - `javacpc.ini` as the initial *Amstrad PC* configuration
 3. On the client pc, make sure a Java Runtime Environment (JRE) is available (version 9 or higher)
-4. On the client pc, go into the folder and run either command (see [run modes](Run-modes))
-    - `java -jar getdown.jar . default` for default mode
-    - `java -jar getdown.jar . kiosk` for kiosk mode
-    - `java -jar getdown.jar . original` for original *JavaCPC* mode
-    - `java -jar getdown.jar` to keep the same mode from previous run
+4. On the client pc, go into the installation folder and run the launcher (see next section)
+
+
+
+## Run a distribution
+On the client pc, go into the installation folder and run the launcher. Use one of the [run modes](Run-modes) listed below
+- `java -jar getdown.jar . default` for default mode
+- `java -jar getdown.jar . kiosk` for kiosk mode
+- `java -jar getdown.jar . original` for original *JavaCPC* mode
+- `java -jar getdown.jar` to keep the same mode from previous run
 
 
 
@@ -51,4 +56,4 @@ To update a distribution, follow these steps
 
 1. Make the changes
 2. Create and deploy an updated `dist/amstradPc.war` by following the same steps under [create distribution](#create-a-distribution)
-3. Client pc's connected to the internet will automatically update on the next application startup
+3. Client pc's connected to the internet will automatically update on the next [application run](#run-a-distribution)
