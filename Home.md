@@ -1,1 +1,2 @@
-Welcome to the amstradPc wiki!
+Welcome to the Amstrad PC wiki
+
