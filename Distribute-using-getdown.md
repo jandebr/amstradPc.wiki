@@ -32,7 +32,7 @@ To install a distribution on a client pc, follow these steps
     ```
     appbase = https://hostname/did/
     ```
-2. On the client pc, create an empty folder and copy the following files into the folder. The files can be found in the [install](https://github.com/jandebr/amstradPc/tree/main/install) folder
+2. On the client pc, create an empty installation folder and copy the following files into the folder. The files can be found in the [install](https://github.com/jandebr/amstradPc/tree/main/install) folder
     - `getdown.jar` as the launcher jar
     - `getdown.txt` as the launcher configuration
     - `javacpc.ini` as the initial *Amstrad PC* configuration
@@ -42,7 +42,7 @@ To install a distribution on a client pc, follow these steps
 
 
 ## Run a distribution
-On the client pc, go into the installation folder and run the launcher. Use one of the [run modes](Run-modes) listed below
+On the client pc, go into the installation folder and run the launcher. Use one of the [run modes](Run-modes) as listed below
 - `java -jar getdown.jar . default` for default mode
 - `java -jar getdown.jar . kiosk` for kiosk mode
 - `java -jar getdown.jar . original` for original *JavaCPC* mode
