@@ -12,3 +12,5 @@ to be worked out...
 
 
 ## API
+
+### Customizable displays
