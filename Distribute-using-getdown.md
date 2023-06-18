@@ -2,7 +2,7 @@ You can distribute *Amstrad PC* to end user computers using [getdown](https://gi
 
 A *distribution* consists of
 
-- The compiled code and resources to run the software
+- The compiled code and resources of *Amstrad PC* to run the software
 - A managed collection of Basic source code files
 
 The advantange of a distribution is an easy installation process on end user computers and keeping it up-to-date without requiring explicit actions from end users. The only requirement is an active internet connection, although offline mode is supported once the software has been installed
@@ -32,7 +32,7 @@ To install a distribution on a client pc, follow these steps
     ```
     appbase = https://hostname/did/
     ```
-2. On the client pc, create an empty folder and copy the following files into the folder. The files can be found in the `install` folder
+2. On the client pc, create an empty folder and copy the following files into the folder. The files can be found in the [install](https://github.com/jandebr/amstradPc/tree/main/install) folder
     - `getdown.jar` as the launcher jar
     - `getdown.txt` as the launcher configuration
     - `javacpc.ini` as the initial *Amstrad PC* configuration
@@ -51,4 +51,4 @@ To update a distribution, follow these steps
 
 1. Make the changes
 2. Create and deploy an updated `dist/amstradPc.war` by following the same steps under [create distribution](#create-a-distribution)
-3. Client pcs connected to the internet will automatically update on the next application startup
+3. Client pc's connected to the internet will automatically update on the next application startup
