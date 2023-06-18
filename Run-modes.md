@@ -33,7 +33,7 @@ This run mode has full [Amstrad PC API](Features#api) support
 
 `mode=ORIGINAL`
 
-The *original* run mode starts windowed with the BASIC start prompt, much like the *default* mode. The look & feel however is as close to the original *JavaCPC*. There is no context menu but there is the full-featured menu bar from *JavaCPC*
+The *original* run mode starts windowed with the BASIC start prompt, much like the *default* mode. The look & feel however is true to the original *JavaCPC*. There is no context menu but there is the full-featured menu bar from *JavaCPC*
 
 In this run mode, only partial [Amstrad PC API](Features#api) support is available
 
