@@ -1,7 +1,5 @@
 The *Amstrad PC* application requires the `javacpc.ini` configuration file from *JavaCPC* although it can be extended
 
-Documented here are the keys (settings) that were added to support the extra [features](Features) of *Amstrad PC* and/or some original keys of interest. To remain backwards compatible with older versions of `javacpc.ini`, for instance on [client distributions](Distribute-using-getdown), the application falls back on default values that are also documented here
-
 
 ## Syntax
 
@@ -28,14 +26,49 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc-ini-write="javacpc.ini" ...
 
 ## Startup overrides
 
-One can override a setting in the startup command by setting a system property `javacpc.<key>=<value>`. For example to start the *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode) with audio muted, one could use
+One can override a configuration value in the startup command by setting a system property `javacpc.<key>=<value>`. For example to start the *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode) with audio muted, one could use
 
 ```
-java -Djavacpc.mode="KIOSK" -Djavacpc.audio="false" ...
+java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="false" ...
 ```
 
 > Note: Startup overrides also persist to the *output configuration file*, if any
 
 
 
-- list custom properties with default values
+## Settings
+
+Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini`, for instance on [client distributions](Distribute-using-getdown), the application falls back on default values here presented between parenthesis
+
+### General settings
+
+- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application, as one of: *DEFAULT*, *KIOSK*, *ORIGINAL*
+- `current_dir` (*default*) The 
+
+
+### Program browser
+
+- `program_repo.file.dir` (*default*) The 
+- `program_repo.file.dir-managed` (*default*) The 
+- `program_repo.file.dir-managed.cleanup.enable` (*default*) The 
+- `program_repo.rename.hide_seqnr` (*default*) The 
+- `program_repo.search.by_name` (*default*) The 
+- `program_repo.search.string` (*default*) The 
+- `program_repo.facet.enable` (*default*) The 
+- `program_repo.facet.facets` (*default*) The 
+
+
+### Program browser UI
+
+- `program_browser.cover_images.cache_capacity` (*default*) The 
+- `program_browser.cover_images.show` (*default*) The 
+- `program_browser.mini_info.show` (*default*) The 
+- `program_browser.theme.*` (*default*) The 
+
+
+### Basic staging settings
+
+- basic_staging.enable` (*default*) The 
+- basic_staging.delayFileOperations` (*default*) The 
+- basic_staging.minify.level` (*default*) The 
+- basic_staging.minify.printStats` (*default*) The 
