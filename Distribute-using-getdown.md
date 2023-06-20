@@ -42,7 +42,7 @@ To install a distribution on a client pc, follow these steps
 
 
 ## Run a distribution
-On the client pc, go into the installation folder and run the launcher. Use one of the [run modes](Run-modes) as listed below
+On the client pc, go into the installation folder and run the launcher with Java. Use one of the [run modes](Run-modes) as listed below
 - `java -jar getdown.jar . default` for default mode
 - `java -jar getdown.jar . kiosk` for kiosk mode
 - `java -jar getdown.jar . original` for original *JavaCPC* mode
