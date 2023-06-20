@@ -5,7 +5,7 @@ Documented here are the keys (settings) that were added to support the extra [fe
 
 ## Syntax
 
-The syntax of the `javacpc.ini` configuration file continues to follow the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html) `key = value` line format
+The syntax of the `javacpc.ini` configuration file continues to follow the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html#load-java.io.Reader-) `key = value` line format
 
 
 
