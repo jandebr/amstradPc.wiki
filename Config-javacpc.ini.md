@@ -74,7 +74,7 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 - `program_browser.cover_images.cache_capacity` (*default*) The 
 - `program_browser.cover_images.show` (*default*) The 
 - `program_browser.mini_info.show` (*default*) The 
-- `program_browser.theme.*` (*default*) The 
+- `program_browser.theme.*` A group of settings defining visual properties like colors used
 
 
 
