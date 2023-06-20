@@ -34,8 +34,8 @@ To install a distribution on a client pc, follow these steps
     ```
 2. On the client pc, create an empty installation folder and copy the following files into the folder. The files can be found in the [install](https://github.com/jandebr/amstradPc/tree/main/install) folder
     - `getdown.jar` as the launcher jar
-    - `getdown.txt` as the launcher configuration
-    - `javacpc.ini` as the initial *Amstrad PC* configuration
+    - `getdown.txt` as the above modified launcher configuration
+    - `javacpc.ini` as the initial *Amstrad PC* [configuration file](Config-javacpc.ini)
 3. On the client pc, make sure a Java Runtime Environment (JRE) is available (version 9 or higher)
 4. On the client pc, go into the installation folder and run the launcher (see next section)
 
