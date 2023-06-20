@@ -14,7 +14,7 @@ The advantange of a distribution is an easy installation process on end user com
 To create a distribution, follow these steps
 
 1. Obtain source code from [github](https://github.com/jandebr/amstradPc)
-2. Build using `ant -buildfile ant.xml -Ddistribution.appbase=https://hostname/did/ -Ddistribution.id=did -Ddistribution.programbase=distpath/to/programs -Dprogram-repo.source=/localpath/to/programs distribute`
+2. Build with Ant `ant -buildfile ant.xml -Ddistribution.appbase=https://hostname/did/ -Ddistribution.id=did -Ddistribution.programbase=distpath/to/programs -Dprogram-repo.source=/localpath/to/programs distribute`
     - *distribution.appbase* defines the URL from which the distribution can be downloaded
     - *distribution.id* is your distribution name and should match the web context root in *distribution.appbase*
     - *distribution.programbase* is the relative path of the program collection in the distribution
