@@ -40,16 +40,24 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="fa
 
 Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini`, for instance on [client distributions](Distribute-using-getdown), the application falls back on default values here presented between parenthesis
 
+> Note: Values that point to file or folder paths, can be either *absolute* or *relative* against the current user folder of the Java VM
+
+
+
 ### General settings
 
-- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application, as one of: *DEFAULT*, *KIOSK*, *ORIGINAL*
-- `current_dir` (*default*) The 
+A few general settings
+
+- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application, as one of *DEFAULT*, *KIOSK*, *ORIGINAL* (supports the same values in lowercase)
+- `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the current user folder of the Java VM
 
 
 ### Program browser
 
-- `program_repo.file.dir` (*default*) The 
-- `program_repo.file.dir-managed` (*default*) The 
+Settings related to the integrated [program browser](Features#program-browser)
+
+- `program_repo.file.dir` (*.*) The path to the root folder of the program browser. When empty or missing, defaults to the current user folder of the Java VM
+- `program_repo.file.dir-managed` (*.*) The path to the root folder of the program collection
 - `program_repo.file.dir-managed.cleanup.enable` (*default*) The 
 - `program_repo.rename.hide_seqnr` (*default*) The 
 - `program_repo.search.by_name` (*default*) The 
@@ -58,7 +66,10 @@ Documented below are the settings (keys) that were added to support the extra [f
 - `program_repo.facet.facets` (*default*) The 
 
 
+
 ### Program browser UI
+
+Settings related to the *User Interface* of the integrated [program browser](Features#program-browser)
 
 - `program_browser.cover_images.cache_capacity` (*default*) The 
 - `program_browser.cover_images.show` (*default*) The 
@@ -66,7 +77,10 @@ Documented below are the settings (keys) that were added to support the extra [f
 - `program_browser.theme.*` (*default*) The 
 
 
-### Basic staging settings
+
+### Basic staging
+
+Settings related to the [file-based IO emulation](Features#basic-file-based-io) in Basic source code programs
 
 - basic_staging.enable` (*default*) The 
 - basic_staging.delayFileOperations` (*default*) The 
