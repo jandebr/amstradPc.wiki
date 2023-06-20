@@ -18,7 +18,7 @@ To create a distribution, follow these steps
     - *distribution.appbase* defines the URL from which the distribution can be downloaded
     - *distribution.id* is your distribution name and should match the web context root in *distribution.appbase*
     - *distribution.programbase* is the relative path of the program collection in the distribution
-    - *program-repo.source* is the absolute path to the program collection to include in the distribution
+    - *program-repo.source* is the absolute path to the local program collection to include in the distribution
     - When successfully run, produces `dist/amstradPc.war`
 3. Deploy `dist/amstradPc.war` on a web server of choice
 
