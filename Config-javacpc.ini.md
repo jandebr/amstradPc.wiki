@@ -82,7 +82,7 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 
 Settings related to the [file-based IO emulation](Features#basic-file-based-io) in Basic source code programs
 
-- basic_staging.enable` (*default*) The 
-- basic_staging.delayFileOperations` (*default*) The 
-- basic_staging.minify.level` (*default*) The 
-- basic_staging.minify.printStats` (*default*) The 
+- `basic_staging.enable` (*default*) The 
+- `basic_staging.delayFileOperations` (*default*) The 
+- `basic_staging.minify.level` (*default*) The 
+- `basic_staging.minify.printStats` (*default*) The 
