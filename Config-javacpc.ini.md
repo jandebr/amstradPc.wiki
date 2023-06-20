@@ -48,7 +48,7 @@ Documented below are the settings (keys) that were added to support the extra [f
 
 A few general settings
 
-- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *ORIGINAL*. Supports the same values in lowercase as well
+- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *ORIGINAL*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 
 
