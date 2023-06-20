@@ -9,7 +9,7 @@ The syntax of the `javacpc.ini` configuration file continues to follow the Java 
 
 ## Specify the config file
 
-By default, *Amstrad PC* will look for the file `javacpc.ini` in the current folder. This can be overridden at startup by the system property `javacpc-ini-read` as follows
+By default, *Amstrad PC* will look for the file `javacpc.ini` in the current user folder of the Java VM. This can be overridden at startup by the system property `javacpc-ini-read` as follows
 ```
 java -Djavacpc-ini-read="javacpc.ini" ...
 ```
