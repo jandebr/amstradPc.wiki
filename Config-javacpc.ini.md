@@ -38,7 +38,7 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="fa
 
 ## Settings
 
-Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini`, for instance on [client distributions](Distribute-using-getdown), the application falls back on default values here presented between parenthesis
+Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance different [client distributions](Distribute-using-getdown)), the application falls back on default values here presented between parenthesis
 
 > Note: Values that point to file or folder paths, can be either *absolute* or *relative* against the current user folder of the Java VM
 
