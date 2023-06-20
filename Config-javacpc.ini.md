@@ -40,7 +40,7 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="fa
 
 Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance different [client distributions](Distribute-using-getdown)), the application falls back on default values presented below between parenthesis next to the key
 
-> Note: Values that are file or folder paths can be either *absolute* or *relative* against the *current user folder* of the Java VM
+> Note: Values that are file or folder paths can be either *absolute* or *relative*. When *relative* they are resolved against the *current user folder* of the Java VM
 
 
 
@@ -49,16 +49,16 @@ Documented below are the settings (keys) that were added to support the extra [f
 A few general settings
 
 - `mode` (*DEFAULT*) The [run mode](Run-modes) of the application, as one of *DEFAULT*, *KIOSK*, *ORIGINAL* (supports the same values in lowercase)
-- `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the current user folder of the Java VM
+- `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the current user folder
 
 
 ### Program browser
 
 Settings related to the integrated [program browser](Features#program-browser)
 
-- `program_repo.file.dir` (*.*) The path to the root folder of the program browser. When empty or missing, defaults to the current user folder of the Java VM
-- `program_repo.file.dir-managed` (*.*) The path to the root folder of the program collection
-- `program_repo.file.dir-managed.cleanup.enable` (*default*) The 
+- `program_repo.file.dir` (*.*) The path to the root folder of the program browser. When empty or missing, defaults to the current user folder
+- `program_repo.file.dir-managed` (*.*) The path to the root folder of the program collection that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
+- `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be attempted to be removed at startup. When *false* this is skipped
 - `program_repo.rename.hide_seqnr` (*default*) The 
 - `program_repo.search.by_name` (*default*) The 
 - `program_repo.search.string` (*default*) The 
