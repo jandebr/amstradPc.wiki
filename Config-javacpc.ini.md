@@ -9,7 +9,7 @@ The syntax of the `javacpc.ini` configuration file continues to follow the Java 
 
 ## Specify the config file
 
-By default, *Amstrad PC* will look for the file `javacpc.ini` in the current user folder of the Java VM. This can be overridden at startup by the system property `javacpc-ini-read` as follows
+By default, *Amstrad PC* will look for the file `javacpc.ini` in the *current user folder* of the Java VM. This can be overridden at startup by the system property `javacpc-ini-read` as follows
 ```
 java -Djavacpc-ini-read="javacpc.ini" ...
 ```
@@ -49,14 +49,14 @@ Documented below are the settings (keys) that were added to support the extra [f
 A few general settings
 
 - `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *ORIGINAL*. Supports the same values in lowercase as well
-- `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the current user folder
+- `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 
 
 ### Program browser
 
 Settings related to the integrated [program browser](Features#program-browser)
 
-- `program_repo.file.dir` (*.*) The path to the root folder of the program browser. When empty or missing, defaults to the current user folder
+- `program_repo.file.dir` (*.*) The path to the root folder of the program browser. When empty or missing, defaults to the *current user folder*
 - `program_repo.file.dir-managed` (*.*) The path to the root folder of the program collection that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
 - `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be attempted to be removed at startup. When *false* this is skipped
 - `program_repo.rename.hide_seqnr` (*default*) The 
