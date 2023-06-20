@@ -32,7 +32,7 @@ One can override a configuration value in the startup command by setting a syste
 java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="false" ...
 ```
 
-> Note: Startup overrides also persist to the *output configuration file*, if any
+> Note: Startup overrides also persist to the *output configuration file*, when defined
 
 
 
