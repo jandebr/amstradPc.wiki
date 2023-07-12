@@ -71,9 +71,9 @@ Settings related to the integrated [program browser](Features#program-browser)
 
 Settings related to the *User Interface* of the integrated [program browser](Features#program-browser)
 
-- `program_browser.cover_images.cache_capacity` (*default*) The 
-- `program_browser.cover_images.show` (*default*) The 
-- `program_browser.mini_info.show` (*default*) The 
+- `program_browser.cover_images.cache_capacity` (*10*) The maximum number of cover images to keep in memory cache
+- `program_browser.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
+- `program_browser.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
 - `program_browser.theme.*` A group of settings defining visual properties such as colors used
 
 
