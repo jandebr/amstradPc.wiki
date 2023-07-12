@@ -63,7 +63,7 @@ Settings related to the integrated [program browser](Features#program-browser)
 - `program_repo.search.by_name` (*false*) When *true*, the program browser will display only those programs whose name (partially) matches `program_repo.search.string`. When *false* no name filter is applied
 - `program_repo.search.string` (*""*) The search string used when filtering programs
 - `program_repo.facet.enable` (*false*) When *true*, the program browser will organize the programs by (nested) facets. When *false*, programs are organized as per the folder structure on the file system
-- `program_repo.facet.facets` (*""*) Comma-separated list of facets, in the order of nesting. Supported facets refer to the [program metadata](Program-metadata) and are "*author*", "*year*", "*tape*", "*blocks*" and "*color*"
+- `program_repo.facet.facets` (*""*) Comma-separated list of facets, in the order of nesting. Supported facets refer to the [program metadata](Program-metadata) and are "*author*", "*year*", "*tape*", "*blocks*" and "*color*" (type of monitor)
 
 
 
@@ -82,7 +82,7 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 
 Settings related to the [file IO emulation](Features#basic-file-io) in Basic source code programs
 
-- `basic_staging.enable` (*default*) The 
-- `basic_staging.delayFileOperations` (*default*) The 
-- `basic_staging.minify.level` (*default*) The 
-- `basic_staging.minify.printStats` (*default*) The 
+- `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
+- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more original reproduction (for example, binary loading an image block by block into the graphics memory)
+- `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
+- `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged to the console
