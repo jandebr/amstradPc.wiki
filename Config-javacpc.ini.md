@@ -14,7 +14,7 @@ By default, *Amstrad PC* will look for the file `javacpc.ini` in the *current us
 java -Djavacpc-ini-read="javacpc.ini" ...
 ```
 
-By default, any *modifications* during the application run are in-memory only and not persisted back to the file. This can be overridden by explicitely specifying an *output configuration file* via the system property `javacpc-ini-write`. Typically, this will point to the same file so that changes during one application run are persisted and carried over in the next application run
+By default, any *modifications* during the application run are in-memory only and not persisted back to the file. This can be overridden by explicitely specifying an *output configuration file* via the system property `javacpc-ini-write`. Typically, this will point to the same file so that changes during one application run are persisted and carried over to the next application run
 
 ```
 java -Djavacpc-ini-read="javacpc.ini" -Djavacpc-ini-write="javacpc.ini" ...
