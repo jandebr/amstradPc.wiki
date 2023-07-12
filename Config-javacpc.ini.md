@@ -58,8 +58,8 @@ Settings related to the integrated [program browser](Features#program-browser)
 
 - `program_repo.file.dir` (*.*) The path of the root folder of the program browser. When empty or missing, defaults to the *current user folder*
 - `program_repo.file.dir-managed` (*.*) The path of the root folder of the program collection that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
-- `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be attempted to be removed at startup. When *false* this is skipped
-- `program_repo.rename.hide_seqnr` (*default*) The 
+- `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be removed at startup. When *false* this is skipped
+- `program_repo.rename.hide_seqnr` (*true*) When *true*, program file and folder names on the file system can be prepended with a numerical sequence number, which is hidden from view in the program browser but used to control their list order. Sequence numbers should be separated from the displayed name by either a space (' '), a dot ('.') or an underscore ('_') character. When *false*, the displayed name is the literal file or folder name, ordered lexicographically
 - `program_repo.search.by_name` (*default*) The 
 - `program_repo.search.string` (*default*) The 
 - `program_repo.facet.enable` (*default*) The 
