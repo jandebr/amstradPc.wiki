@@ -7,6 +7,18 @@ to be worked out...
 
 
 
+
+## Basic file IO
+
+About staging programs
+
+(not) Supported IO instructions
+
+List of custom error codes and their possible resolutions
+
+
+
+
 ## Locomotive Basic
 
 BasicRuntime
@@ -16,13 +28,3 @@ Basic parser
 Basic compiler
 
 Basic decompiler
-
-
-
-## Basic file IO
-
-About staging programs
-
-(not) Supported IO instructions
-
-List of custom error codes and their possible resolutions
