@@ -63,7 +63,7 @@ Settings related to the integrated [program browser](Features#program-browser)
 - `program_repo.search.by_name` (*false*) When *true*, the program browser will display only those programs whose name (partially) matches `program_repo.search.string`. When *false* no name filter is applied
 - `program_repo.search.string` (*""*) The search string used when filtering programs
 - `program_repo.facet.enable` (*false*) When *true*, the program browser will organize the programs by (nested) facets. When *false*, programs are organized as per the folder structure on the file system
-- `program_repo.facet.facets` (*""*) Comma-separated list of facets, in the order of nesting. Supported facets refer to a [program's metadata](Program-metadata) and are "*author*", "*year*", "*tape*", "*blocks*" and , "*color*"
+- `program_repo.facet.facets` (*""*) Comma-separated list of facets, in the order of nesting. Supported facets refer to the [program metadata](Program-metadata) and are "*author*", "*year*", "*tape*", "*blocks*" and "*color*"
 
 
 
