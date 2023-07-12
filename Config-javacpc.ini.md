@@ -83,6 +83,6 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 Settings related to the [file IO emulation](Features#basic-file-io) in Basic source code programs
 
 - `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
-- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more original reproduction (for example, binary loading an image block by block into the graphics memory)
+- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more original reproduction (for example, binary loading a screen image block by block into the graphics memory)
 - `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
 - `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged to the console
