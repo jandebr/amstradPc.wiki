@@ -60,10 +60,10 @@ Settings related to the integrated [program browser](Features#program-browser)
 - `program_repo.file.dir-managed` (*.*) The path of the root folder of the program collection that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
 - `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be removed at startup. When *false* this is skipped
 - `program_repo.rename.hide_seqnr` (*true*) When *true*, program file and folder names on the file system can be prepended with a numerical sequence number, which is hidden from view in the program browser but used to control their list order. Sequence numbers should be separated from the displayed name by either a space (' '), a dot ('.') or an underscore ('_') character. When *false*, the displayed name is the literal file or folder name, ordered lexicographically
-- `program_repo.search.by_name` (*default*) The 
-- `program_repo.search.string` (*default*) The 
-- `program_repo.facet.enable` (*default*) The 
-- `program_repo.facet.facets` (*default*) The 
+- `program_repo.search.by_name` (*false*) When *true*, the program browser will display only those programs whose name (partially) matches `program_repo.search.string`. When *false* no name filter is applied
+- `program_repo.search.string` (*""*) The search string used when filtering programs
+- `program_repo.facet.enable` (*false*) When *true*, the program browser will organize the programs by (nested) facets. When *false*, programs are organized as per the folder structure on the file system
+- `program_repo.facet.facets` (*""*) Comma-separated list of facets, in the order of nesting. Supported facets refer to a [program's metadata](Program-metadata) and are "*author*", "*year*", "*tape*", "*blocks*" and , "*color*"
 
 
 
