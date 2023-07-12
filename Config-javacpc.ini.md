@@ -38,7 +38,7 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="fa
 
 ## Settings
 
-Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance different [client distributions](Distribute-using-getdown)), the application falls back on default values presented below between parenthesis next to the key
+Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance older [client distributions](Distribute-using-getdown)), the application falls back on default values presented below between parenthesis after the key
 
 > Note: Values that are file or folder paths can be either *absolute* or *relative*. When *relative* they are resolved against the *current user folder* of the Java VM
 
@@ -80,7 +80,7 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 
 ### Basic staging
 
-Settings related to the [file-based IO emulation](Features#basic-file-based-io) in Basic source code programs
+Settings related to the [file IO emulation](Features#basic-file-io) in Basic source code programs
 
 - `basic_staging.enable` (*default*) The 
 - `basic_staging.delayFileOperations` (*default*) The 
