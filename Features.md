@@ -7,10 +7,10 @@ to be worked out...
 
 
 
-## Basic file-based IO
+## Basic file IO
 
+About staging programs
 
+(not) Supported IO instructions
 
-## API
-
-### Customizable displays
+List of custom error codes and their possible resolutions
