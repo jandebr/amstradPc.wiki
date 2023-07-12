@@ -5,16 +5,18 @@ to be worked out...
 
 ![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
 
-By user choice, organized by nested folders or facets
+By user choice, organized into nested folders or facets
 
-As a convenience, shows leaf folders as programs when all leaf folders contain a single program file
+As a convenience, shows leaf folders as programs when leaf folders consistently contain a single program file
 
 Mastered program file takes precedence
 
 Uses the available program metadata
 
-Poster images for programs
-Poster images for folders
+Howto poster image for programs
+
+Howto poster image for folders
+
 
 
 
