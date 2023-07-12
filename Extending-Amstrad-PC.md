@@ -6,5 +6,9 @@ Example screenshot color palette
 
 
 
-## Supporting program file types
+## Program file types
 
+AmstradProgram subclassing
+Program repository subclassing
+Loader subclassing
+Runtime subclassing
