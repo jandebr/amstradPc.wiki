@@ -155,7 +155,15 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 
 |Error code|Issue|Possible resolution|
 |:---:|:---|:---|
-|7|Basic memory is full (e.g., when `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
+|7|Basic memory is full (e.g., with `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
+|32|File not found|Check for missing or incorrect file references (see [resolving filenames](#resolving-filenames))|
+|33|Failure with `CHAIN MERGE`|Check the [Java console](Features#java-console) for error details|
+|34|Failure with `RUN` or `CHAIN`|Check the [Java console](Features#java-console) for error details|
+|35|Failure with `LOAD`|Check the [Java console](Features#java-console) for error details|
+|36|Failure with `SAVE`|Check the [Java console](Features#java-console) for error details|
+|37|Failure with `OPENIN`, `[LINE] INPUT #9` or `CLOSEIN`|Check the [Java console](Features#java-console) for error details|
+|38|Failure with `CLOSEOUT`, `PRINT #9` or `CLOSEOUT`|Check the [Java console](Features#java-console) for error details|
+
 
 
 
