@@ -147,6 +147,8 @@ MERGE "filename"
 
 ## Staging errors
 
+In the *staging* process
+
 List of custom error codes and their possible resolutions
 
 
