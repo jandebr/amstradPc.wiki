@@ -27,39 +27,43 @@ All this works under the hood. An end user never gets to see the manipulated sou
 
 ## Basic IO
 
-An important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system
+An important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system using the *staging* mechanism
 
 
 ### Resolving filenames
 
-Basic programs can reference filenames via some *IO instructions*. For example
+Basic programs can reference filenames in *IO instructions*
+
+For example
 
 ```
 100 OPENOUT "!highscores"
+...
+200 RUN "!LEVEL2"
 ```
 
-The filename `highscores` then is resolved to a *file* on the native file system as follows
+The filename `highscores` then is resolved to a *file* on the *native file system* in the following order
 
-- When the [program metadata](Program-metadata)
+1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
     ```
     FILEREFS[highscores]: highscores.txt
+    FILEREFS[LEVEL2]: level2.bas DESCRIBED BY level2.amd
     ```
-
-
+2. *(fallback method)* By assuming the target file has the filename as mentioned in the source code (without the exclamation mark), relative against the location of the program file
 
 
 ### Supported IO instructions
 
+The following IO instructions are supported by *staging*
+
+
 
 ### Unsupported IO instructions
 
+The following IO instructions are not supported by *staging*
+
 SAVE
 MERGE
-
-
-
-The following IO instructions are supported in *staging* and 
-
 
 
 
