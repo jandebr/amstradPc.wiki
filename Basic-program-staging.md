@@ -37,7 +37,7 @@ Basic programs can reference filenames in *IO instructions*
 
 For example
 
-```
+```basic
 100 OPENOUT "!highscores"
 ...
 200 RUN "!LEVEL2"
@@ -45,7 +45,7 @@ For example
 
 The filename `highscores` then is resolved to a *file* on the *native file system* in the following order
 
-1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
+1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The filename can be empty to denote the "next" program on disc. The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
     ```
     FILEREFS[highscores]: highscores.txt
     FILEREFS[LEVEL2]: level2.bas DESCRIBED BY level2.amd
@@ -58,21 +58,21 @@ The filename `highscores` then is resolved to a *file* on the *native file syste
 The following IO instructions are supported by *staging*
 
 #### Binary files
-```
-SAVE "filename",B,startAddress,lengthInBytes
+```basic
+SAVE "filename", B, startAddress, lengthInBytes
 ```
 
-```
-LOAD "filename",startAddress
+```basic
+LOAD "filename", startAddress
 ```
 
 
 #### Text files
-```
+```basic
 OPENOUT "filename"
 ```
 
-```
+```basic
 PRINT #9, "Hi"
 PRINT #9, 123
 PRINT #9, A$
@@ -82,15 +82,15 @@ PRINT #9, A$, A%, A!
 PRINT #9, A$(1), A%(I%,J%), "Hi", 123
 ```
 
-```
+```basic
 CLOSEOUT
 ```
 
-```
+```basic
 OPENIN "filename"
 ```
 
-```
+```basic
 LINE INPUT #9, A$
 LINE INPUT #9, A%
 LINE INPUT #9, A!
@@ -98,19 +98,37 @@ LINE INPUT #9, A$, A%, A!
 LINE INPUT #9, A$(1), A%(I%,J%)
 ```
 
-```
+```basic
 REM "INPUT" and "LINE INPUT" are treated equivalently
 INPUT #9, A$
 ```
 
-```
+```basic
 EOF
 ```
 
-```
+```basic
 CLOSEIN
 ```
 
+
+#### Program files
+```basic
+RUN "filename"
+```
+
+```basic
+CHAIN "filename"
+CHAIN "filename", lineNumber
+```
+
+```basic
+CHAIN MERGE "filename"
+CHAIN MERGE "filename", resumeLineNumber
+CHAIN MERGE "filename", resumeLineNumber, DELETE lineNumberFrom[-lineNumberTo]
+```
+
+> Beware that in the *staging* implementation, `CHAIN MERGE` renumbers the referenced program such that it always comes at the end of the merged program
 
 
 ### Unsupported IO instructions
