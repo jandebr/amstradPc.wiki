@@ -1,5 +1,11 @@
 to be worked out...
 
+## Menu actions
+
+
+
+
+
 ## Customizable displays
 
 Example screenshot color palette
