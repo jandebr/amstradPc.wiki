@@ -156,7 +156,7 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 |Error code|Issue|Possible resolution|
 |:---:|:---|:---|
 |7|Basic memory is full (e.g., with `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
-|32|File not found|Check for missing or incorrect file references (see [resolving filenames](#resolving-filenames))|
+|32|File not found|Check for missing or incorrect file references, see [resolving filenames](#resolving-filenames)|
 |33|Failure with `CHAIN MERGE`|Check the [Java console](Features#java-console) for error details|
 |34|Failure with `RUN` or `CHAIN`|Check the [Java console](Features#java-console) for error details|
 |35|Failure with `LOAD`|Check the [Java console](Features#java-console) for error details|
@@ -169,9 +169,14 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 
 ## Disabling staging
 
-- Load
+*Staging* can be disabled in several ways
 
-- Per program setting
+- The `load` menu option in the [program browser](Features#program-browser) always loads the original source code
+    > Beware that when the program is `RUN` from the Basic prompt, there is no *staging* and hence any IO instructions will likely fail
 
-- Global setting
-See [javacpc.ini settings](Config-javacpc.ini#basic-program-staging)
+- By including the `NO-STAGE` flag in the [program metadata](Program-metadata)
+    ```
+    FLAGS: NO-STAGE
+    ```
+
+- By setting `basic_staging.enable` to *false* in [javacpc.ini](Config-javacpc.ini#basic-program-staging). This is a global setting that disables *staging* for all programs
