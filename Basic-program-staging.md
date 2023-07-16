@@ -40,7 +40,7 @@ For example
 ```basic
 100 OPENOUT "!highscores"
 ...
-200 RUN "!LEVEL2"
+200 RUN "!"
 ```
 
 The filename `highscores` then is resolved to a *file* on the *native file system* in the following order
@@ -48,7 +48,7 @@ The filename `highscores` then is resolved to a *file* on the *native file syste
 1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The filename can be empty to denote the "next" program on disc. The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
     ```
     FILEREFS[highscores]: highscores.txt
-    FILEREFS[LEVEL2]: level2.bas DESCRIBED BY level2.amd
+    FILEREFS[]: level2.bas DESCRIBED BY level2.amd
     ```
 2. *(fallback method)* By assuming the target file has the filename as mentioned in the source code (without the exclamation mark), relative against the location of the program file
 
