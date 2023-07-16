@@ -16,12 +16,12 @@ For this reason, it only works on Locomotive Basic 1.0 source code programs (`.b
 
 A starting point for the implementation of the mechanism is the Java class [StagedBasicProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/staged/StagedBasicProgramLoader.java). The implementation is based on a communication between the Java runtime and the Basic runtime using [memory traps](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemoryTrap.java) (involving `POKE` and `PEEK`) and direct access to [Basic variables](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicVariableSpace.java)
 
-Staging extends to other programs via `CHAIN MERGE`, `CHAIN` or `RUN` instructions
+Staging extends to other programs over `CHAIN MERGE`, `CHAIN` or `RUN` instructions
 
 All this works under the hood. An end user never gets to see the manipulated source code. This is realized by
 
 - Disabling `save` menu actions while the program is run
-- Automatically loading the original source code as soon as the program ends (including `Break` interrupt by the user)
+- Automatically restoring the original source code when the program ends (including `Break` interrupts by the user and errors)
 
 
 
