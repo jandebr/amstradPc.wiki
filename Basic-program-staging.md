@@ -15,8 +15,10 @@ When a Basic program is `run` from the [program browser](Features#program-browse
 For this reason, it only works on `.bas` Locomotive Basic 1.0 source code programs  (or `.bin` binary code programs)
 
 > A starting point for the implementation of the mechanism is the Java class (StagedBasicProgramLoader)[https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/staged/StagedBasicProgramLoader.java]
+
 > The implementation is based on a communication between Java runtime and Basic runtime using [memory traps](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemoryTrap.java) and direct Basic [variable access](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicVariableSpace.java)
-> Staging is carried over to chain-merged programs
+
+> Staging is carried over to chain-merged programs, making it quite sophisticated
 
 
 
