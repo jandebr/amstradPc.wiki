@@ -25,6 +25,7 @@ All this works under the hood. An end user never gets to see the manipulated sou
 
 
 
+
 ## Basic IO
 
 An important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system using the *staging* mechanism
@@ -56,14 +57,79 @@ The filename `highscores` then is resolved to a *file* on the *native file syste
 
 The following IO instructions are supported by *staging*
 
+#### Binary files
+```
+SAVE "filename",B,startAddress,lengthInBytes
+```
+
+```
+LOAD "filename",startAddress
+```
+
+
+#### Text files
+```
+OPENOUT "filename"
+```
+
+```
+PRINT #9, "Hi"
+PRINT #9, 123
+PRINT #9, A$
+PRINT #9, A%
+PRINT #9, A!
+PRINT #9, A$, A%, A!
+PRINT #9, A$(1), A%(I%,J%), "Hi", 123
+```
+
+```
+CLOSEOUT
+```
+
+```
+OPENIN "filename"
+```
+
+```
+LINE INPUT #9, A$
+LINE INPUT #9, A%
+LINE INPUT #9, A!
+LINE INPUT #9, A$, A%, A!
+LINE INPUT #9, A$(1), A%(I%,J%)
+```
+
+```
+REM "INPUT" and "LINE INPUT" are treated equivalently
+INPUT #9, A$
+```
+
+```
+EOF
+```
+
+```
+CLOSEIN
+```
+
 
 
 ### Unsupported IO instructions
 
 The following IO instructions are not supported by *staging*
 
-SAVE
+SAVE ,A
+
+SAVE ,P
+
 MERGE
+
+
+
+
+## Staging errors
+
+List of custom error codes and their possible resolutions
+
 
 
 
@@ -77,9 +143,3 @@ MERGE
 
 
 See [javacpc.ini settings](Config-javacpc.ini#basic-program-staging)
-
-
-
-(not) Supported IO instructions
-
-List of custom error codes and their possible resolutions
