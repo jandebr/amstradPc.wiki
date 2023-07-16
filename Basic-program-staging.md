@@ -3,8 +3,8 @@ When a Basic program is `run` from the [program browser](Features#program-browse
 *Staging* allows for a more seamless program run experience
 
 - When a program ends, instead of entering the Basic prompt, one returns to the program browser
-    > One can still go back to the Basic prompt using the `Return` menu option, except in [kiosk mode](Run-modes#kiosk-mode) where this option is not available
-- When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setup are needed
+    > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [kiosk mode](Run-modes#kiosk-mode) where this option is not available
+- When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setups are needed
 
 
 
