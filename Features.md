@@ -24,9 +24,7 @@ Howto poster image for folders
 
 
 
-## Basic file IO
-
-About [staging programs](Basic-program-staging)
+## Java console
 
 
 
@@ -40,3 +38,10 @@ Basic parser
 Basic compiler
 
 Basic decompiler
+
+
+
+
+## Basic file IO
+
+About [staging programs](Basic-program-staging)
