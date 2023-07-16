@@ -26,11 +26,7 @@ Howto poster image for folders
 
 ## Basic file IO
 
-About staging programs
-
-(not) Supported IO instructions
-
-List of custom error codes and their possible resolutions
+About [staging programs](Basic-program-staging)
 
 
 
