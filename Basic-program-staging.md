@@ -153,7 +153,7 @@ PRINT ERR
 
 The table below lists the (custom) error codes from *staged* IO instructions and what resolutions are possible
 
-|Error code|Issue|Possible resolution|
+|Error code|Error description|Resolution|
 |:---:|:---|:---|
 |7|Basic memory is full (e.g., with `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
 |32|File not found|Check for missing or incorrect file references, see [resolving filenames](#resolving-filenames)|
