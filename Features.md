@@ -5,6 +5,10 @@ to be worked out...
 
 ![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
 
+Keyboard navigation
+
+Home button
+
 By user choice, organized into nested folders or facets
 
 As a convenience, shows leaf folders as programs when leaf folders consistently contain a single program file
