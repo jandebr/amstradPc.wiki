@@ -67,7 +67,7 @@ LOAD "filename", startAddress
 ```
 
 
-#### Text files
+#### Ascii files
 ```basic
 OPENOUT "filename"
 ```
