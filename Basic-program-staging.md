@@ -143,14 +143,19 @@ MERGE "filename"
 ```
 
 
+### IO errors
 
+When a *staged* program is run, IO instructions may run into error. The program then ends and the error code is available via the Basic `ERR` keyword
 
-## Staging errors
+```basic
+PRINT ERR
+```
 
-In the *staging* process
+The table below lists the (custom) error codes from *staged* IO instructions and what resolutions are possible
 
-List of custom error codes and their possible resolutions
-
+|Error code|Issue|Possible resolution|
+|:---:|:---|:---|
+|7|Basic memory is full (e.g., when `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
 
 
 
@@ -161,6 +166,4 @@ List of custom error codes and their possible resolutions
 - Per program setting
 
 - Global setting
-
-
 See [javacpc.ini settings](Config-javacpc.ini#basic-program-staging)
