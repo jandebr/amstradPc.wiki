@@ -91,16 +91,11 @@ OPENIN "filename"
 ```
 
 ```basic
-LINE INPUT #9, A$
-LINE INPUT #9, A%
-LINE INPUT #9, A!
-LINE INPUT #9, A$, A%, A!
-LINE INPUT #9, A$(1), A%(I%,J%)
-```
-
-```basic
-REM "INPUT" and "LINE INPUT" are treated equivalently
-INPUT #9, A$
+[LINE] INPUT #9, A$
+[LINE] INPUT #9, A%
+[LINE] INPUT #9, A!
+[LINE] INPUT #9, A$, A%, A!
+[LINE] INPUT #9, A$(1), A%(I%,J%)
 ```
 
 ```basic
@@ -133,13 +128,19 @@ CHAIN MERGE "filename", resumeLineNumber, DELETE lineNumberFrom[-lineNumberTo]
 
 ### Unsupported IO instructions
 
-The following IO instructions are not supported by *staging*
+The following IO instructions are currently not supported by *staging*
 
-SAVE ,A
+```basic
+SAVE "filename", A
+```
 
-SAVE ,P
+```basic
+SAVE "filename", P
+```
 
-MERGE
+```basic
+MERGE "filename"
+```
 
 
 
