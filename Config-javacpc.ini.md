@@ -78,9 +78,9 @@ Settings related to the *User Interface* of the integrated [program browser](Fea
 
 
 
-### Basic staging
+### Basic program staging
 
-Settings related to the [file IO emulation](Features#basic-file-io) in Basic source code programs
+Settings related to the [staging](Basic-program-staging) of Basic source code programs
 
 - `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
 - `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more original reproduction (for example, binary loading a screen image block by block into the graphics memory)
