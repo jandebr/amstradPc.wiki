@@ -61,6 +61,10 @@ FILEREFS[highscores]: highscores.txt
 FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
 ```
 
+For illustration, a visual representation of (parts of) this file in the [program browser](Features#program-browser)
+![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-metadata.png)
+
+
 
 
 ## List of metadata
@@ -68,7 +72,7 @@ FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
 All metadata is informational and optional except for any `FILEREFS` when needed to support [Basic IO](Basic-program-staging#basic-io) instructions
 
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
-- `NAME` The original name of the program used for display. May be different than the filename, for example as the filesystem may not allow certain characters in filenames
+- `NAME` The original name of the program used for display. May be different than the filename, for example as the file system may not allow certain characters in filenames
 
 
 
@@ -86,5 +90,3 @@ In the [program browser](Features#program-browser) this information can be acces
 When a program is run, pressing "F1" pauses the game and opens up the same `Info` panel, where for example the controls are listed
 
 ![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
-
-![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-metadata.png)
