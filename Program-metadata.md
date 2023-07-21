@@ -65,7 +65,7 @@ FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
 
 ## List of metadata
 
-All metadata is informational and optional except for any `FILEREFS` that are needed to support [Basic IO](Basic-program-staging#basic-io) instructions
+All metadata is informational and optional except for any `FILEREFS` when needed to support [Basic IO](Basic-program-staging#basic-io) instructions
 
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
 - `NAME` The original name of the program used for display. May be different than the filename, for example as the filesystem may not allow certain characters in filenames
