@@ -21,7 +21,7 @@ This run mode has full [Amstrad PC API](Features#api) support
 
 `mode=KIOSK`
 
-The *kiosk* run mode exclusively operates in fullscreen and starts in the [program browser](Features#program-browser). It is meant to run programs and play games, not to create or edit programs. Because it operates in fullscreen, there is no menu bar but a context menu that can be invoked either by right mouse click or by pressing "F2"
+The *kiosk* run mode exclusively operates in fullscreen and starts in the [program browser](Features#program-browser). It is meant to run programs and play games, not to create or edit programs. Because it operates in fullscreen, there is no menu bar but a context menu that can be invoked either by right mouse click or by pressing `F2`
 
 This run mode has full [Amstrad PC API](Features#api) support
 
