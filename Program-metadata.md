@@ -90,9 +90,9 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 - `TAPE` The tape on which the program used to be saved
 - `BLOCKS` The number of blocks when saved to tape
 - `MONITOR` The preferred monitor type to run the program in. Possible values are
-    - `COLOR` for a color monitor (CTM644)
-    - `GREEN` for a green monitor (GT65)
-    - `GRAY` for a gray monitor
+    - "*COLOR*" for a color monitor (CTM644)
+    - "*GREEN*" for a green monitor (GT65)
+    - "*GRAY*" for a gray monitor
 - `DESCRIPTION` A description of the program
 - `AUTHORING` Any information about the program that goes separate from its description
 - `CONTROLS` Any user controls (indexed) with the following properties
@@ -103,14 +103,14 @@ All metadata is informational and optional, except the `FILEREFS` may be require
     - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
     - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-- `FILEREFS` Maps a source filename as mentioned in the program's code to a target filename on the native file system. The target filename (as well as its own metadata file) must be relative to the location of the metadata file. Some example variations
-    - `FILEREFS[source$]: target`
-    - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd`
-    - `FILEREFS[]: target`
-    - `FILEREFS[]: target.bas DESCRIBED BY target.amd`
-- `FLAGS` A comma-separated list of flags. Possible values are
-    - `NO-LAUNCH` to disable `load` or `run` menu options in the [program browser](Features#program-browser) (e.g., when the code is still being worked on)
-    - `NO-STAGE` to disable [staging](Basic-program-staging) for this program
+- `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) must be relative to the location of the metadata file. Some example variations
+    - `FILEREFS[source$]: target` to support for example `OPENOUT "source$"`
+    - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source$"`
+    - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
+    - `FILEREFS[]: target.bas` to support for example `CHAIN MERGE ""`
+- `FLAGS` A comma-separated list of flags. The following flags are supported
+    - "*NO-LAUNCH*" to disable `load` or `run` menu options in the [program browser](Features#program-browser) (e.g., when the code is still being worked on)
+    - "*NO-STAGE*" to disable [staging](Basic-program-staging) for this program
 
 
 
@@ -119,10 +119,10 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 
 The *program metadata* is used on several places in the *Amstrad PC*
 
-- Most noticeably in the [program browser](Features#program-browser) following the menu options `Info`, `Images` and `File refs` for a program
+- Most noticeably in the [program browser](Features#program-browser) for the menu options `Info`, `Images` and `File refs`
 - When a program is run, pressing "F1" pauses the game and opens up an information panel where for example the controls are listed
 - When a program is [staged](Basic-program-staging) for running, the `FILEREFS` are used to support any [Basic IO](Basic-program-staging#basic-io) instructions in the program's code
 
-Example *Info panel* in the *program browser*
+Example *Info panel* in the program browser
 
 ![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
