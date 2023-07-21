@@ -1,6 +1,6 @@
 When a Basic program is `run` from the [program browser](Features#program-browser), it is *staged* by default (see [disabling staging](#disabling-staging) below)
 
-*Staging* allows for a more seamless program run experience
+*Staging* allows for a more seamless experience
 
 - When a program ends, instead of entering the Basic prompt, one returns to the program browser
     > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [kiosk mode](Run-modes#kiosk-mode) where this option is not available
