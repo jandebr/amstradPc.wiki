@@ -1,6 +1,6 @@
 An *Amstrad program* can be described and documented by a companion file called *Amstrad metadata* file
 
-The location and name of the file is as follows
+The location and name of the metadata file is as follows
 
 - If every program has its own folder, the filename can be chosen but must end with `.amd`
 - If multiple programs are in one folder, the filename must equal the program's filename but end with `.amd`. For example, for a program `pac-man.bas`, the corresponding metadata file is `pac-man.amd`
