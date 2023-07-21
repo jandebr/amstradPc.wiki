@@ -1,6 +1,20 @@
-Example contents of an `INFO.amd` file
+An *Amstrad program* can be described and documented via a companion file called `Amstrad MetaData` file (`.amd`)
 
-|
+The location and name of the file is as follows
+
+- If every program has its own folder, the filename can be chosen but must end with `.amd`
+- If multiple programs are in one folder, the filename must equal the program's filename but end with `.amd`. For example, for a program `pac-man.bas`, the corresponding metadata file is `pac-man.amd`
+
+The file is a plain text file that follows the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html#load-java.io.Reader-) `key: value` line format
+
+
+
+## Example metadata file
+
+Below is the example contents of a metadata file named `pac-man.amd`
+
+An explanation of the metadata is given [below](#list-of-metadata)
+
 ```
 TYPE: LOCOMOTIVE BASIC PROGRAM
 NAME: < PAC-MAN >
@@ -10,7 +24,7 @@ TAPE: TDK-1 (A)
 BLOCKS: 6
 MONITOR: GREEN
 DESCRIPTION: The legendary PAC-MAN game\nEarn points by eating. Be the quickest to reach 2000 points
-AUTHORING: Original game
+AUTHORING: Original game\nFeatures a single maze\nContains some minor bugs
 CONTROLS[1]HEADING: Main menu
 CONTROLS[1]KEY: \u00F1 (numpad 2)
 CONTROLS[1]DESCRIPTION: Next option
@@ -44,11 +58,32 @@ IMAGES[3]FILEREF: screenshot3.png
 IMAGES[3]CAPTION: Maze
 COVERIMAGE: cover.png
 FILEREFS[highscores]: highscores.txt
-FILEREFS[maze2]: pac-man-maze2.bas DESCRIBED BY pac-man-maze2.amd
+FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
 ```
-|second|
 
-When rendered in the [program browser](Features#program-browser), it looks like this
+
+
+## List of metadata
+
+All metadata is informational and optional except for any `FILEREFS` that are needed to support [Basic IO](Basic-program-staging#basic-io) instructions
+
+- `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
+- `NAME` The original name of the program used for display. May be different than the filename, for example as the filesystem may not allow certain characters in filenames
+
+
+
+
+## Usages
+
+The metadata information is used on several places in the *Amstrad PC*
+
+In the [program browser](Features#program-browser) this information can be accessed
+
+- Under the `Info` menu option
+- Under the `Images` menu option
+- Under the `File refs` menu option
+
+When a program is run, pressing "F1" pauses the game and opens up the same `Info` panel, where for example the controls are listed
 
 ![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
 
