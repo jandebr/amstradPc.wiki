@@ -88,19 +88,21 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 - `AUTHOR` The author(s) of the program
 - `YEAR` The year in which the program was made
 - `TAPE` The tape on which the program used to be saved
-- `BLOCKS` The number of blocks when saved on tape
+- `BLOCKS` The number of blocks when saved to tape
 - `MONITOR` The preferred monitor type to run the program in. Possible values are
     - `COLOR` for a color monitor (CTM644)
     - `GREEN` for a green monitor (GT65)
     - `GRAY` for a gray monitor
 - `DESCRIPTION` A description of the program
 - `AUTHORING` Any information about the program that goes separate from its description
-- `CONTROLS[i%]HEADING` Starts grouping the following user controls under this heading
-- `CONTROLS[i%]KEY` A user control e.g., keypress or joystick command
-- `CONTROLS[i%]DESCRIPTION` Explains what the user control is for
-- `IMAGES[i%]FILEREF` References an image file for the program, for example a screenshot. The filename must be relative to the location of the metadata file
-- `IMAGES[i%]CAPTION` A short caption for the image
-- `COVERIMAGE` References a cover image for the program. The filename must be relative to the location of the metadata file
+- `CONTROLS` Any user controls (indexed) with the following properties
+    - `CONTROLS[i%]HEADING` Starts grouping the next user controls in the file under this heading
+    - `CONTROLS[i%]KEY` A user control e.g., keypress or joystick command
+    - `CONTROLS[i%]DESCRIPTION` Explains what the user control is for
+- `IMAGES` Any program images, for example screenshots (indexed) with the following properties
+    - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are `png` and `jpg`
+    - `IMAGES[i%]CAPTION` A short caption for the image
+- `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are `png` and `jpg`
 - `FILEREFS[source$]` Maps a source filename as mentioned in the program's code to a target filename on the native file system. The target filename must be relative to the location of the metadata file. Some example variations
     - `FILEREFS[source$]: target`
     - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd`
