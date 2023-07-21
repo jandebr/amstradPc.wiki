@@ -1,5 +1,6 @@
 Example contents of an `INFO.amd` file
 
+|
 ```
 TYPE: LOCOMOTIVE BASIC PROGRAM
 NAME: < PAC-MAN >
@@ -9,7 +10,7 @@ TAPE: TDK-1 (A)
 BLOCKS: 6
 MONITOR: GREEN
 DESCRIPTION: The legendary PAC-MAN game\nEarn points by eating. Be the quickest to reach 2000 points
-AUTHORING: Original game\nFeatures a single maze\nContains some minor bugs
+AUTHORING: Original game
 CONTROLS[1]HEADING: Main menu
 CONTROLS[1]KEY: \u00F1 (numpad 2)
 CONTROLS[1]DESCRIPTION: Next option
@@ -41,9 +42,14 @@ IMAGES[2]FILEREF: screenshot2.png
 IMAGES[2]CAPTION: Main menu
 IMAGES[3]FILEREF: screenshot3.png
 IMAGES[3]CAPTION: Maze
-COVERIMAGE: cover1.png
+COVERIMAGE: cover.png
+FILEREFS[highscores]: highscores.txt
+FILEREFS[maze2]: pac-man-maze2.bas DESCRIBED BY pac-man-maze2.amd
 ```
+|second|
 
 When rendered in the [program browser](Features#program-browser), it looks like this
 
-![Program info](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
+![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
+
+![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-metadata.png)
