@@ -72,7 +72,7 @@ FILEREFS[highscores]: highscores.txt
 FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
 ```
 
-For illustration, a visual representation of (parts of) this file in the [program browser](Features#program-browser)
+For illustration, a visual representation of (most parts of) this file in the [program browser](Features#program-browser)
 
 ![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-metadata.png)
 
