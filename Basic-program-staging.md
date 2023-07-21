@@ -172,7 +172,7 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 *Staging* can be disabled in several ways
 
 - The `load` menu option in the [program browser](Features#program-browser) always loads the original source code
-    > Beware that when the program is `RUN` from the Basic prompt, there is no *staging* and hence any IO instructions will likely fail
+    > Beware that when the program is loaded and then `RUN` from the Basic prompt, there is no *staging* taking place and hence any IO instructions will likely fail
 
 - By including the `NO-STAGE` flag in the [program metadata](Program-metadata)
     ```
