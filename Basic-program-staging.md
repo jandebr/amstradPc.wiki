@@ -179,4 +179,4 @@ The table below lists the (custom) error codes from *staged* IO instructions and
     FLAGS: NO-STAGE
     ```
 
-- By setting `basic_staging.enable` to *false* in [javacpc.ini](Config-javacpc.ini#basic-program-staging). This is a global setting that disables *staging* for all programs
+- By setting `basic_staging.enable` to *false* in [javacpc.ini](Config-javacpc.ini#basic-program-staging). This is a global setting that affects all programs
