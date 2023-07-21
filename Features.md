@@ -3,7 +3,7 @@ to be worked out...
 
 ## Program Browser
 
-![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
+![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Menu.png)
 
 Keyboard navigation
 
