@@ -43,3 +43,7 @@ IMAGES[3]FILEREF: screenshot3.png
 IMAGES[3]CAPTION: Maze
 COVERIMAGE: cover1.png
 ```
+
+When rendered in the program browser, it looks like this
+
+![Program info](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
