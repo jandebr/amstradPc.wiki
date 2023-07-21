@@ -69,7 +69,7 @@ IMAGES[3]FILEREF: screenshot3.png
 IMAGES[3]CAPTION: Maze
 COVERIMAGE: cover.png
 FILEREFS[highscores]: highscores.txt
-FILEREFS[]: pac-man2.bas DESCRIBED BY pac-man2.amd
+FILEREFS[]: ../PAC-MAN2/pac-man2.bas DESCRIBED BY ../PAC-MAN2/pac-man2.amd
 ```
 
 For illustration, a visual representation of (most parts of) this file in the [program browser](Features#program-browser)
@@ -101,9 +101,9 @@ All metadata is informational and optional, except the `FILEREFS` may be require
     - `CONTROLS[i%]DESCRIPTION` Explains what the user control is for
 - `IMAGES` Any program images, for example screenshots (indexed) with the following properties
     - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-    - `IMAGES[i%]CAPTION` A short caption for the image
+    - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-- `FILEREFS[source$]` Maps a source filename as mentioned in the program's code to a target filename on the native file system. The target filename must be relative to the location of the metadata file. Some example variations
+- `FILEREFS` Maps a source filename as mentioned in the program's code to a target filename on the native file system. The target filename (as well as its own metadata file) must be relative to the location of the metadata file. Some example variations
     - `FILEREFS[source$]: target`
     - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd`
     - `FILEREFS[]: target`
