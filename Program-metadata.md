@@ -84,7 +84,7 @@ For illustration, a visual representation of (most parts of) this file in the [p
 All metadata is informational and optional, except the `FILEREFS` may be required to properly run the program
 
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
-- `NAME` The original name of the program used for display. May be different than the filename, for example as the file system may not allow certain characters
+- `NAME` The original name of the program. May be different than the filename, for example as the file system may not allow certain characters
 - `AUTHOR` The author(s) of the program
 - `YEAR` The year in which the program was made
 - `TAPE` The tape on which the program used to be saved
@@ -120,7 +120,7 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 The *program metadata* is used on several places in the *Amstrad PC*
 
 - Most noticeably in the [program browser](Features#program-browser)
-    - Shows the original program name while browsing and in all panels
+    - Shows the original program name in all panels
     - Shows the program cover image (if any) while browsing
     - Makes all metadata information accessible behind the menu options `Info`, `Images` and `File refs`
 - When a program is run, pressing `F1` pauses the game and opens up an information panel where for example the controls are listed for quick reference
