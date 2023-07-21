@@ -119,10 +119,14 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 
 The *program metadata* is used on several places in the *Amstrad PC*
 
-- Most noticeably in the [program browser](Features#program-browser) for the menu options `Info`, `Images` and `File refs`
+- Most noticeably in the [program browser](Features#program-browser) where the metadata information is shown behind the menu options `Info`, `Images` and `File refs`
 - When a program is run, pressing "F1" pauses the game and opens up an information panel where for example the controls are listed
 - When a program is [staged](Basic-program-staging) for running, the `FILEREFS` are used to support any [Basic IO](Basic-program-staging#basic-io) instructions in the program's code
 
 Example *Info panel* in the program browser
 
-![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
+![Program info](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
+
+Example *Images panel* in the program browser
+
+![Program images](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Images.png)
