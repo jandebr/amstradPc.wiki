@@ -1,15 +1,26 @@
-An *Amstrad program* can be described and documented via a companion file called `Amstrad MetaData` file (`.amd`)
+An *Amstrad program* can be described and documented by a companion file called *Amstrad metadata* file
 
 The location and name of the file is as follows
 
 - If every program has its own folder, the filename can be chosen but must end with `.amd`
 - If multiple programs are in one folder, the filename must equal the program's filename but end with `.amd`. For example, for a program `pac-man.bas`, the corresponding metadata file is `pac-man.amd`
 
+
+
+
+## File format
+
 The file is a plain text file that follows the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html#load-java.io.Reader-) `key: value` line format
 
+Inside a *value* there can be a few special characters
+
+- A newline character `\n`to force a new line of text
+- A Unicode character such as `\u00E9` ("\u" followed by a hexadecimal value between 0 and 65535). The first 256 characters are printed as Amstrad *symbols*
 
 
-## Example metadata file
+
+
+## Example
 
 Below is the example contents of a metadata file named `pac-man.amd`
 
@@ -70,24 +81,46 @@ For illustration, a visual representation of (parts of) this file in the [progra
 
 ## List of metadata
 
-All metadata is informational and optional except for any `FILEREFS` when needed to support [Basic IO](Basic-program-staging#basic-io) instructions
+All metadata is informational and optional, except the `FILEREFS` may be required to properly run the program
 
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
-- `NAME` The original name of the program used for display. May be different than the filename, for example as the file system may not allow certain characters in filenames
+- `NAME` The original name of the program used for display. May be different than the filename, for example as the file system may not allow certain characters
+- `AUTHOR` The author(s) of the program
+- `YEAR` The year in which the program was made
+- `TAPE` The tape on which the program used to be saved
+- `BLOCKS` The number of blocks when saved on tape
+- `MONITOR` The preferred monitor type to run the program in. Possible values are
+    - `COLOR` for a color monitor (CTM644)
+    - `GREEN` for a green monitor (GT65)
+    - `GRAY` for a gray monitor
+- `DESCRIPTION` A description of the program
+- `AUTHORING` Any information about the program that goes separate from its description
+- `CONTROLS[i%]HEADING` Starts grouping the following user controls under this heading
+- `CONTROLS[i%]KEY` A user control e.g., keypress or joystick command
+- `CONTROLS[i%]DESCRIPTION` Explains what the user control is for
+- `IMAGES[i%]FILEREF` References an image file for the program, for example a screenshot. The filename must be relative to the location of the metadata file
+- `IMAGES[i%]CAPTION` A short caption for the image
+- `COVERIMAGE` References a cover image for the program. The filename must be relative to the location of the metadata file
+- `FILEREFS[source$]` Maps a source filename as mentioned in the program's code to a target filename on the native file system. The target filename must be relative to the location of the metadata file. Some example variations
+    - `FILEREFS[source$]: target`
+    - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd`
+    - `FILEREFS[]: target`
+    - `FILEREFS[]: target.bas DESCRIBED BY target.amd`
+- `FLAGS` A comma-separated list of flags. Possible values are
+    - `NO-LAUNCH` to disable `load` or `run` menu options in the [program browser](Features#program-browser) (e.g., when the code is still being worked on)
+    - `NO-STAGE` to disable [staging](Basic-program-staging) for this program
 
 
 
 
 ## Usages
 
-The metadata information is used on several places in the *Amstrad PC*
+The *program metadata* is used on several places in the *Amstrad PC*
 
-In the [program browser](Features#program-browser) this information can be accessed
+- Most noticeably in the [program browser](Features#program-browser) following the menu options `Info`, `Images` and `File refs` for a program
+- When a program is run, pressing "F1" pauses the game and opens up an information panel where for example the controls are listed
+- When a program is [staged](Basic-program-staging) for running, the `FILEREFS` are used to support any [Basic IO](Basic-program-staging#basic-io) instructions in the program's code
 
-- Under the `Info` menu option
-- Under the `Images` menu option
-- Under the `File refs` menu option
-
-When a program is run, pressing "F1" pauses the game and opens up the same `Info` panel, where for example the controls are listed
+Example *Info panel* in the *program browser*
 
 ![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
