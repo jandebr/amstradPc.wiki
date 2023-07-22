@@ -18,7 +18,7 @@ In this layout, every program has its own subfolder
 
 The subfolder contains at least the program's code file (`.bas` or `.bin`). Optionally, there can be companion files such as a [metadata](Program-metadata) file (`.amd`), a *cover image* and screenshot images for display in the [program browser](Features#program-browser)
 
-There can be any number of parent folders to organize the programs in the repository. A parent folder may contain its own *cover image* (as `cover.png` or `cover.jpg`) for display in the *program browser*
+There can be any number of parent folders leading up to the *root folder* to organize the programs in the repository. A parent folder may contain its own *cover image* (as `cover.png` or `cover.jpg`) for display in the *program browser*
 
 Example file structure
 
