@@ -12,9 +12,9 @@ Example screenshot color palette
 
 
 
-## Program file types
+## Program repositories
 
-AmstradProgram subclassing
 Program repository subclassing
+AmstradProgram subclassing
 Loader subclassing
 Runtime subclassing
