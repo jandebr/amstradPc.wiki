@@ -1,4 +1,4 @@
-to be worked out...
+This page highlights a selection of *Amstrad PC* features
 
 
 ## Program Browser
