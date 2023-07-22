@@ -28,7 +28,9 @@ Howto poster image for folders
 
 
 
+
 ## Java console
+
 
 
 
@@ -46,6 +48,10 @@ Basic parser
 Basic compiler
 
 Basic decompiler
+
+
+
+### Customizable displays
 
 
 
