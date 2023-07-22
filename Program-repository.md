@@ -1,5 +1,7 @@
 A *repository* is a collection of programs that can be accessed and browsed via the [program browser](Features#program-browser)
 
+![Program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
+
 
 ## Basic program repository
 
