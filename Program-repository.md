@@ -1,25 +1,21 @@
 A *repository* is a collection of programs that can be accessed and browsed via the [program browser](Features#program-browser)
 
 
-## Default
+## Basic program repository
 
-The [default implementation](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java) assumes Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system (see also [extension guide](Extending-Amstrad-PC#program-file-types))
+The [default implementation](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java) assumes a collection of Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system (see also [extension guide](Extending-Amstrad-PC#program-file-types))
 
-The entry point for a repository is a parent folder, also referred to as repository *root folder* or *home folder*
-
-
+The entry point for such a repository is a parent folder, also referred to as repository *root folder* or *home folder*
 
 
 
-## Folder layouts
+### Subfolder layouts
 
-There is a choice between two different folder layouts
+There is a choice between two different subfolder layouts
 
-### Separate subfolder layout
+#### Subfolder per program
 
-In this layout, every program has its own subfolder
-
-When this layout is detected by the [program browser](Features#program-browser), it will be smart in representing the subfolder as being the program
+In this layout, every program has its own subfolder. The subfolder contains at least the program's code file (`.bas` or `.bin`). Optionally, there can be companion files such as images and [metadata](Program-metadata)
 
 Example file structure
 
@@ -31,22 +27,29 @@ Example file structure
         - screenshot.png
     - 02_Chess
         - chess.bas
+        - chess-remastered.bas
         - cover.png
         - info.amd
 
+This layout has a few advantages
 
-### Shared subfolder layout
+- When detected by the *program browser*, it will be smart in representing subfolders as programs
+- One can have a *remastered* version of the program's code in the subfolder. Its filename should contain the word `remastered` and end with `.bas` or `.bin`. When detected, the *program browser* will use this version in favor of the original version
 
-In this layout, multiple programs are placed in the same subfolder
+
+
+#### Shared subfolders
+
+In this layout, multiple programs are placed inside the same subfolder
 
 Example file structure
 
 - Games *(root)*
-    - chess.bas
     - chess.amd
+    - chess.bas
     - chess-cover.png
-    - pirates.bas
     - pirates.amd
+    - pirates.bas
     - pirates-cover.png
     - pirates-screenshot.png
 
