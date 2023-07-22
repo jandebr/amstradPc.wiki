@@ -7,13 +7,10 @@ The [default implementation](https://github.com/jandebr/amstradPc/blob/main/src/
 
 The entry point for such a repository is a parent folder, also referred to as repository *root folder* or *home folder*
 
+As for the subfolders, there is a choice between two different layouts
 
 
-### Subfolder layouts
-
-There is a choice between two different subfolder layouts
-
-#### Subfolder per program
+### Subfolder per program
 
 In this layout, every program has its own subfolder. The subfolder contains at least the program's code file (`.bas` or `.bin`). Optionally, there can be companion files such as images and [metadata](Program-metadata)
 
@@ -38,7 +35,7 @@ This layout has a few advantages
 
 
 
-#### Shared subfolders
+### Shared subfolders
 
 In this layout, multiple programs are placed inside the same subfolder
 
