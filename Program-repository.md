@@ -1,1 +1,1 @@
-to be worked out
+If you have a collection of Basic programs, you can arrange them in a repository so they can be conveniently accessed from within the [program browser](Features#program-browser)
