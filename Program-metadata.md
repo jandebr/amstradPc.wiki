@@ -14,8 +14,8 @@ The file is a plain text file that follows the Java [Properties](https://docs.or
 
 Inside a *value* there can be a few special characters
 
-- A newline character `\n`to force a new line of text
-- A Unicode character such as `\u00E9` ("\u" followed by a hexadecimal value between 0 and 65535). The first 256 characters are printed as Amstrad *symbols*
+- A newline character `\n` to force a new line of text
+- An Amstrad *symbol* represented as Unicode character, for example `\u00E9` ("\u00" followed by a hexadecimal value between 32 and 255)
 
 
 
