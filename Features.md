@@ -17,6 +17,7 @@ Uses the available program metadata
 
 Cover image for programs and folders
 
+Program menu options
 
 
 
