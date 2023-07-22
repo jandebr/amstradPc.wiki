@@ -70,6 +70,7 @@ IMAGES[3]CAPTION: Maze
 COVERIMAGE: cover.png
 FILEREFS[highscores]: highscores.txt
 FILEREFS[]: ../PAC-MAN2/pac-man2.bas DESCRIBED BY ../PAC-MAN2/pac-man2.amd
+FLAGS: 
 ```
 
 For illustration, a visual representation of (most parts of) this file in the [program browser](Features#program-browser)
