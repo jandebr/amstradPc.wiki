@@ -60,9 +60,9 @@ Getting started with *Amstrad PC* is a simple three-step process
 
 Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [Distribution](Distribute-using-getdown) documentation
 
-A getdown distribution may ship with a (managed) collection of Basic program files. It is *managed* so not intended to make local changes
+A getdown distribution may ship with a (managed) collection of Basic program files. It is *managed* so not intended to make local changes as these will get overridden upon update
 
-To setup your own local program collection, see the [repository](Program-repository) documentation
+To setup your own (local) program collection, see the [repository](Program-repository) documentation
 
 
 
