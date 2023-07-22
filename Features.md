@@ -9,17 +9,13 @@ Keyboard navigation
 
 Home button
 
-By user choice, organized into nested folders or facets
+Browser setup
 
-As a convenience, shows leaf folders as programs when leaf folders consistently contain a single program file
-
-Mastered program file takes precedence
+Browsing by (nested) folders or (nested) facets
 
 Uses the available program metadata
 
-Howto poster image for programs
-
-Howto poster image for folders
+Cover image for programs and folders
 
 
 
