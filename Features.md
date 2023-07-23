@@ -26,18 +26,18 @@ There is a top-left *home* button that takes you back to the *home folder*
 > As a side effect, any program caches are cleared so edits to the [program metadata](Program-metadata) or underlying file system will be effective
 
 To exit the browser, click its top-right *close* button or press `Esc`
-> In [kiosk mode](Run-modes#kiosk-mode), one cannot exit the browser as it is the home screen
+> In [kiosk mode](Run-modes#kiosk-mode), one cannot (accidentally) `Esc` the browser but clicking its *close* button terminates the *Amstrad PC*
 
-When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options
+When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be disabled when not avaiable
 
-- `Run`
-- `Load`
-- `Info`
-- `Images`
-- `File refs`
-- `Close`
+- `Run` Loads the program and immediately runs it
+- `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Load` Loads the program and takes you to the *Basic prompt* where you can `LIST`, `EDIT` or `RUN` the program (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Info` Shows the program information as per the available [program metadata](Program-metadata)
+- `Images` Shows the program images as per the available [program metadata](Program-metadata)
+- `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Close` Closes the program menu
 
-- `Return`
 
 
 
