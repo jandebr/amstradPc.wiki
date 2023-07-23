@@ -54,9 +54,10 @@ For more information, see the [run modes](Run-modes) documentation
 
 ## API
 
-The *Amstrad PC* comes with a clean API that allows programmatic control and operation, makes it [extensible](Extending-Amstrad-PC) and easy to integrate in other applications
+The *Amstrad PC* comes with an API that allows programmatic control and operation, makes it [extensible](Extending-Amstrad-PC) and easy to integrate in other Java applications
+> Every *Amstrad PC* menu action is also supported via the API and both are kept in sync with the internal state of the *Amstrad PC*. In future versions, more options from *JavaCPC* may become available in the *Amstrad PC* [default mode](Run-modes#default-mode) and the API
 
-A good starting point is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradMode](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradMode.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
+A good starting point for the *Amstrad PC* API is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradMode](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradMode.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
 
 The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and `Listener` interface
 
@@ -78,11 +79,30 @@ To generate the (public) Javadoc for *Amstrad PC*, follow these steps
 
 An `AmstradPc` references an (abstract) [BasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicRuntime.java) that is the API interface to the *Basic runtime environment*. Via this interface, Basic programs can be fast-loaded into Basic memory or exported from Basic memory. It also provides a reference to a *Basic compiler* and *Basic decompiler* for the [BasicLanguage](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicLanguage.java) of the `BasicRuntime`
 
-> For the time being, there is only one implementation being *Locomotive Basic 1.0* (see [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java))
+For the time being, there is a single implementation being *Locomotive Basic 1.0* via [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java)
 
-Basic compiler
+The Basic support in *Amstrad PC* can be used by other Java applications. Below are some code examples featuring the use of a Basic compiler, decompiler and parser
 
-Basic decompiler
+
+**Basic compiler**
+
+```java
+BasicCompiler compiler = amstradPc.getBasicRuntime().getCompiler();
+// compiler = new LocomotiveBasicCompiler();
+try {
+	CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
+	BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
+	BasicByteCode byteCode = compiler.compile(sourceCode);
+} catch (IOException e) {
+	// failed to read file
+} catch (BasicException e) {
+	// failed to parse or compile
+}
+```
+
+
+**Basic decompiler**
+
 
 Basic parser
 
