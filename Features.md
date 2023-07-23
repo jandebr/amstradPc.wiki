@@ -57,7 +57,7 @@ For more information, see the [run modes](Run-modes) documentation
 ## API
 
 The *Amstrad PC* comes with an API that allows programmatic control and operation, makes it [extensible](Extending-Amstrad-PC) and easy to integrate in other Java applications
-> Every *Amstrad PC* menu action is also supported via the API and both are kept in sync with the internal state of the *Amstrad PC*. In future versions, more options from *JavaCPC* may become available in the *Amstrad PC* [default mode](Run-modes#default-mode) and the API
+> Every *Amstrad PC* menu action is also supported via the API and both are kept in sync with the internal state of the *Amstrad PC*. In future versions, more menu options from *JavaCPC* may become available in the *Amstrad PC* [default mode](Run-modes#default-mode) and the API
 
 A good starting point for the *Amstrad PC* API is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradMode](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradMode.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
 
@@ -81,7 +81,7 @@ For the time being, there is a single implementation [LocomotiveBasicRuntime](ht
 The Basic support in *Amstrad PC* can be used "standalone" by other Java applications, so outside the context of an `AmstradPc` instance. Below are some code examples featuring the use of a Basic compiler, decompiler and parser
 
 
-### Basic compiler
+### Basic compiler example
 
 ```java
 BasicCompiler compiler = new LocomotiveBasicCompiler();
@@ -97,10 +97,51 @@ try {
 ```
 
 
-### Basic decompiler
+### Basic decompiler example
+
+```java
+BasicDecompiler decompiler = new LocomotiveBasicDecompiler();
+try {
+    byte[] bytes = AmstradIO.readBinaryFileContents(new File("test.bin"));
+    BasicByteCode byteCode = new LocomotiveBasicByteCode(bytes);
+    BasicSourceCode sourceCode = decompiler.decompile(byteCode);
+} catch (IOException e) {
+    // failed to read file
+} catch (BasicException e) {
+    // failed to decompile
+}
+```
 
 
-### Basic parser
+### Basic parser example
+
+```java
+LocomotiveBasicSourceTokenFactory stf = LocomotiveBasicSourceTokenFactory.getInstance();
+try {
+    BasicKeywordToken END = stf.createBasicKeyword("END");
+    BasicKeywordToken GOTO = stf.createBasicKeyword("GOTO");
+    CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
+    BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
+    for (BasicSourceCodeLine line : sourceCode) {
+        BasicSourceTokenSequence sequence = line.parse();
+        // Replace END with GOTO 250
+        int i = sequence.getFirstIndexOf(END);
+        while (i >= 0) {
+            sequence.replace(i, GOTO, stf.createLiteral(" "), stf.createLineNumberReference(250));
+            i = sequence.getNextIndexOf(END, i + 3);
+        }
+        // Replace line in source code with updated sequence
+        if (sequence.isModified()) {
+            String sequenceCode = sequence.getSourceCode();
+            sourceCode.addLine(new LocomotiveBasicSourceCodeLine(sequenceCode));
+        }
+    }
+} catch (IOException e) {
+    // failed to read file
+} catch (BasicException e) {
+    // failed to parse
+}
+```
 
 
 
