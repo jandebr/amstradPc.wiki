@@ -2,7 +2,7 @@ The *Amstrad PC* can be launched in so-called *run modes*
 
 A *run mode* fits a specific purpose and comes with a corresponding look & feel
 
-The run mode is defined by the setting `mode` in the [javacpc.ini file](Config-javacpc.ini). As such, it can be overridden at launch time using the system property `javacpc.mode`, for example `-Djavacpc.mode="DEFAULT"`
+The run mode is defined by the setting `mode` in the [javacpc.ini](Config-javacpc.ini) file. As such, it can be overridden at launch time using the system property `javacpc.mode`, for example `-Djavacpc.mode="DEFAULT"`
 
 
 ## Default mode
