@@ -56,7 +56,7 @@ These are the main steps
     - Another essential method to implement is the `AmstradProgramRepository.ProgramNode.readProgram()` which returns an instance of [AmstradProgram](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgram.java) for the new [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
     - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)`
 3. Implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
-    - Its responsibility is to load an instance of `AmstradProgram` into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
+    - Its responsibility is to load an instance of `AmstradProgram` (the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
     - This may require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java)
 
 
