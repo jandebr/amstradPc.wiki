@@ -90,13 +90,13 @@ The Basic support in *Amstrad PC* can be used by other Java applications. Below 
 ```java
 BasicCompiler compiler = new LocomotiveBasicCompiler();
 try {
-	CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
-	BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
-	BasicByteCode byteCode = compiler.compile(sourceCode);
+    CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
+    BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
+    BasicByteCode byteCode = compiler.compile(sourceCode);
 } catch (IOException e) {
-	// failed to read file
+    // failed to read file
 } catch (BasicException e) {
-	// failed to parse or compile
+    // failed to parse or compile
 }
 ```
 
