@@ -30,6 +30,8 @@ To exit the browser, click its top-right *close* button or press `Esc`
 
 When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
+![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-menu.png)
+
 - `Run` Loads the program and immediately runs it
 - `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [kiosk mode](Run-modes#kiosk-mode)
 - `Load` Loads the program and takes you to the *Basic prompt* where you can inspect and modify the source code, save it and run it (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
