@@ -104,7 +104,7 @@ All metadata is informational and optional, except the `FILEREFS` may be require
     - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
     - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-- `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) must be relative to the location of the metadata file. Spaces inside the source filename should be escaped, for example `DINOSAURS\ 1`. Some variations to `FILEREFS` lines
+- `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) must be relative to the location of the metadata file. The source filename is case sensitive. The exclamation mark ('!') must not be included and spaces should be escaped e.g. `FILEREFS[DINOSAURS\ 1]`. The filename can be empty to denote the "next program on tape". Some example variations to `FILEREFS` lines
     - `FILEREFS[source$]: target` to support for example `OPENOUT "source$"`
     - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source$"`
     - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
