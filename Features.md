@@ -181,7 +181,6 @@ To find out how *staging* works and how it can be controlled, see [staging progr
 For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted in the *Java Console*
 
 The *Java Console* can be accessed from the `Emulator` menu
-
-The console is not available in [kiosk mode](Run-modes#kiosk-mode) as it exposes internal details
+> The console is not available in [kiosk mode](Run-modes#kiosk-mode) as it exposes internal details
 
 ![Java console](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Java-Console.png)
