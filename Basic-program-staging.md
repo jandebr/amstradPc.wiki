@@ -45,7 +45,7 @@ For example
 
 The filename `highscores` then is resolved to a *file* on the *native file system* in the following order
 
-1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The filename can be empty to denote the "next" program on disc. The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
+1. By consulting the [program metadata](Program-metadata), if any, looking for a `FILEREFS` property having the exact (case-sensitive) filename between brackets. The exclamation mark ('!') must not be included. The filename can be empty to denote the "next program on tape". The property value tells the target file on the file system, relative against the location of the metadata file (absolute paths are not supported)
     ```
     FILEREFS[highscores]: highscores.txt
     FILEREFS[]: level2.bas DESCRIBED BY level2.amd
