@@ -58,7 +58,7 @@ Getting started with *Amstrad PC* is a simple three-step process
 2. Build with Ant `ant -buildfile ant.xml package`, which produces `dist/amstradPc.jar`
 3. Run with Java `java -jar dist/amstradPc.jar`, which uses the provided [config file](Config-javacpc.ini) `javacpc.ini`
 
-Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [Distribution](Distribute-using-getdown) documentation
+Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [distribution](Distribute-using-getdown) documentation
 
 A *getdown distribution* may ship with a (managed) collection of Basic program files. It is *managed* so not intended to make local changes as these will get overridden upon update
 
