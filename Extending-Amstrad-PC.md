@@ -1,4 +1,4 @@
-The *Amstrad PC* application design and [API](Features#api) were designed to allow for custom extensions
+The *Amstrad PC* application code and [API](Features#api) were designed with custom extensions in mind
 
 This page highlights a few probable extensions
 
