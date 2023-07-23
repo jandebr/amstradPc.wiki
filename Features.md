@@ -148,9 +148,38 @@ try {
 
 ## Basic file IO
 
-About [staging programs](Basic-program-staging)
+An important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system using the *staging* mechanism
+
+For example, consider the following Basic code snippet
+
+```basic
+100 OPENOUT "!highscores"
+110 FOR a%=1 TO NPLAYERS
+120 PRINT #9, PLAYER$(a%), HIGHSCORE(a%)
+130 NEXT a%
+140 CLOSEOUT
+```
+
+When run, it results in a file `highscores.txt` on the *native file system* that has the following example contents
+
+```
+Jan
+ 140.0
+Lucas
+ 120.0
+Amber
+ 45.0
+```
+
+To find out how *staging* works and how it can be controlled, see [staging programs](Basic-program-staging)
 
 
 
 
 ## Java console
+
+For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted in the *Java Console*
+
+The *Java Console* can be accessed from the `Emulator` menu
+
+![Java console](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Java-Console.png)
