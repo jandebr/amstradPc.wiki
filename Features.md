@@ -88,9 +88,7 @@ The Basic support in *Amstrad PC* can be used by other Java applications. Below 
 ### Basic compiler
 
 ```java
-AmstradPc amstradPc = AmstradFactory.getInstance().createAmstradPc();
-BasicCompiler compiler = amstradPc.getBasicRuntime().getCompiler();
-// compiler = new LocomotiveBasicCompiler();
+BasicCompiler compiler = new LocomotiveBasicCompiler();
 try {
 	CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
 	BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
