@@ -32,8 +32,8 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 
 ![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-menu.png)
 
-- `Run` Loads the program and immediately runs it
 - `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Run` Loads the program and immediately runs it
 - `Load` Loads the program and takes you to the *Basic prompt* where you can inspect and modify the source code, save it and run it (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
 - `Info` Shows the program information as per the available [program metadata](Program-metadata)
 - `Images` Shows the program images as per the available [program metadata](Program-metadata)
