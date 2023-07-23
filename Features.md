@@ -54,18 +54,37 @@ For more information, see the [run modes](Run-modes) documentation
 
 ## API
 
-javadoc
+The *Amstrad PC* comes with a clean API that allows programmatic control and operation, makes it [extensible](Extending-Amstrad-PC) and easy to integrate in other applications
+
+A good starting point is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradMode](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradMode.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
+
+The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and `Listener` interface
+
+- [AmstradKeyboard](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/keyboard/AmstradKeyboard.java)
+- [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java)
+- [AmstradMemory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemory.java)
+- [AmstradAudio](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/audio/AmstradAudio.java)
+- [AmstradTape](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/tape/AmstradTape.java)
+
+To generate the (public) Javadoc for *Amstrad PC*, follow these steps
+
+1. Obtain source code from [github](https://github.com/jandebr/amstradPc)
+2. Generate Javadoc with Ant `ant -buildfile ant-javadoc.xml `, which produces `docs/javadoc`
+3. Open `docs/javadoc/index.html` in a browser
+
 
 
 ### Locomotive Basic
 
-BasicRuntime
+An `AmstradPc` references an (abstract) [BasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicRuntime.java) that is the API interface to the *Basic runtime environment*. Via this interface, Basic programs can be fast-loaded into Basic memory or exported from Basic memory. It also provides a reference to a *Basic compiler* and *Basic decompiler* for the [BasicLanguage](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicLanguage.java) of the `BasicRuntime`
 
-Basic parser
+> For the time being, there is only one implementation being *Locomotive Basic 1.0* (see [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java))
 
 Basic compiler
 
 Basic decompiler
+
+Basic parser
 
 
 
