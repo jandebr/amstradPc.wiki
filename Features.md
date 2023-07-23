@@ -96,7 +96,7 @@ try {
 } catch (IOException e) {
     // failed to read file
 } catch (BasicException e) {
-    // failed to parse or compile
+    // failed to parse or compile source code
 }
 ```
 
