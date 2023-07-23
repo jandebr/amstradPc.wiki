@@ -56,20 +56,11 @@ These are the main steps
     - Another essential method to implement is the `AmstradProgramRepository.ProgramNode.readProgram()` which returns an instance of [AmstradProgram](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgram.java) for the new [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
     - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)`
 3. Implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
-    - Its responsibility is to load an instance of `AmstradProgram` (the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
-    - This may require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java)
+    - Its responsibility is to load an instance of `AmstradProgram` (of the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
+    - This may likely require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java) as well
+4. x
 
 
 Learn by example
 - [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)
 - [AmstradBasicProgramFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradBasicProgramFile.java)
-
-TO BE WORKED OUT
-
-Program repository subclassing
-
-AmstradProgram subclassing
-
-Loader subclassing
-
-Runtime subclassing
