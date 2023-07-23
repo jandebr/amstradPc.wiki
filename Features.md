@@ -78,9 +78,9 @@ To generate the (public) Javadoc for *Amstrad PC*, follow these steps
 
 ## Locomotive Basic
 
-An `AmstradPc` references an (abstract) [BasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicRuntime.java) that is the API interface to the *Basic runtime environment*. Via this interface, Basic programs can be fast-loaded into Basic memory or exported from Basic memory. It also provides a reference to a *Basic compiler* and *Basic decompiler* for the [BasicLanguage](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicLanguage.java) of the `BasicRuntime`
+An `AmstradPc` references an (abstract) [BasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicRuntime.java) that is the API interface to the *Basic runtime environment*. Via this interface, Basic programs can be fast-loaded into Basic memory or exported from Basic memory. It also provides a reference to a [BasicCompiler](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicCompiler.java) and [BasicDecompiler](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicDecompiler.java) for the [BasicLanguage](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicLanguage.java) of the `BasicRuntime`
 
-For the time being, there is a single implementation being *Locomotive Basic 1.0* via [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java)
+For the time being, there is a single implementation [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java) supporting *Locomotive Basic 1.0*
 
 The Basic support in *Amstrad PC* can be used by other Java applications. Below are some code examples featuring the use of a Basic compiler, decompiler and parser
 
