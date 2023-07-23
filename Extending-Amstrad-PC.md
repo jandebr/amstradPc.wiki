@@ -54,13 +54,16 @@ These are the main steps
 2. Implement the new *repository type* as a subclass of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java)
     - One essential method to implement is the `AmstradProgramRepository.FolderNode.listChildNodes()` as it defines the hierarchy and listing of programs
     - Another essential method to implement is the `AmstradProgramRepository.ProgramNode.readProgram()` which returns an instance of [AmstradProgram](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgram.java) for the new [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
-    - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)`
-3. Implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
-    - Its responsibility is to load an instance of `AmstradProgram` (of the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
+    - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)` to return an instance of [AmstradProgramStoredInFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramStoredInFile.java). To allow a proper recognition of the program file's payload (as either text or binary), add an enum value to [AmstradFileType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFileType.java) matching the file extension
+3. To support the `load` and `run` operations in the [program browser](Features#program-browser), implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
+    - The responsibility of the `AmstradProgramLoader` is to load an instance of `AmstradProgram` (of the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
     - This may likely require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java) as well
-4. x
-
+4. To support the `run` operation in the [program browser](Features#program-browser), the new *program loader* creates and returns an instance of a subclass of [AmstradProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramRuntime.java)
+    - The responsibility of the `AmstradProgramRuntime` is to run an already loaded `AmstradProgram` (of the new *program type*) via the method `doRun(...)`
+5. Return an instance of the new *program loader* in the method `createLoaderFor(AmstradProgram program, AmstradPc amstradPc)` of the [AmstradProgramLoaderFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoaderFactory.java) as per the [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java) of the argument `program`
 
 Learn by example
 - [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)
 - [AmstradBasicProgramFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradBasicProgramFile.java)
+- [BasicProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/BasicProgramLoader.java)
+- [BasicProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/BasicProgramRuntime.java)
