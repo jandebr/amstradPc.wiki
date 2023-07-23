@@ -7,9 +7,9 @@ This page highlights a selection of *Amstrad PC* features
 
 The integrated *program browser* is designed to navigate through a collection (*repository*) of programs, inspect programs before loading or running. For more details see [program repository](Program-repository) and [program metadata](Program-metadata)
 
-The browser can be accessed at any time by pressing `Ctrl-B` (also available from the `File` or popup menu). When starting *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode), the browser shows up as the home screen.
+The browser can be accessed at any time by pressing `Ctrl-B` (also available from the `File` or popup menu). When starting *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode), the browser shows up as the home screen
 
-To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the collection. You can also choose an alternate navigation by nested facets (as opposed to nested folders) and filter by a search keyword.
+To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the program collection. You can also choose an alternate navigation by nested facets (as opposed to nested folders) and filter by search
 
 ![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
 
@@ -28,11 +28,11 @@ There is a top-left *home* button that takes you back to the *home folder*
 To exit the browser, click its top-right *close* button or press `Esc`
 > In [kiosk mode](Run-modes#kiosk-mode), one cannot (accidentally) `Esc` the browser but clicking its *close* button terminates the *Amstrad PC*
 
-When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be disabled when not avaiable
+When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
 - `Run` Loads the program and immediately runs it
 - `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [kiosk mode](Run-modes#kiosk-mode)
-- `Load` Loads the program and takes you to the *Basic prompt* where you can `LIST`, `EDIT` or `RUN` the program (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Load` Loads the program and takes you to the *Basic prompt* where you can inspect and modify the source code, save it and run it (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
 - `Info` Shows the program information as per the available [program metadata](Program-metadata)
 - `Images` Shows the program images as per the available [program metadata](Program-metadata)
 - `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [kiosk mode](Run-modes#kiosk-mode)
