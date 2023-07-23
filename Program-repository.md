@@ -5,7 +5,7 @@ A *repository* is a collection of programs that can be browsed and run from the 
 
 ## Basic program repository
 
-The default implementation (see [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)) assumes a collection of Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system (see also [extension guide](Extending-Amstrad-PC#program-repositories))
+The default implementation (see [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)) returns a collection of Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system (see also [extension guide](Extending-Amstrad-PC#program-repositories))
 
 The entry point for such a repository is a folder, referred to as the repository *root folder* or *home folder*
 
