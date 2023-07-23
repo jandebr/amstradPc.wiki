@@ -182,6 +182,6 @@ For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted in
 
 The *Java Console* can be accessed from the `Emulator` menu
 
-The console is not available in [kiosk mode](Run-modes#kiosk-mode)
+The console is not available in [kiosk mode](Run-modes#kiosk-mode) as it exposes internal details
 
 ![Java console](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Java-Console.png)
