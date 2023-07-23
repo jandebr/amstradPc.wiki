@@ -43,17 +43,18 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 
 ## Run modes
 
+The *Amstrad PC* can be launched in so-called *run modes*. A *run mode* fits a specific purpose and comes with a corresponding look & feel
 
+For example, the [kiosk mode](Run-modes#kiosk-mode) is designed for just playing a collection of programs
 
-
-## Java console
+For more information, see the [run modes](Run-modes) documentation
 
 
 
 
 ## API
 
-
+javadoc
 
 
 ### Locomotive Basic
@@ -76,3 +77,8 @@ Basic decompiler
 ## Basic file IO
 
 About [staging programs](Basic-program-staging)
+
+
+
+
+## Java console
