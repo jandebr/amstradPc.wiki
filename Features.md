@@ -40,6 +40,8 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 - `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [kiosk mode](Run-modes#kiosk-mode)
 - `Close` Closes the program menu
 
+Cover images can be shown for folders and/or programs. The available display area for *cover images* measures 320 pixels wide by 368 pixels high, although a pixel may be subsampled. Larger images will be scaled to fit the area. Smaller images will be centered inside the area
+
 
 
 
