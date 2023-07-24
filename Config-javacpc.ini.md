@@ -52,7 +52,7 @@ A few general settings
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 
 
-### Program browser
+### Program repository
 
 Settings related to the [program repository](Program-repository)
 
