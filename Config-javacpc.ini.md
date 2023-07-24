@@ -54,7 +54,7 @@ A few general settings
 
 ### Program browser
 
-Settings related to the integrated [program browser](Features#program-browser)
+Settings related to the [program repository](Program-repository)
 
 - `program_repo.file.dir` (*.*) The path of the root folder of the program browser. When empty or missing, defaults to the *current user folder*
 - `program_repo.file.dir-managed` (*.*) The path of the root folder of the program collection that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
