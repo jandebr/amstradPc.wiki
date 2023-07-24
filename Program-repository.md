@@ -82,10 +82,10 @@ Some notes
 
 ### Order of items
 
-The default order of items in a folder (subfolders or programs) is the lexicographical order
+The default order of items in a repository folder (subfolders and/or programs) is the lexicographical order
 
 This order is maintained by the [program browser](Features#program-browser) when browsing the repository
 
-To customize the order, the item names in a folder can be prepended with a numerical sequence number. The *sequence number* is hidden from view in the program browser when the `Hide sequence number` option is enabled in the [browser setup](Features#program-browser). For example `01_Pirates`, `02_Chess` would be shown simply as `Pirates`, `Chess` and in that order.
+To customize the order, the item names in a folder can be prepended with a numerical sequence number. The *sequence number* is hidden from view in the program browser when the `Hide sequence number` option is enabled in the [browser setup](Features#program-browser). Sequence numbers should be separated from the *displayed name* by either a space (' '), a dot ('.') or an underscore ('_') character. For example `01_Pirates`, `02_Chess` would be shown simply as `Pirates`, `Chess` and in that order
 
-Sequence numbers should be separated from the *displayed name* by either a space (' '), a dot ('.') or an underscore ('_') character
+To make this work, all the items in a folder must conform to this naming convention
