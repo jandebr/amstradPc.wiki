@@ -142,6 +142,10 @@ SAVE "filename", P
 MERGE "filename"
 ```
 
+```basic
+PRINT #8, ... REM no printer support
+```
+
 
 ### IO errors
 
