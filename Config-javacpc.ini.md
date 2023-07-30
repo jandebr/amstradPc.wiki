@@ -57,7 +57,7 @@ A few general settings
 Settings related to the [program repository](Program-repository) and how it is accessible from the [program browser](Features#program-browser)
 
 - `program_repo.file.dir` (*.*) The path of the root folder of the program repository. When empty or missing, defaults to the *current user folder*
-- `program_repo.file.dir-managed` (*.*) The path of the root folder of the program repository that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update
+- `program_repo.file.dir-managed` (*""*) The path of the root folder of the program repository that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update. An empty value denotes there is no managed repository
 - `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be removed at startup. When *false* this is skipped
 - `program_repo.rename.hide_seqnr` (*true*) When *true*, the repository item display order can be controlled via sequence numbers in the item names that remain hidden from view. See [program repository](Program-repository#order-of-items) for details. When *false*, the literal file or folder names are displayed, ordered lexicographically
 - `program_repo.search.by_name` (*false*) When *true*, the program browser will display only those programs whose name (partially) matches `program_repo.search.string`. When *false* no name filter is applied
