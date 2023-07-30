@@ -56,7 +56,7 @@ A few general settings
 
 Settings related to the [program repository](Program-repository) and how it is accessible from the [program browser](Features#program-browser)
 
-- `program_repo.cache_capacity` (*40*) The maximum number of programs to keep in memory cache
+- `program_repo.cache_capacity` (*50*) The maximum number of programs to keep in memory cache
 - `program_repo.file.dir` (*.*) The path of the root folder of the program repository. When empty or missing, defaults to the *current user folder*
 - `program_repo.file.dir-managed` (*""*) The path of the root folder of the program repository that is managed via the [distribution](Distribute-using-getdown). The application prohibits users from saving or updating files inside this folder, as these would get overridden upon the next distribution update. An empty value denotes there is no managed repository
 - `program_repo.file.dir-managed.cleanup.enable` (*true*) When *true*, obsolete files and folders from previous [distributions](Distribute-using-getdown) will be removed at startup. When *false* this is skipped
