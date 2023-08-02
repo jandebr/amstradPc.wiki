@@ -50,6 +50,10 @@ A few general settings
 
 - `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *ORIGINAL*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
+- `lowperformance.allow_display_effect` (*false*) Feature toggle for the JavaCPC setting `display_effect` (monitor mask) when `lowperformance` is *true* as this rendering operation is normally turned off
+- `lowperformance.allow_scanlines` (*false*) Feature toggle for the JavaCPC setting `scanlines` when `lowperformance` is *true* as this rendering operation is normally turned off
+- `lowperformance.allow_bilinear` (*false*) Feature toggle for the JavaCPC setting `bilinear` when `lowperformance` is *true* as this rendering operation is normally turned off
+
 
 
 ### Program repository
