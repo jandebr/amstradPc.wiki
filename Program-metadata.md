@@ -75,7 +75,7 @@ FLAGS:
 
 For illustration, a visual representation of (most parts of) this file in the [program browser](Features#program-browser)
 
-![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/wiki/Program-metadata.png)
+![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/Program-metadata.png)
 
 
 
