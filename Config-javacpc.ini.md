@@ -99,3 +99,15 @@ Settings related to the [staging](Basic-program-staging) of Basic source code pr
 - `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more original reproduction (for example, binary loading a screen image block by block into the graphics memory)
 - `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
 - `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged to the console
+
+
+
+### Quit
+
+Settings related to quitting the *Amstrad PC*
+
+> Note: These settings don't apply when closing the native application window, which instantly terminates the *Amstrad PC*
+
+- `quit.animate` (*false*) When *true*, an animation is shown when quitting. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing `Esc`
+- `quit.command` (*""*) A host system command (for example, shell script or executable) to be executed when quitting
+- `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes), being either "*default*", "*kiosk*" or "*original*"
