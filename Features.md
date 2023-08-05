@@ -14,12 +14,12 @@ To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shif
 ![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
 
 To navigate in the browser, use the keyboard
-- `Arrow keys` to go up, down, left and right
+- `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) to go up, down, left and right
 - `Page Up` to quickly go up a list
 - `Page Down` to quickly go down a list
 - `Home` to jump to the start of a list
 - `End` to jump to the end of a list
-- `Enter` to go inside or confirm
+- `Enter` (or `Numpad 5`) to go inside or confirm
 - `Esc` to go back or close a modal window
 
 There is a top-left *home* button that takes you back to the *home folder*
@@ -30,7 +30,7 @@ To exit the browser, click its top-right *close* button or press `Esc`
 
 When navigating, there can be *cover images* shown for programs and/or folders. For details, see [program metadata](Program-metadata) and [program repository](Program-repository). The available display area for *cover images* measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
 
-When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
+When navigating to a program and pressing `Enter` (or `Numpad 5`), a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
 ![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/Program-menu.png)
 
