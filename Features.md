@@ -42,6 +42,9 @@ When navigating to a program and pressing `Enter` (or `Numpad 5`), a *program me
 - `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [kiosk mode](Run-modes#kiosk-mode)
 - `Close` Closes the program menu
 
+Instead of entering the *program menu*, there are keyboard shortcuts for some of the menu options (when available)
+- `F1` for showing the program information
+- `SPACE` for running the program
 
 
 
