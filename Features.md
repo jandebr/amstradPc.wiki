@@ -19,7 +19,7 @@ To navigate in the browser, use the keyboard
 - `Page Down` to quickly go down a list
 - `Home` to jump to the start of a list
 - `End` to jump to the end of a list
-- `Enter` (or `Numpad 5`) to go inside or confirm
+- `Enter` (or `Numpad 5`) to open a *program menu* or choose an option in that menu
 - `Esc` to go back or close a modal window
 
 There is a top-left *home* button that takes you back to the *home folder*
