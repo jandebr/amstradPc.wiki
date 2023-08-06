@@ -48,11 +48,11 @@ A *display overlay* is rendered on top of the display and may indicate a certain
 
 To add a custom display overlay, follow these steps
 
-1. Create a class for the overlay implementing the [AmstradDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/overlay/AmstradDisplayOverlay.java) interface
+1. Create a class for the overlay implementing the [AmstradDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/AmstradDisplayOverlay.java) interface
 2. Add an instance of the overlay to the stack of overlays in the method `createDisplayOverlay(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java)
 
 Learn by example
-- [PauseDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/overlay/PauseDisplayOverlay.java)
+- [PauseDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/overlay/PauseDisplayOverlay.java)
 
 
 
