@@ -3,7 +3,7 @@ Welcome to the *Amstrad PC* wiki
 
 ## Introduction
 
-The *Amstrad PC* is a fork of the *JavaCPC* emulator, primarily designed for managing and playing a collection of Basic program files
+The *Amstrad PC* is a fork of the *JavaCPC* emulator with enhancements for managing and playing a collection of Basic program files
 
 This software was created using the Java Development Kit (JDK) 9 and should be compatible with JRE/JDK 9 or higher
 
