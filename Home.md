@@ -16,7 +16,7 @@ This software was created using the Java Development Kit (JDK) 9 and should be c
 
 ## Copyright
 
-*Amstrad PC* is a modified work based on [JavaCPC][1], by Markus Hohmann
+*Amstrad PC* is a modified work of [JavaCPC][1], by Markus Hohmann
 
 *JavaCPC* is based on the original [JEMU][2], by Richard Wilson
  
