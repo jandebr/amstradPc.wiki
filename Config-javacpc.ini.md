@@ -46,7 +46,7 @@ Documented below are the settings (keys) that were added to support the extra [f
 
 ### General settings
 
-A few general settings
+Some general settings
 
 - `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *LEGACY*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
@@ -57,12 +57,15 @@ A few general settings
 
 ### Performance settings
 
-A few performance settings
+Settings to tweak the (display) performance
 
 - `lowperformance` (*false*) When *true*, certain display features are disabled so to speed up the rendering process
-- `lowperformance.allow_display_effect` (*false*) Feature toggle for the related setting `display_effect` (monitor mask) when `lowperformance` is *true*
-- `lowperformance.allow_scanlines` (*false*) Feature toggle for the related setting `scanlines` when `lowperformance` is *true*
-- `lowperformance.allow_bilinear` (*false*) Feature toggle for the related setting `bilinear` when `lowperformance` is *true*
+- `lowperformance.allow_display_effect` (*false*) When *true*, the setting `display_effect` (monitor mask) can be toggled when `lowperformance` is set to *true*
+- `lowperformance.allow_scanlines` (*false*) When *true*, the setting `scanlines` can be toggled when `lowperformance` is set to *true*
+- `lowperformance.allow_bilinear` (*false*) When *true*, the setting `bilinear` can be toggled when `lowperformance` is set to *true*
+- `display.render.autonomous` (*true*) When *false*, the display rendering is triggered from the emulated computer, holding up the processor temporarily (as in the original JEMU implementation). When *true*, a separate thread takes care of the rendering, freeing up the processor
+- `display.render.autonomous.maxfps` (*50*) The maximum display refresh rate in frames per second when `display.render.autonomous` is set to *true*
+- `display.render.staged` (*false*) When *true*, the display is first rendered to a smaller offscreen image buffer, which then is upscaled to fit the entire display. This setting has very mixed performance results depending on the host system. It is provided for experimental reasons and it should be noted that the upscaling impacts the display quality on larger screens
 
 
 
