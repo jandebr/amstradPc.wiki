@@ -29,12 +29,12 @@ This run mode has full [Amstrad PC API](Features#api) support
 
 
 
-## Legacy mode
+## Classic mode
 
-`mode=LEGACY`
+`mode=CLASSIC`
 
-The *legacy* run mode starts windowed with the BASIC start prompt, much like the *default* mode. The look & feel however is true to the original *JavaCPC*. There is no context menu but there is the full-featured menu bar from *JavaCPC*
+The *classic* run mode starts windowed with the BASIC start prompt, much like the *default* mode. The look & feel however is true to the original *JavaCPC*. There is no context menu but there is the full-featured menu bar from *JavaCPC*
 
 In this run mode, only partial [Amstrad PC API](Features#api) support is available
 
-![Legacy run mode](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Mode-Legacy.png)
+![Classic run mode](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Mode-Classic.png)

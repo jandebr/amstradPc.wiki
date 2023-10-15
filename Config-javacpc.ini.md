@@ -48,7 +48,7 @@ Documented below are the settings (keys) that were added to support the extra [f
 
 Some general settings
 
-- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *LEGACY*. The value may also be specified in lowercase
+- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *CLASSIC*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 - `show_controlkeys` (*true*) Feature toggle for showing available control keys in a screen overlay
 - `show_controlkeys.autohide` (*true*) Feature toggle for automatically hiding control keys information, in particular when a Basic program is being run
@@ -63,9 +63,11 @@ Settings to tweak the (display) performance
 - `lowperformance.allow_display_effect` (*false*) When *true*, the setting `display_effect` (monitor mask) can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_scanlines` (*false*) When *true*, the setting `scanlines` can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_bilinear` (*false*) When *true*, the setting `bilinear` can be toggled when `lowperformance` is set to *true*
-- `display.render.autonomous` (*true*) When *false*, the display rendering is triggered from the emulated computer, holding up the processor temporarily (as in the original JEMU implementation). When *true*, a separate thread takes care of the rendering, freeing up the processor
-- `display.render.autonomous.maxfps` (*50*) The maximum display refresh rate in frames per second when `display.render.autonomous` is set to *true*
-- `display.render.staged` (*false*) When *true*, the display is first rendered to a smaller offscreen image buffer, which then is upscaled to fit the entire display. This setting has very mixed performance results depending on the host system. It is provided for experimental reasons and it should be noted that the upscaling impacts the display quality on larger screens
+- `display.render.delegate` (*classic*) The display render strategy, being either "*classic*", "*staged*" or "*canvas*". One can experiment with these alternative rendering strategies, which may trade off rendering quality for performance. Performance can be inspected by enabling the *system stats OSD* in the monitor settings
+
+When `display.render.delegate` is *canvas*, the following settings apply
+- `display.render.canvas.maxfps` (*50*) The maximum display render rate, in frames per second
+- `display.render.canvas.log` (*false*) When *true*, some rendering information is logged to console
 
 
 
@@ -116,4 +118,4 @@ Settings related to quitting the *Amstrad PC*
 - `quit.animate` (*false*) When *true*, an animation is shown when quitting. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing just `Esc`
 - `quit.animate.message` (*"Goodbye"*) The message shown in animation when quitting
 - `quit.command` (*""*) A host *system command* to be executed when quitting, for example a shell script or executable
-- `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes) being either "*default*", "*kiosk*" or "*legacy*"
+- `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes) being either "*default*", "*kiosk*" or "*classic*"
