@@ -67,6 +67,7 @@ Settings to tweak the (display) performance
 
 When `display.render.delegate` is *canvas*, the following settings apply
 - `display.render.canvas.maxfps` (*50*) The maximum display render rate, in frames per second
+- `display.render.canvas.keyframe_interval` (*0*) The interval at which the entire frame is re-computed, in seconds. Normally this should not be needed and a value of 0 can be used to disable it
 - `display.render.canvas.log` (*false*) When *true*, some rendering information is logged to console
 
 
