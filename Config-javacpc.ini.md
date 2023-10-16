@@ -117,6 +117,6 @@ Settings related to quitting the *Amstrad PC*
 > Note: These settings don't apply when closing the native application window, which instantly terminates the *Amstrad PC*
 
 - `quit.animate` (*false*) When *true*, an animation is shown when quitting. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing just `Esc`
-- `quit.animate.message` (*"Goodbye"*) The message shown in animation when quitting
+- `quit.animate.message` (*"Goodbye"*) The message shown in animation when quitting. Alternative messages can be concatenated using the pipe character ('|') as the message separator
 - `quit.command` (*""*) A host *system command* to be executed when quitting, for example a shell script or executable
 - `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes) being either "*default*", "*kiosk*" or "*classic*"
