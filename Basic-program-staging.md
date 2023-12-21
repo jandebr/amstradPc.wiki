@@ -3,7 +3,7 @@ When a Basic program is `run` from the [program browser](Features#program-browse
 *Staging* allows for a more seamless experience
 
 - When a program ends, instead of entering the Basic prompt, one returns to the program browser
-    > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [kiosk mode](Run-modes#kiosk-mode) where this option is not available
+    > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [discover mode](Run-modes#discover-mode) where this option is not available
 - When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setups are needed (see [Basic IO](#basic-io) below)
 
 
@@ -161,12 +161,12 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 |:---:|:---|:---|
 |7|Basic memory is full (e.g., with `CHAIN MERGE`)|Try increasing code minification via the setting `basic_staging.minify.level` in [javacpc.ini](Config-javacpc.ini#basic-program-staging)|
 |32|File not found|Check for missing or incorrect file references, see [resolving filenames](#resolving-filenames)|
-|33|Failure with `CHAIN MERGE`|Check the [Java console](Features#java-console) for error details|
-|34|Failure with `RUN` or `CHAIN`|Check the [Java console](Features#java-console) for error details|
-|35|Failure with `LOAD`|Check the [Java console](Features#java-console) for error details|
-|36|Failure with `SAVE`|Check the [Java console](Features#java-console) for error details|
-|37|Failure with `OPENIN`, `[LINE] INPUT #9` or `CLOSEIN`|Check the [Java console](Features#java-console) for error details|
-|38|Failure with `CLOSEOUT`, `PRINT #9` or `CLOSEOUT`|Check the [Java console](Features#java-console) for error details|
+|33|Failure with `CHAIN MERGE`|Check the [System logs](Features#system-logs) for error details|
+|34|Failure with `RUN` or `CHAIN`|Check the [System logs](Features#system-logs) for error details|
+|35|Failure with `LOAD`|Check the [System logs](Features#system-logs) for error details|
+|36|Failure with `SAVE`|Check the [System logs](Features#system-logs) for error details|
+|37|Failure with `OPENIN`, `[LINE] INPUT #9` or `CLOSEIN`|Check the [System logs](Features#system-logs) for error details|
+|38|Failure with `CLOSEOUT`, `PRINT #9` or `CLOSEOUT`|Check the [System logs](Features#system-logs) for error details|
 
 
 

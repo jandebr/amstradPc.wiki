@@ -33,7 +33,7 @@ This run mode has full [Amstrad PC API](Features#api) support
 
 `mode=POWERON`
 
-The *poweron* run mode provides the experience of powering on a standalone AmstradPc with color monitor. It exclusively operates in fullscreen and starts with the BASIC start prompt. As with the *discover* mode, it is meant to run programs and play games, not to create or edit programs. The [program browser](Features#program-browser) and other options can be accessed from the context menu
+The *poweron* run mode provides the experience of powering on a standalone *Amstrad PC* with a color monitor. It exclusively operates in fullscreen and starts with the BASIC start prompt. As with the *discover* mode, it is meant to run programs and play games, not to create or edit programs. The [program browser](Features#program-browser) and other options can be accessed from the context menu
 
 This run mode has full [Amstrad PC API](Features#api) support
 

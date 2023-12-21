@@ -7,7 +7,7 @@ This page highlights a selection of *Amstrad PC* features
 
 The integrated *program browser* is designed to navigate through a collection (*repository*) of programs, inspect programs before loading or running. For more details see [program repository](Program-repository) and [program metadata](Program-metadata)
 
-The browser can be accessed at any time by pressing `Ctrl-B` (also available from the `File` or popup menu). When starting *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode), the browser shows up as the home screen
+The browser can be accessed at any time by pressing `Ctrl-B` (also available from the `File` or popup menu). When starting *Amstrad PC* in [discover mode](Run-modes#discover-mode), the browser shows up as the home screen
 
 To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the program collection. You can also choose an alternate navigation by nested facets (as opposed to nested folders) and filter by search
 
@@ -26,7 +26,7 @@ There is a top-left *home* button that takes you back to the *home folder*
 > As a side effect, any program caches are cleared so edits to the [program metadata](Program-metadata) or underlying file system will be effective
 
 To exit the browser, click its top-right *close* button or press `Esc`
-> In [kiosk mode](Run-modes#kiosk-mode), one cannot (accidentally) `Esc` the browser but clicking its *close* button terminates the *Amstrad PC*
+> In [discover mode](Run-modes#discover-mode), one cannot (accidentally) `Esc` the browser but clicking its *close* button terminates the *Amstrad PC*
 
 When navigating, there can be *cover images* shown for programs and/or folders. For details, see [program metadata](Program-metadata) and [program repository](Program-repository). The available display area for *cover images* measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
 
@@ -34,12 +34,12 @@ When navigating to a program and pressing `Enter` (or `Numpad 5`), a *program me
 
 ![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/Program-menu.png)
 
-- `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [discover mode](Run-modes#discover-mode)
 - `Run` Loads the program and immediately runs it
-- `Load` Loads the program and takes you to the *Basic prompt* where you can inspect and modify the source code, save it and run it (without [staging](Basic-program-staging)). Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `Load` Loads the program and takes you to the *Basic prompt* where you can inspect and modify the source code, save it and run it (without [staging](Basic-program-staging)). Not available in [discover mode](Run-modes#discover-mode)
 - `Info` Shows the program information as per the available [program metadata](Program-metadata)
 - `Images` Shows the program images as per the available [program metadata](Program-metadata)
-- `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [kiosk mode](Run-modes#kiosk-mode)
+- `File refs` Opens a utility that lists all file references detected in the program's source code and indicates which of those are (not) linked in the [program metadata](Program-metadata). Not available in [discover mode](Run-modes#discover-mode)
 - `Close` Closes the program menu
 
 Instead of entering the *program menu*, there are keyboard shortcuts for some of the menu options (when available)
@@ -52,7 +52,7 @@ Instead of entering the *program menu*, there are keyboard shortcuts for some of
 
 The *Amstrad PC* can be launched in so-called *run modes*. A *run mode* fits a specific purpose and comes with a corresponding look & feel
 
-For example, the [kiosk mode](Run-modes#kiosk-mode) is designed for playing a collection of programs
+For example, the [discover mode](Run-modes#discover-mode) is designed for playing a collection of programs
 
 For more information, see the [run modes](Run-modes) documentation
 
@@ -181,11 +181,11 @@ To find out how *staging* works and how it can be controlled, see [staging progr
 
 
 
-## Java console
+## System Logs
 
-For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted in the *Java Console*
+For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted via the *System Logs*
 
-The *Java Console* can be accessed from the `Emulator` menu
-> The console is not available in [kiosk mode](Run-modes#kiosk-mode) as it exposes internal details
+The *System Logs* can be accessed from the `Emulator` menu
+> The logs are not available in for example the [discover mode](Run-modes#discover-mode) as it exposes internal details
 
-![Java console](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Java-Console.png)
+![System Logs](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-System-Logs.png)

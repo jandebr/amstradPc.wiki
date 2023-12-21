@@ -26,10 +26,10 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc-ini-write="javacpc.ini" ...
 
 ## Startup overrides
 
-One can override a configuration value in the startup command by setting a system property `javacpc.<key>=<value>`. For example to start the *Amstrad PC* in [kiosk mode](Run-modes#kiosk-mode) with audio muted, one could use
+One can override a configuration value in the startup command by setting a system property `javacpc.<key>=<value>`. For example to start the *Amstrad PC* in [discover mode](Run-modes#discover-mode) with audio muted, one could use
 
 ```
-java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="KIOSK" -Djavacpc.audio="false" ...
+java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="DISCOVER" -Djavacpc.audio="false" ...
 ```
 
 > Note: Startup overrides also persist to the *output configuration file*, when defined
@@ -48,7 +48,7 @@ Documented below are the settings (keys) that were added to support the extra [f
 
 Some general settings
 
-- `mode` (*DEFAULT*) The [run mode](Run-modes) of the application as either *DEFAULT*, *KIOSK* or *CLASSIC*. The value may also be specified in lowercase
+- `mode` (*DESKTOP*) The [run mode](Run-modes) of the application as either *DESKTOP*, *DISCOVER*, *POWERON*, *GT65POWERON* or *CLASSIC*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 - `show_controlkeys` (*true*) Feature toggle for showing available control keys in a screen overlay
 - `show_controlkeys.autohide` (*true*) Feature toggle for automatically hiding control keys information, in particular when a Basic program is being run
@@ -68,7 +68,7 @@ Settings to tweak the (display) performance
 When `display.render.delegate` is *canvas*, the following settings apply
 - `display.render.canvas.maxfps` (*50*) The maximum display render rate, in frames per second
 - `display.render.canvas.keyframe_interval` (*0*) The interval at which the entire frame is re-computed, in seconds. Normally this should not be needed and a value of 0 can be used to disable it
-- `display.render.canvas.log` (*false*) When *true*, some rendering information is logged to console
+- `display.render.canvas.log` (*false*) When *true*, some rendering information is logged
 
 
 
@@ -106,7 +106,7 @@ Settings related to the [staging](Basic-program-staging) of Basic source code pr
 - `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
 - `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more authentic reproduction (for example, binary loading a screen image block by block into the graphics memory)
 - `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
-- `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged to the console
+- `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged
 
 
 
@@ -119,4 +119,4 @@ Settings related to quitting the *Amstrad PC*
 - `quit.animate` (*false*) When *true*, an animation is shown when quitting. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing just `Esc`
 - `quit.animate.message` (*"Goodbye"*) The message shown in animation when quitting. Alternative messages can be concatenated using the pipe character ('|') as the message separator
 - `quit.command` (*""*) A host *system command* to be executed when quitting, for example a shell script or executable
-- `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes) being either "*default*", "*kiosk*" or "*classic*"
+- `quit.command.<mode>` (*""*) Overrides the general `quit.command` for a specific [run mode](Run-modes) being either "*desktop*", "*discover*", "*poweron*", "*gt65poweron*" or "*classic*"
