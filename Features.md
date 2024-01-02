@@ -55,7 +55,7 @@ As with the original Amstrad, two joysticks can be attached. They are referred t
 
 The joysticks can be configured, independently enabled or disabled from the `Emulator` menu
 
-![Joystick configuration](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Joystick-Config.png)
+![Joystick configuration](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Joystick-Configuration.png)
 
 
 
