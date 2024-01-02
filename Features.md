@@ -28,8 +28,6 @@ There is a top-left *home* button that takes you back to the *home folder*
 To exit the browser, click its top-right *close* button or press `Esc`
 > In [entertainment mode](Run-modes#entertainment-mode), one cannot (accidentally) `Esc` the browser but clicking its *close* button terminates the *Amstrad PC*
 
-When navigating, there can be *cover images* shown for programs and/or folders. For details, see [program metadata](Program-metadata) and [program repository](Program-repository). The available display area for *cover images* measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
-
 When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
 ![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/Program-menu.png)
@@ -45,6 +43,20 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 Instead of entering the *program menu*, there are keyboard shortcuts for some of the menu options (when available)
 - `F1` for showing the program information
 - `SPACE` for running the program
+
+
+
+
+## Joystick
+
+*Amstrad PC* supports joysticks or gamepads on Windows, Linux and MacOS using the [JInput](https://github.com/jinput/jinput) library, including popular models such as Microsoft Xbox or Sony PlayStation
+
+As with the original Amstrad, two joysticks can be attached. They are referred to as `Joystick 0` and `Joystick 1`. Both can be enabled and used for gaming, however the `Joystick 0` can also be used to navigate menus
+
+The joysticks can be configured, independently enabled or disabled from the `Emulator` menu
+
+![Joystick configuration](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Joystick-Config.png)
+
 
 
 

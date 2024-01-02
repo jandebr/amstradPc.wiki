@@ -89,3 +89,9 @@ This order is maintained by the [program browser](Features#program-browser) when
 To customize the order, the item names in a folder can be prepended with a numerical sequence number. The *sequence number* is hidden from view in the program browser when the `Hide sequence number` option is enabled in the [browser setup](Features#program-browser). Sequence numbers should be separated from the *displayed name* by either a space (' '), a dot ('.') or an underscore ('_') character. For example `01_Pirates`, `02_Chess` would be shown simply as `Pirates`, `Chess` and in that order
 
 To make this work, all the items in a folder must conform to this naming convention
+
+
+
+### Cover images
+
+A program repository can contain *cover images* for programs (see [program metadata](Program-metadata)) and/or folders. The available display area for cover images measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
