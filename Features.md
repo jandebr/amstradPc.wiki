@@ -13,14 +13,14 @@ To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shif
 
 ![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
 
-To navigate in the browser, use the keyboard
-- `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) to go up, down, left and right
+To navigate in the browser, use the keyboard or the primary joystick (*Joystick 0*)
+- `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) or the assigned `Joystick navigation` to go up, down, left and right
 - `Page Up` to quickly go up a list
 - `Page Down` to quickly go down a list
 - `Home` to jump to the start of a list
 - `End` to jump to the end of a list
-- `Enter` (or `Numpad 5`) to open a *program menu* or choose an option in that menu
-- `Esc` to go back or close a modal window
+- `Enter` (or `Numpad 5`) or the assigned `Joystick button` to open a *program menu* or choose an option in that menu
+- `Esc` or the assigned `Joystick button` to go back or close a modal window
 
 There is a top-left *home* button that takes you back to the *home folder*
 > As a side effect, any program caches are cleared so edits to the [program metadata](Program-metadata) or underlying file system will be effective
@@ -30,7 +30,7 @@ To exit the browser, click its top-right *close* button or press `Esc`
 
 When navigating, there can be *cover images* shown for programs and/or folders. For details, see [program metadata](Program-metadata) and [program repository](Program-repository). The available display area for *cover images* measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
 
-When navigating to a program and pressing `Enter` (or `Numpad 5`), a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
+When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
 ![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/Program-menu.png)
 
@@ -66,7 +66,7 @@ The *Amstrad PC* comes with an API that allows programmatic control and operatio
 
 A good starting point for the *Amstrad PC* API is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradSystem](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/system/AmstradSystem.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
 
-The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and `Listener` interface. See for example [AmstradKeyboard](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/keyboard/AmstradKeyboard.java), [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), [AmstradMemory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemory.java), [AmstradAudio](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/audio/AmstradAudio.java) and [AmstradTape](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/tape/AmstradTape.java)
+The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and `Listener` interface. See for example [AmstradKeyboard](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/keyboard/AmstradKeyboard.java), [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), [AmstradMemory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemory.java), [AmstradAudio](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/audio/AmstradAudio.java), [AmstradJoystick](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/joystick/AmstradJoystick.java) and [AmstradTape](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/tape/AmstradTape.java)
 
 To generate the (public) Javadoc for *Amstrad PC*, follow these steps
 
@@ -91,7 +91,7 @@ The Basic support in *Amstrad PC* can be used "standalone" by other Java applica
 ```java
 BasicCompiler compiler = new LocomotiveBasicCompiler();
 try {
-    CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
+    CharSequence source = IOUtils.readTextFileContents(new File("test.bas"));
     BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
     BasicByteCode byteCode = compiler.compile(sourceCode);
 } catch (IOException e) {
@@ -107,7 +107,7 @@ try {
 ```java
 BasicDecompiler decompiler = new LocomotiveBasicDecompiler();
 try {
-    byte[] bytes = AmstradIO.readBinaryFileContents(new File("test.bin"));
+    byte[] bytes = IOUtils.readBinaryFileContents(new File("test.bin"));
     BasicByteCode byteCode = new LocomotiveBasicByteCode(bytes);
     BasicSourceCode sourceCode = decompiler.decompile(byteCode);
 } catch (IOException e) {
@@ -125,7 +125,7 @@ LocomotiveBasicSourceTokenFactory stf = LocomotiveBasicSourceTokenFactory.getIns
 try {
     BasicKeywordToken END = stf.createBasicKeyword("END");
     BasicKeywordToken GOTO = stf.createBasicKeyword("GOTO");
-    CharSequence source = AmstradIO.readTextFileContents(new File("test.bas"));
+    CharSequence source = IOUtils.readTextFileContents(new File("test.bas"));
     BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
     for (BasicSourceCodeLine line : sourceCode) {
         BasicSourceTokenSequence sequence = line.parse();
