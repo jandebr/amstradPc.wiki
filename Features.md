@@ -13,7 +13,7 @@ To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shif
 
 ![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
 
-To navigate in the browser, use the keyboard or the primary joystick (*Joystick 0*)
+To navigate in the browser, the keyboard or the primary [joystick](#joystick) `Joystick 0` can be used
 - `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) or the assigned `Joystick navigation` to go up, down, left and right
 - `Page Up` to quickly go up a list
 - `Page Down` to quickly go down a list
