@@ -63,13 +63,13 @@ Settings to tweak the (display) performance
 - `lowperformance.allow_display_effect` (*false*) When *true*, the setting `display_effect` (monitor mask) can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_scanlines` (*false*) When *true*, the setting `scanlines` can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_bilinear` (*false*) When *true*, the setting `bilinear` can be toggled when `lowperformance` is set to *true*
+- `display.booster` (*true*) When *true*, the display *vSync* rate is monitored for degradation (this happens on some systems for reasons yet unknown) and an attempt is made to restore it automatically
 - `display.render.delegate` (*classic*) The display render strategy, being either "*classic*", "*staged*" or "*canvas*". One can experiment with these alternative rendering strategies, which may trade off rendering quality for performance. Performance can be inspected by enabling the *system stats OSD* in the monitor settings
 
 When `display.render.delegate` is *canvas*, the following settings apply
 - `display.render.canvas.maxfps` (*50*) The maximum display render rate, in frames per second
 - `display.render.canvas.keyframe_interval` (*0*) The interval at which the entire frame is re-computed, in seconds. Normally this should not be needed and a value of 0 can be used to disable it
 - `display.render.canvas.log` (*false*) When *true*, some rendering information is logged
-- `display.booster` (*true*) When *true*, the display *vSync* rate is monitored for degradation (this happens on some systems for reasons yet unknown) and an attempt is made to restore it automatically
 
 
 
