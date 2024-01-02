@@ -13,7 +13,7 @@ To add a new menu action, follow these steps
 3. Add the action to a menu from within the [AmstradPcMenuMaker](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/AmstradPcMenuMaker.java)
 
 Learn by example
-- [QuitAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/QuitAction.java)
+- [PowerOffAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/PowerOffAction.java)
 - [AmstradSystemColorsDisplayAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/colors/AmstradSystemColorsDisplayAction.java)
 
 

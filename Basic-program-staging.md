@@ -3,7 +3,7 @@ When a Basic program is `run` from the [program browser](Features#program-browse
 *Staging* allows for a more seamless experience
 
 - When a program ends, instead of entering the Basic prompt, one returns to the program browser
-    > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [discover mode](Run-modes#discover-mode) where this option is not available
+    > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [entertainment mode](Run-modes#entertainment-mode) where this option is not available
 - When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setups are needed (see [Basic IO](#basic-io) below)
 
 

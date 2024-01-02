@@ -44,10 +44,8 @@ To install a distribution on a client pc, follow these steps
 ## Run a distribution
 On the client pc, go into the installation folder and run the launcher with Java. Use one of the [run modes](Run-modes) as listed below
 - `java -jar getdown.jar . desktop` for desktop mode
-- `java -jar getdown.jar . discover` for discover mode
-- `java -jar getdown.jar . poweron` for poweron mode
-- `java -jar getdown.jar . gt65poweron` for GT65 poweron mode
-- `java -jar getdown.jar . classic` for classic *JavaCPC* mode
+- `java -jar getdown.jar . entertainment` for entertainment mode
+- `java -jar getdown.jar . javacpc` for classic *JavaCPC* mode
 - `java -jar getdown.jar` to use the same mode from previous run
 
 ![Splash screen of the launcher](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Getdown-Launcher.png)
