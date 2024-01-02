@@ -13,7 +13,7 @@ To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shif
 
 ![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
 
-To navigate in the browser, the keyboard or the primary [joystick](#joystick) `Joystick 0` can be used
+To navigate in the browser, the keyboard or `Joystick 0` can be used (see [joysticks](#joysticks))
 - `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) or the assigned `Joystick navigation` to go up, down, left and right
 - `Page Up` to quickly go up a list
 - `Page Down` to quickly go down a list
@@ -47,11 +47,11 @@ Instead of entering the *program menu*, there are keyboard shortcuts for some of
 
 
 
-## Joystick
+## Joysticks
 
 *Amstrad PC* supports joysticks or gamepads on Windows, Linux and MacOS using the [JInput](https://github.com/jinput/jinput) library, including popular models such as Microsoft Xbox or Sony PlayStation
 
-As with the original Amstrad, two joysticks can be attached. They are referred to as `Joystick 0` and `Joystick 1`. Both can be enabled and used for gaming, however the `Joystick 0` can also be used to navigate menus
+As with the original Amstrad, up to two joysticks can be attached. They are referred to as `Joystick 0` and `Joystick 1`. Both can be enabled and used for gaming, however the `Joystick 0` can also be used to navigate menus
 
 The joysticks can be configured, independently enabled or disabled from the `Emulator` menu
 
