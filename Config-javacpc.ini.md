@@ -63,6 +63,7 @@ Settings to tweak the (display) performance
 - `lowperformance.allow_display_effect` (*false*) When *true*, the setting `display_effect` (monitor mask) can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_scanlines` (*false*) When *true*, the setting `scanlines` can be toggled when `lowperformance` is set to *true*
 - `lowperformance.allow_bilinear` (*false*) When *true*, the setting `bilinear` can be toggled when `lowperformance` is set to *true*
+- `images.cache_capacity` (*20*) The maximum number of images to keep in memory cache
 - `display.booster` (*true*) When *true*, the display *vSync* rate is monitored for degradation (this happens on some systems for reasons yet unknown) and an attempt is made to restore it automatically
 - `display.render.delegate` (*classic*) The display render strategy, being either "*classic*", "*staged*" or "*canvas*". One can experiment with these alternative rendering strategies, which may trade off rendering quality for performance. Performance can be inspected by enabling the *system stats OSD* in the monitor settings
 
@@ -93,7 +94,6 @@ Settings related to the [program repository](Program-repository) and how it is a
 
 Settings related to the *User Interface* of the [program browser](Features#program-browser)
 
-- `program_browser.cover_images.cache_capacity` (*10*) The maximum number of cover images to keep in memory cache
 - `program_browser.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
 - `program_browser.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
 - `program_browser.theme.*` A group of settings defining visual properties of the program browser including colors
