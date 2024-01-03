@@ -115,8 +115,6 @@ Settings related to the [staging](Basic-program-staging) of Basic source code pr
 
 Settings related to powering off the *Amstrad PC*
 
-> Note: These settings don't apply when closing the native application window, which instantly terminates the *Amstrad PC*
-
 - `poweroff.animate.message` (*"Goodbye"*) The message shown in animation when powering off. Alternative messages can be concatenated using the pipe character ('|') as the message separator. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing just `Esc`
 - `poweroff.command` (*""*) A host *system command* to be executed when powering off, for example a shell script or executable
 - `poweroff.command.<mode>` (*""*) Overrides the general `poweroff.command` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
