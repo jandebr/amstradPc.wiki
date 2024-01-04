@@ -50,8 +50,6 @@ Some general settings
 
 - `mode` (*DESKTOP*) The [run mode](Run-modes) of the application as either *DESKTOP*, *ENTERTAINMENT* or *JAVACPC*. The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
-- `show_controlkeys` (*true*) Feature toggle for showing available control keys in a screen overlay
-- `show_controlkeys.autohide` (*true*) Feature toggle for automatically hiding control keys information, in particular when a Basic program is being run
 
 
 
