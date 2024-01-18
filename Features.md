@@ -60,6 +60,19 @@ The joysticks can be configured, independently enabled or disabled from the `Emu
 
 
 
+## Onscreen keyboard
+
+*Amstrad PC* supports keyboard entry without requiring a physical keyboard but instead using the `Joystick 0` (see [joysticks](#joysticks)). An *onscreen keyboard* can be shown by pressing the assigned `keyboard` joystick button (or from the popup menu, or from the `Emulator` menu)
+
+In fullscreen mode and depending on available space, the keyboard will be shown next to the monitor. Alternatively, the keyboard will be shown as a monitor display overlay
+
+![Onscreen keyboard fullscreen](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Onscreen-Keyboard-Fullscreen.png)
+
+![Onscreen keyboard overlay](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Onscreen-Keyboard-Overlay.png)
+
+
+
+
 ## Run modes
 
 The *Amstrad PC* can be launched in so-called *run modes*. A *run mode* fits a specific purpose and comes with a corresponding look & feel
