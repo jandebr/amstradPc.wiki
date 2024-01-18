@@ -51,7 +51,7 @@ Instead of entering the *program menu*, there are keyboard shortcuts for some of
 
 *Amstrad PC* supports joysticks or gamepads on Windows, Linux and MacOS using the [JInput](https://github.com/jinput/jinput) library, including popular models such as Microsoft Xbox or Sony PlayStation
 
-As with the original Amstrad, up to two joysticks can be attached. They are referred to as `Joystick 0` and `Joystick 1`. Both can be enabled and used for gaming, however the `Joystick 0` can also be used to navigate menus
+As with the original Amstrad, up to two joysticks can be attached. They are referred to as `Joystick 0` and `Joystick 1`. Both can be enabled and used for gaming, however the `Joystick 0` can also be used to navigate menus or for controlling the onscreen keyboard
 
 The joysticks can be configured, independently enabled or disabled from the `Emulator` menu
 
