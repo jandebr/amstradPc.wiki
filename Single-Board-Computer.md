@@ -1,6 +1,6 @@
-The *Amstrad PC* software has been demonstrated to work on lower-end devices such as the [Odroid](https://www.hardkernel.com/), a *single-board computer* (SBC) very similar to the *Raspberry Pi*
+The *Amstrad PC* software has been demonstrated to work on *single-board computer* (SBC) in particular the [Odroid](https://www.hardkernel.com/), a device series very similar to the *Raspberry Pi*
 
-The ambition was to run the emulator in fullscreen on a FullHD monitor (1080p) with image smoothing (bilinear effect), full-gate array and monitor effect enabled. This was impossible using the original *JavaCPC* emulator as its rendering performance turned out too poor (4fps) and choking the emulated *Processor*
+The ambition was to run the emulator in fullscreen on a FullHD monitor (1080p) with image smoothing (bilinear effect), full-gate array and monitor effect enabled. This was impossible using the original *JavaCPC* emulator as its rendering performance proved too poor (4fps) and choking the emulated *Processor*
 
 
 
@@ -29,11 +29,11 @@ I tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
 
 I tested with the OpenJDK installed on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) but found that when connected with a 4K capable monitor, the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
 
-A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I could set and fix the desktop resolution to 1080p, which is a sufficient quality (upscaling if any by the external monitor device). I chose the `Xfce` desktop environment because it is very low in resources. Good fullscreen performance for most programs can be obtained by setting `display.render.delegate` to `canvas` in the *Amstrad PC* [config file](Config-javacpc.ini)
+A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I could set and fix the desktop resolution to 1080p, which is a sufficient quality (upscaling if any by the external monitor device). I chose the *Xfce* desktop environment because it is very lightweight. To achieve the good fullscreen performance, the [setting](Config-javacpc.ini#performance-settings) `display.render.delegate` must be set to `canvas`
 
 > It seems there is not much GPU hardware optimization from Java on the Odroid, making the *classic* rendering strategy not a good option. The *canvas* rendering strategy on the other hand is more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
-One problem with the Arch Linux ARM distros is that by default multiple audio sources in Java is broken and so *Amstrad PC* wouldn't make any sound. A solution is provided by Keith Packard in his blog post [Java Sound on Linux](https://keithp.com/blogs/Java-Sound-on-Linux/). In short, one has to enable user-space mixing on ALSA with the 'dmix' plugin. With the sound card having number 0 in the Odroid, the needed configuration in `/etc/asound.conf` is as follows
+One problem with the Arch Linux ARM distros is that by default multiple audio sources in Java is broken and so *Amstrad PC* wouldn't make any sound. A solution is provided thanks to Keith Packard in his blog post [Java Sound on Linux](https://keithp.com/blogs/Java-Sound-on-Linux/). In short, one has to enable user-space mixing on ALSA with the 'dmix' plugin. With the sound card having number 0 in the Odroid, the needed configuration in `/etc/asound.conf` is as follows
 
 ```
 pcm.!default {
@@ -67,6 +67,10 @@ ctl.!default {
     card 0
 }
 ```
+
+Neither Odroid model has an on-board Bluetooth receiver. For wireless joystick connectivity, I used an Bluetooth USB adapter
+
+> The Linux distro comes with the *Blueman* Bluetooth manager, which can be invoked from the *Amstrad PC* Joystick settings
 
 To further enhance the experience of a standalone emulator, I set the [entertainment](Run-modes#entertainment-mode) run mode, made *Amstrad PC* to run at startup, shutdown the machine on termination with a shell script (see [power off](Config-javacpc.ini#power-off) settings) and customized the Odroid casing :-)
 
