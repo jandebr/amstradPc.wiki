@@ -6,11 +6,11 @@ This wasn't possible using the original *JavaCPC* emulator as its rendering perf
 
 ## Odroid
 
-I tested *Amstrad PC* on an Odroid C4 (4 core CPU) and on the more powerful Odroid N2+ (6 core CPU), both featuring the 
+I tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
 
 `Odroid C4`
 
-- quad-core Cortex-A55 (2.0Ghz without thermal throttling)
+- Quad-core Cortex-A55 CPU (2.0Ghz without thermal throttling)
 - Mali-G31 GPU
 - 4GB of DDR4 RAM
 
@@ -19,8 +19,8 @@ I tested *Amstrad PC* on an Odroid C4 (4 core CPU) and on the more powerful Odro
 
 `Odroid N2+`
 
-- quad-core ARM Cortex-A73 (2.4Ghz without thermal throttling)
-- dual core Cortex-A53 (2.0Ghz without thermal throttling)
+- Quad-core ARM Cortex-A73 CPU (2.4Ghz without thermal throttling)
+- Dual-core Cortex-A53 (2.0Ghz without thermal throttling)
 - Mali-G52 GPU
 - 4GB of DDR4 RAM
 
@@ -28,7 +28,7 @@ I tested *Amstrad PC* on an Odroid C4 (4 core CPU) and on the more powerful Odro
 
 
 
-### Setup
+Setup
 
 linux distro...
 
