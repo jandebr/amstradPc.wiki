@@ -14,7 +14,7 @@ I tested *Amstrad PC* on an Odroid C4 (4 core CPU) and on the more powerful Odro
 - Mali-G31 GPU
 - 4GB of DDR4 RAM
 
-![Odroid C4](https://github.com/jandebr/amstradPc/blob/main/docs/odroidc4.jpg)
+![Odroid C4](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidc4.jpg)
 
 
 `Odroid N2+`
@@ -24,7 +24,7 @@ I tested *Amstrad PC* on an Odroid C4 (4 core CPU) and on the more powerful Odro
 - Mali-G52 GPU
 - 4GB of DDR4 RAM
 
-![Odroid N2+](https://github.com/jandebr/amstradPc/blob/main/docs/odroidn2plus.jpg)
+![Odroid N2+](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus.jpg)
 
 
 
