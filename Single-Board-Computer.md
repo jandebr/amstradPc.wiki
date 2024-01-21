@@ -1,6 +1,6 @@
 The *Amstrad PC* software has been demonstrated to work on *single-board computer* (SBC) in particular the [Odroid](https://www.hardkernel.com/), a device series very similar to the *Raspberry Pi*
 
-The ambition was to run the emulator in fullscreen on a FullHD monitor (1080p) with image smoothing (bilinear effect), full-gate array and monitor effect enabled. This was impossible using the original *JavaCPC* emulator as its rendering performance proved too poor (4fps) and choking the emulated *Processor*
+The ambition was to run the emulator in fullscreen on a monitor or a TV with image smoothing (bilinear effect), full-gate array and monitor effect enabled. This was impossible using the original *JavaCPC* emulator as its rendering performance proved too poor (4 fps at most) and choking the emulated *Processor*
 
 
 
@@ -36,7 +36,7 @@ A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid]
 - `lowperformance.allow_scanlines` set to *true*
 - `lowperformance.allow_bilinear` set to *true*
 - `display.render.delegate` set to *canvas*
-- `display.render.canvas.maxfps` set to *25*
+- `display.render.canvas.maxfps` set to *25* (optional, to give the CPU some slack as it heats up quickly)
 
 > It seems there is not much use of GPU hardware optimization by OpenJDK in this setup (especially antialiasing / image smoothing proved problematic). This makes the *classic* rendering strategy (the one employed by *JavaCPC*) not a viable option. The *canvas* rendering strategy on the other hand is optimized in software and more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
@@ -79,6 +79,6 @@ Wireless joystick connectivity is possible using a Bluetooth USB adapter (neithe
 
 > The Linux distro comes with the *Blueman* Bluetooth manager, which can be invoked from the *Amstrad PC* Joystick settings
 
-To further enhance the experience of a standalone emulator, I set the [entertainment](Run-modes#entertainment-mode) run mode, made *Amstrad PC* to run at startup, shutdown the machine on termination with a shell script (see [power off settings](Config-javacpc.ini#power-off)) and customized the Odroid casing :-)
+To further enhance the experience of a standalone emulator, I set the [entertainment](Run-modes#entertainment-mode) run mode, made *Amstrad PC* to run at startup, shutdown the machine on termination with a simple shell script (see [power off settings](Config-javacpc.ini#power-off)) and customized the Odroid casing :-)
 
 ![Odroid N2+ custom casing](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus-cpc464.jpg)
