@@ -1,6 +1,6 @@
 The *Amstrad PC* software has been demonstrated to work on lower-end devices such as the [Odroid](https://www.hardkernel.com/), a *single-board computer* (SBC) very similar to the *Raspberry Pi*
 
-This wasn't possible using the original *JavaCPC* emulator as its rendering performance was too poor, choking the emulated *Processor*
+The ambition was to run the emulator in fullscreen on a FullHD monitor (1080p) with image smoothing (bilinear effect), full-gate array and monitor effect enabled. This was impossible using the original *JavaCPC* emulator as its rendering performance turned out too poor (4fps) and choking the emulated *Processor*
 
 
 
@@ -27,11 +27,43 @@ I tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
 ![Odroid N2+](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus.jpg)
 
 
+I tested with the OpenJDK installed on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) but found that when connected with a 4K capable monitor, the desktop resolution would be fixed to 4K resulting in the rendering and input responsiveness being too sow
 
-Setup
+Good support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I could set and fix the desktop resolution to 1080p, which is sufficient quality (upscaling to 4K by the monitor device). I chose the `Xfce` desktop environment because it is a very low in resources. Good fullscreen performance for most programs can be obtained by setting `display.render.delegate` to `canvas` in the *Amstrad PC* [config file](Config-javacpc.ini) `javacpc.ini`
 
-linux distro...
+> It seems there is not much GPU hardware optimization from Java on the Odroid, making the *classic* rendering strategy not a good option. The *canvas* rendering strategy on the other hand is more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
-audio setup/fix...
+One problem with the Arch Linux ARM distros is that by default multiple audio sources in Java is broken and so *Amstrad PC* wouldn't make any sound. A solution is provided by Keith Packard in his blog post [Java Sound on Linux](https://keithp.com/blogs/Java-Sound-on-Linux/). In short, one has to enable user-space mixing on ALSA with the 'dmix' plugin. With sound card being on number 0 in the Odroid, the needed configuration in `/etc/asound.conf` is as follows
 
-javacpc settings...
+```
+pcm.!default {
+    type plug
+    slave.pcm "dmixer"
+}
+
+pcm.dmixer  {
+    type dmix
+    ipc_key 1024
+    slave {
+        pcm "hw:0,0"
+        period_time 0
+        period_size 1024
+        buffer_size 4096
+        rate 44100
+    }
+    bindings {
+        0 0
+        1 1
+    }
+}
+
+ctl.dmixer {
+    type hw
+    card 0
+}
+
+ctl.!default {
+    type hw
+    card 0
+}
+```
