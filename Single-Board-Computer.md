@@ -27,11 +27,18 @@ I successfully tested *Amstrad PC* on the Odroid C4 and on the more powerful Odr
 ![Odroid N2+](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus.jpg)
 
 
-I ran the *Amstrad PC* with OpenJDK on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) and this worked out quite well. However I found that when connected over HDMI with a 4K capable monitor (TV), the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
+I ran the *Amstrad PC* with OpenJDK on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) and this worked out quite well in general. However I found that when connected over HDMI with a 4K capable monitor (TV), the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
 
-A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I chose the *Xfce* desktop environment because it is very lightweight. The desktop resolution can be set to 1080p (upscaling if any by the external monitor). To achieve the good fullscreen performance, the setting `display.render.delegate` must be set to `canvas` (see [performance](Config-javacpc.ini#performance-settings) settings)
+A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I chose the *Xfce* desktop environment because it is very lightweight. The desktop resolution can be set to 1080p (upscaling if any by the external monitor). To achieve the good fullscreen performance, I needed to tune the following *Amstrad PC* [performance settings](Config-javacpc.ini#performance-settings)
 
-> It seems there is not much GPU hardware optimization from Java on the Odroid, making the *classic* rendering strategy not a good option. The *canvas* rendering strategy on the other hand is more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
+- `lowperformance` set to *true*
+- `lowperformance.allow_display_effect` set to *true*
+- `lowperformance.allow_scanlines` set to *true*
+- `lowperformance.allow_bilinear` set to *true*
+- `display.render.delegate` set to *canvas*
+- `display.render.canvas.maxfps` set to *25*
+
+> It seems there is not much use of GPU hardware optimization by OpenJDK in this setup (especially antialiasing / image smoothing proved problematic). This makes the *classic* rendering strategy (the one employed by *JavaCPC*) not a viable option. The *canvas* rendering strategy on the other hand is optimized in software and more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
 One problem with the Arch Linux ARM distros is that by default multiple audio sources in Java is broken and so *Amstrad PC* wouldn't make any sound. A solution is provided thanks to Keith Packard in his blog post [Java Sound on Linux](https://keithp.com/blogs/Java-Sound-on-Linux/). In short, one has to enable user-space mixing on ALSA with the 'dmix' plugin. With the sound card having number 0 in the Odroid, the needed configuration in `/etc/asound.conf` is as follows
 
@@ -72,6 +79,6 @@ Wireless joystick connectivity is possible using a Bluetooth USB adapter (neithe
 
 > The Linux distro comes with the *Blueman* Bluetooth manager, which can be invoked from the *Amstrad PC* Joystick settings
 
-To further enhance the experience of a standalone emulator, I set the [entertainment](Run-modes#entertainment-mode) run mode, made *Amstrad PC* to run at startup, shutdown the machine on termination with a shell script (see [power off](Config-javacpc.ini#power-off) settings) and customized the Odroid casing :-)
+To further enhance the experience of a standalone emulator, I set the [entertainment](Run-modes#entertainment-mode) run mode, made *Amstrad PC* to run at startup, shutdown the machine on termination with a shell script (see [power off settings](Config-javacpc.ini#power-off)) and customized the Odroid casing :-)
 
 ![Odroid N2+ custom casing](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus-cpc464.jpg)
