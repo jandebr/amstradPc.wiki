@@ -29,7 +29,7 @@ I successfully tested *Amstrad PC* on the Odroid C4 and on the more powerful Odr
 
 I ran the *Amstrad PC* with OpenJDK on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) and this worked out quite well. However I found that when connected over HDMI with a 4K capable monitor (TV), the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
 
-A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I chose the *Xfce* desktop environment because it is very lightweight. The desktop resolution can be set to 1080p (upscaling if any by the external monitor). To achieve the good fullscreen performance, the setting `display.render.delegate` must be set to `canvas` (see [settings](Config-javacpc.ini#performance-settings))
+A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I chose the *Xfce* desktop environment because it is very lightweight. The desktop resolution can be set to 1080p (upscaling if any by the external monitor). To achieve the good fullscreen performance, the setting `display.render.delegate` must be set to `canvas` (see [performance](Config-javacpc.ini#performance-settings) settings)
 
 > It seems there is not much GPU hardware optimization from Java on the Odroid, making the *classic* rendering strategy not a good option. The *canvas* rendering strategy on the other hand is more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
