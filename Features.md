@@ -68,8 +68,6 @@ In fullscreen mode and depending on available space, the keyboard will be shown 
 
 ![Onscreen keyboard fullscreen](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Onscreen-Keyboard-Fullscreen.png)
 
-![Onscreen keyboard overlay](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Onscreen-Keyboard-Overlay.png)
-
 
 
 
