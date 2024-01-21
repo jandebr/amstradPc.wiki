@@ -6,7 +6,7 @@ The ambition was to run the emulator in fullscreen on a FullHD monitor (1080p) w
 
 ## Odroid
 
-I tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
+I successfully tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
 
 `Odroid C4`
 
@@ -27,7 +27,7 @@ I tested *Amstrad PC* on the Odroid C4 and on the more powerful Odroid N2+
 ![Odroid N2+](https://github.com/jandebr/amstradPc/blob/main/docs/sbc/odroidn2plus.jpg)
 
 
-I tested with the OpenJDK installed on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) and this worked out quite well. However I found that when connected over HDMI with a 4K capable monitor (TV), the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
+I ran the *Amstrad PC* with OpenJDK on a few Linux distros including those offered by [Hardkernel](https://www.hardkernel.com/) and this worked out quite well. However I found that when connected over HDMI with a 4K capable monitor (TV), the desktop resolution would be fixed to 4K as well, resulting in the rendering and input responsiveness being too slow
 
 A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid](https://archdroid.org/). I could set and fix the desktop resolution to 1080p (upscaling if any by the external monitor device). I chose the *Xfce* desktop environment because it is very lightweight. To achieve the good fullscreen performance, the setting `display.render.delegate` must be set to `canvas` (see [settings](Config-javacpc.ini#performance-settings))
 
