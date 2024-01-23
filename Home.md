@@ -30,20 +30,20 @@ This software is 100% pure Java. It is created using the Java Development Kit (J
 *Amstrad PC* provides several enhancements over *JavaCPC* / *JEMU*
 
 - Complete keyboard mapping
-- Optimized fullscreen rendering
-- Integrated Basic program browser
-- Instant loading and saving of Basic programs
-- Quick access to program info depending on available metadata
-- Basic IO instructions ported to the host filesystem
-- Insights into Basic memory allocation
-- Onscreen popup menu
 - Onscreen keyboard
+- Onscreen popup menu
 - Joystick support including popular gamepads (Xbox, PS)
-- Run modes to accomodate different uses
-- Extensible and easily integrated using pure Java code
+- Instant loading and saving of Basic programs
+- Insights into Basic memory allocation
+- Integrated program browser
+- Quick access to program info
+- Basic IO against the host filesystem
+- Multiple run modes
+- Extend and integrate using pure Java code
 	- A clean API to *Amstrad PC*
-	- Parser, compiler and decompiler for Locomotive Basic
 	- Customizable displays rendered with Java AWT
+	- Parser, compiler and decompiler for Locomotive Basic
+- Optimized fullscreen rendering
 - Many stability fixes
 
 For more information see the [Features](Features) documentation
@@ -58,7 +58,7 @@ For more information see the [Features](Features) documentation
 Getting started with *Amstrad PC* is a simple three-step process
 
 1. Obtain source code from [github](https://github.com/jandebr/amstradPc)
-2. Build with Ant `ant -buildfile ant.xml package`, which produces `dist/amstradPc.jar`
+2. Build with Ant `ant -buildfile ant.xml package` to produce an updated `dist/amstradPc.jar` (or use the provided jar)
 3. Run with Java `java -Djava.library.path=system/jinput -jar dist/amstradPc.jar`, which uses the provided [config file](Config-javacpc.ini) `javacpc.ini`
 
 Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [distribution](Distribute-using-getdown) documentation
