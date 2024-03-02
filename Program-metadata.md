@@ -110,7 +110,8 @@ All metadata is informational and optional, except the `FILEREFS` may be require
     - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
     - `FILEREFS[]: target.bas` to support for example `CHAIN MERGE ""`
 - `FLAGS` A comma-separated list of flags. The following flags are supported
-    - "*NO-LAUNCH*" to disable `load` or `run` menu options in the [program browser](Features#program-browser) (e.g., when the code is still being worked on)
+    - "*HIDE*" to hide this program in the [program browser](Features#program-browser)
+    - "*NO-LAUNCH*" to disable `load` or `run` menu options in the [program browser](Features#program-browser)
     - "*NO-STAGE*" to disable [staging](Basic-program-staging) for this program
 
 
