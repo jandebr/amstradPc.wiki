@@ -82,7 +82,7 @@ For illustration, a visual representation of (most parts of) this file in the [p
 
 ## List of metadata
 
-All metadata is informational and optional, except the `FILEREFS` may be required to properly run the program
+All metadata is informative and optional, except the `FILEREFS` may be required to properly run the program
 
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
 - `NAME` The original name of the program. May be different than the filename, for example as the file system may not allow certain characters
