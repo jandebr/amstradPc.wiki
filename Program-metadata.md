@@ -105,8 +105,8 @@ All metadata is informational and optional, except the `FILEREFS` may be require
     - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
 - `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) must be relative to the location of the metadata file. The source filename is case sensitive. The character '!' as sometimes used in the source code must not be included and spaces should be escaped e.g. `FILEREFS[DINOSAURS\ 1]`. The filename can be empty to denote the "next program on tape". Some example variations to `FILEREFS` lines
-    - `FILEREFS[source$]: target` to support for example `OPENOUT "source$"`
-    - `FILEREFS[source$]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source$"`
+    - `FILEREFS[source]: target` to support for example `OPENOUT "source"`
+    - `FILEREFS[source]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source"`
     - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
     - `FILEREFS[]: target.bas` to support for example `CHAIN MERGE ""`
 - `FLAGS` A comma-separated list of flags. The following flags are supported
@@ -121,10 +121,10 @@ All metadata is informational and optional, except the `FILEREFS` may be require
 The *program metadata* is used on several places in the *Amstrad PC*
 
 - Most noticeably in the [program browser](Features#program-browser)
-    - Shows the original program name in all panels
+    - Shows the original program name
     - Shows the program cover image (if any) while browsing
     - Makes all metadata information accessible behind the menu options `Info`, `Images` and `File refs`
-- When a program is run, pressing `F1` pauses the game and opens up an information panel where for example the controls are listed for quick reference
+- When a program is run, pressing `F1` pauses the game and opens up a window where for example the user controls can be consulted
 - When a program is [staged](Basic-program-staging) for running, the `FILEREFS` are used to support any [Basic IO](Basic-program-staging#basic-io) instructions in the program's code
 
 
@@ -133,16 +133,16 @@ Example *cover image* in the program browser
 ![Program cover image](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
 
 
-Example *info panel* in the program browser
+Example *info window* in the program browser
 
 ![Program info](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
 
 
-Example *images panel* in the program browser
+Example *images window* in the program browser
 
 ![Program images](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Images.png)
 
 
-Example *file references panel* in the program browser
+Example *file references window* in the program browser
 
 ![Program file references](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Filerefs.png)
