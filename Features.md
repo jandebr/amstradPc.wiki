@@ -41,7 +41,7 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 - `Close` Closes the program menu
 
 Instead of entering the *program menu*, there are keyboard shortcuts for some of the menu options (when available)
-- `F1` for showing the program information
+- `Ctrl+F1` for showing the program information
 - `SPACE` for running the program
 
 

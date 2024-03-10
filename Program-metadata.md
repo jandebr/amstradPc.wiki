@@ -126,7 +126,7 @@ The *program metadata* is used on several places in the *Amstrad PC*
     - Shows the original program name
     - Shows the program cover image (if any) while browsing
     - Makes all metadata information accessible behind the menu options `Info`, `Images` and `File refs`
-- When a program is run, pressing `F1` pauses the game and opens up a window where for example the user controls can be consulted
+- When a program is run, pressing `Ctrl+F1` pauses the game and opens up a window where for example the user controls can be consulted
 - When a program is [staged](Basic-program-staging) for running, the `FILEREFS` are used to support any [Basic IO](Basic-program-staging#basic-io) instructions in the program's code
 
 
