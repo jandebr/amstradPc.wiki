@@ -100,12 +100,9 @@ A program repository can contain *cover images* for programs (see [program metad
 
 
 ### Linked folders
-In the subfolder per program layout, a folder can link to another folder on a different location. The effect is that the [program browser](Features#program-browser) will list the contents of the *target folder* under the linking folder. This method can be used to list a program in different locations of the repository, without duplicating the program's resources
+In the subfolder per program layout, a folder can link to another folder on a different location. The effect is that the [program browser](Features#program-browser) will list the contents of the *target folder* under the linking folder. This method can be used to list a program in different locations of the repository, without duplicating the program's files
 
-To link from subfolder `/Games/Best Games/Pirates` to subfolder `/Games/Tape A/01_Pirates`, create a single file named `LINK` inside the folder `/Games/Best Games/Pirates`
-
-The contents of the *link file* is a single line of text, containing the relative location of the *target subfolder*
-Example:
+For example, to link from subfolder `/Games/Best Games/Pirates` to subfolder `/Games/Tape A/01_Pirates` containing the actual program files, create a single file named `LINK` inside the folder `/Games/Best Games/Pirates`. The contents of the *link file* is a single line of text, containing the relative location of the *target subfolder*
 
 ```
 ../../Tape A/01_Pirates

@@ -84,7 +84,7 @@ For illustration, a visual representation of (most parts of) this file in the [p
 
 All metadata is informative and optional, except the `FILEREFS` may be required to properly run the program
 
-- `INCLUDE` Path to another metadata file whose metadata is included, relative to the location of the referencing metadata file. The include method can be used to avoid duplication or for loader programs. Included keys are overridden when explicitely defined in the metadata of the referencing metadata file
+- `INCLUDE` Path to another metadata file whose key/values are included. The path is relative to the location of the referencing metadata file. The include method can be used to avoid duplications or for loader programs. Included keys are overridden when explicitely defined in the metadata of the referencing metadata file
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
 - `NAME` The original name of the program. May be different than the filename, for example as the file system may not allow certain characters
 - `AUTHOR` The author(s) of the program
