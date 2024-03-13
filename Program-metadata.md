@@ -2,15 +2,15 @@ An *Amstrad program* can be described and documented by a companion file called 
 
 The location and name of the metadata file is as follows (see also [program repository](Program-repository))
 
-- If every program has its own folder, the filename can be chosen but must end with `.amd`
-- If multiple programs are in one folder, the filename must equal the program's filename but end with `.amd`. For example, for a program `pac-man.bas` the corresponding metadata file is `pac-man.amd`
+- If every program has its own folder, the filename can be chosen but should end with `.amd`
+- If multiple programs are in one folder, the filename should equal the program's filename but end with `.amd`. For example, for a program `pac-man.bas` the corresponding metadata file is `pac-man.amd`
 
 
 
 
 ## File format
 
-The file is a plain text file that follows the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html#load-java.io.Reader-) `key: value` line format
+The metadata file is a plain text file that follows the Java [Properties](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html#load-java.io.Reader-) `key: value` line format. A line starting with `#` is commented out
 
 Inside a *value* there can be a few special characters
 
@@ -84,6 +84,7 @@ For illustration, a visual representation of (most parts of) this file in the [p
 
 All metadata is informative and optional, except the `FILEREFS` may be required to properly run the program
 
+- `INCLUDE` Path to another metadata file, relative to the location of the metadata file, whose metadata is included. It can be used to avoid duplication or for loader programs. Included keys are overridden when explicitely defined in the metadata
 - `TYPE` The type of program. For now only a single value is supported "*LOCOMOTIVE BASIC PROGRAM*"
 - `NAME` The original name of the program. May be different than the filename, for example as the file system may not allow certain characters
 - `AUTHOR` The author(s) of the program
@@ -104,7 +105,7 @@ All metadata is informative and optional, except the `FILEREFS` may be required 
     - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
     - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-- `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) must be relative to the location of the metadata file. The source filename is case sensitive. The character '!' as sometimes used in the source code must not be included and spaces should be escaped e.g. `FILEREFS[DINOSAURS\ 1]`. The filename can be empty to denote the "next program on tape". Some example variations to `FILEREFS` lines
+- `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) is relative to the location of the metadata file. The source filename is case sensitive. The character '!' as sometimes used in the source code must not be included and spaces should be escaped e.g. `FILEREFS[DINOSAURS\ 1]`. The filename can be empty to denote the "next program on tape". Some example variations to `FILEREFS` lines
     - `FILEREFS[source]: target` to support for example `OPENOUT "source"`
     - `FILEREFS[source]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source"`
     - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
