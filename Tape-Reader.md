@@ -3,16 +3,16 @@ The *Amstrad PC* includes the *Amstrad Tape Reader*, a software that restores Am
 
 ## Screenshots
 Setup screen
-![screenshot](https://github.com/jandebr/amstradTapeReader/blob/main/screenshots/AmstradPC-TapeReader-Configure.png)
+![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Configure.png)
 
-Results screen, featuring [Amstrad PC](https://github.com/jandebr/amstradPc) for code emulation
-![screenshot](https://github.com/jandebr/amstradTapeReader/blob/main/screenshots/AmstradPC-TapeReader-Emulator.png)
+Results screen, featuring *Amstrad PC* for code emulation
+![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Emulator.png)
 
 Code inspection shows the lineage from source code over byte code to audio samples
-![screenshot](https://github.com/jandebr/amstradTapeReader/blob/main/screenshots/AmstradPC-TapeReader-Code-Inspection.png)
+![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Code-Inspection.png)
 
 Integrated code and metadata editor
-![screenshot](https://github.com/jandebr/amstradTapeReader/blob/main/screenshots/AmstradPC-TapeReader-Code-Editor.png)
+![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Code-Editor.png)
 
 
 ## WAV file assumptions
