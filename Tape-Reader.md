@@ -1,4 +1,4 @@
-The *Amstrad PC* includes the *Amstrad Tape Reader*, a software that restores Amstrad Basic source code from tape recordings (WAV files)
+The *Amstrad Tape Reader* is a software that restores Amstrad Basic source code from tape recordings (WAV files)
 
 
 ## Screenshots
