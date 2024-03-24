@@ -2,13 +2,13 @@ The *Amstrad Tape Reader* is a software that restores Amstrad Basic source code 
 
 
 ## Screenshots
-Setup screen
+Configuration screen
 ![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Configure.png)
 
 Results screen, featuring *Amstrad PC* for code emulation
 ![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Emulator.png)
 
-Code inspection shows the lineage from source code over byte code to audio samples
+Code inspection, tracing source code to byte code to audio samples
 ![screenshot](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-TapeReader-Code-Inspection.png)
 
 Integrated code and metadata editor
