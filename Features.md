@@ -84,99 +84,16 @@ For more information, see the [run modes](Run-modes) documentation
 
 ## API
 
-The *Amstrad PC* comes with an API that allows programmatic control and operation, makes it [extensible](Extending-Amstrad-PC) and easy to integrate in other Java applications
-> Every *Amstrad PC* menu action is also supported via the API and both are kept in sync with the internal state of the *Amstrad PC*. In future versions, more menu options from *JavaCPC* may become available in the *Amstrad PC* and the API
+An important objective of *Amstrad PC* was to define a clean and modular API, which abstracts the concrete implementation and making it easier and more stable to integrate in other applications
 
-A good starting point for the *Amstrad PC* API is the (abstract) class [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java). Instances of `AmstradPc` can be obtained from the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java) which provides global information such as the [run mode](Run-modes) (as [AmstradSystem](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/system/AmstradSystem.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
-
-The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and `Listener` interface. See for example [AmstradKeyboard](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/keyboard/AmstradKeyboard.java), [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), [AmstradMemory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemory.java), [AmstradAudio](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/audio/AmstradAudio.java), [AmstradJoystick](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/joystick/AmstradJoystick.java) and [AmstradTape](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/tape/AmstradTape.java)
-
-To generate the (public) Javadoc for *Amstrad PC*, follow these steps
-
-1. Obtain source code from [github](https://github.com/jandebr/amstradPc)
-2. Generate Javadoc with Ant `ant -buildfile ant-javadoc.xml `, which produces `docs/javadoc`
-3. Open `docs/javadoc/index.html` in a browser
-
-
-
-
-## Locomotive Basic
-
-An instance of `AmstradPc` references an (abstract) [BasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicRuntime.java) that is the API interface to the *Basic runtime environment*. Via this interface, Basic programs can be fast-loaded into Basic memory or exported from Basic memory. It also provides a reference to a [BasicCompiler](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicCompiler.java) and [BasicDecompiler](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicDecompiler.java) for the [BasicLanguage](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/BasicLanguage.java) of the `BasicRuntime`
-
-For the time being, there is a single implementation [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java) supporting *Locomotive Basic 1.0*
-
-The Basic support in *Amstrad PC* can be used "standalone" by other Java applications, so outside the context of an `AmstradPc` instance. Below are some code examples featuring the use of a Basic compiler, decompiler and parser
-
-
-### Basic compiler example
-
-```java
-BasicCompiler compiler = new LocomotiveBasicCompiler();
-try {
-    CharSequence source = IOUtils.readTextFileContents(new File("test.bas"));
-    BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
-    BasicByteCode byteCode = compiler.compile(sourceCode);
-} catch (IOException e) {
-    // failed to read file
-} catch (BasicException e) {
-    // failed to parse or compile source code
-}
-```
-
-
-### Basic decompiler example
-
-```java
-BasicDecompiler decompiler = new LocomotiveBasicDecompiler();
-try {
-    byte[] bytes = IOUtils.readBinaryFileContents(new File("test.bin"));
-    BasicByteCode byteCode = new LocomotiveBasicByteCode(bytes);
-    BasicSourceCode sourceCode = decompiler.decompile(byteCode);
-} catch (IOException e) {
-    // failed to read file
-} catch (BasicException e) {
-    // failed to decompile
-}
-```
-
-
-### Basic parser example
-
-```java
-LocomotiveBasicSourceTokenFactory stf = LocomotiveBasicSourceTokenFactory.getInstance();
-try {
-    BasicKeywordToken END = stf.createBasicKeyword("END");
-    BasicKeywordToken GOTO = stf.createBasicKeyword("GOTO");
-    CharSequence source = IOUtils.readTextFileContents(new File("test.bas"));
-    BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
-    for (BasicSourceCodeLine line : sourceCode) {
-        BasicSourceTokenSequence sequence = line.parse();
-        // Replace END with GOTO 250
-        int i = sequence.getFirstIndexOf(END);
-        while (i >= 0) {
-            sequence.replace(i, GOTO, stf.createLiteral(" "), stf.createLineNumberReference(250));
-            i = sequence.getNextIndexOf(END, i + 3);
-        }
-        // Replace line in source code with updated sequence
-        if (sequence.isModified()) {
-            String sequenceCode = sequence.getSourceCode();
-            sourceCode.addLine(new LocomotiveBasicSourceCodeLine(sequenceCode));
-        }
-    }
-} catch (IOException e) {
-    // failed to read file
-} catch (BasicException e) {
-    // failed to parse
-}
-```
+Information and code examples can be found in the [API](API) documentation
 
 
 
 
 ## Basic file IO
 
-An important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system using the *staging* mechanism
+Another important objective of *Amstrad PC* was to eliminate the need for making disc images (for example `.dsc` or `.dsk`). Instead, Basic programs are hosted as individual files on the *native file system* and disc IO operations are implemented against that same file system using the *staging* mechanism
 
 For example, consider the following Basic code snippet
 
