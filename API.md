@@ -36,7 +36,7 @@ Also of interest is the (singleton) class [AmstradFactory](https://github.com/ja
 
 ## Creating and starting an AmstradPc
 
-### Without an encapsulating AmstradSystem
+### Without an AmstradSystem
 
 Note there is no menu bar by default. One could create and set one via `amstradPc.getFrame().installMenuBar()`
 
@@ -47,11 +47,11 @@ amstradPc.start();
 ```
 
 
-### With an encapsulating AmstradSystem
-
-Starting in the [desktop mode](Run-modes#desktop-mode)
+### With an AmstradSystem
 
 The *AmstradSystem* takes care of installing a menu bar and also a popup menu
+
+The example code forces the [desktop mode](Run-modes#desktop-mode)
 
 ```java
 AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
