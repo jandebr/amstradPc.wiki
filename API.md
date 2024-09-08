@@ -2,10 +2,10 @@ The *Amstrad PC* comes with a clean and modular API, which makes it easier and m
 
 The API allows programmatic control and operation
 
-Every *Amstrad PC* menu action is also supported via the API and both are kept in sync with the internal state of the *Amstrad PC*
-> In future versions, more menu options from *JavaCPC* may become available in the *Amstrad PC* and the API
-
 Below are some example code snippets
+
+Every *Amstrad PC* menu action is supported via the API and both are kept in sync with the internal state of the *Amstrad PC*
+> In future versions, more menu options from *JavaCPC* may become available in the *Amstrad PC* and the API
 
 
 
@@ -64,6 +64,21 @@ AmstradPc amstradPc = system.getAmstradPc();
 
 
 ## Loading a Basic program
+
+Using the API from device `AmstradTape`
+
+```java
+AmstradPc amstradPc = ...
+try {
+	amstradPc.getTape().loadSourceCodeFromFile(new File("test.bas"));
+} catch (IOException e) {
+	// failed to read file
+} catch (BasicException e) {
+	// failed to parse or compile source code
+}
+```
+
+Or alternatively using an `AmstradProgramLoader`
 
 ```java
 AmstradPc amstradPc = ...
