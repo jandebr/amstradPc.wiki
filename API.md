@@ -93,7 +93,6 @@ try {
 
 ```java
 BasicRuntime basic = amstradPc.getBasicRuntime();
-basic.waitUntilReady();
 basic.sendKeyboardInputIfReady("LIST");
 ```
 
