@@ -29,38 +29,80 @@ A good starting point for discovering the API is the (abstract) class [AmstradPc
 
 The API is modular in that an instance of `AmstradPc` references several device instances, having their own API and *Listener* interface. See for example [AmstradKeyboard](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/keyboard/AmstradKeyboard.java), [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), [AmstradMemory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/memory/AmstradMemory.java), [AmstradAudio](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/audio/AmstradAudio.java), [AmstradJoystick](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/joystick/AmstradJoystick.java) and [AmstradTape](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/tape/AmstradTape.java)
 
-Also of interest is the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java). The `AmstradContext` provides global information such as the [run mode](Run-modes) (as [AmstradSystem](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/system/AmstradSystem.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
+Also of interest is the (singleton) class [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java). The `AmstradFactory` has helper functions to create things, but also provides a reference to the (singleton) [AmstradContext](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradContext.java). The `AmstradContext` provides global information such as the [run mode](Run-modes) (as [AmstradSystem](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/system/AmstradSystem.java)) and the [configuration settings](Config-javacpc.ini) (as [AmstradSettings](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradSettings.java))
 
 
 
 
-## Create an instance of AmstradPc
+## Creating and starting an AmstradPc
 
 ### Without an encapsulating AmstradSystem
 
+Note there is no menu bar by default. One could create and set one via `amstradPc.getFrame().installMenuBar()`
+
 ```java
+AmstradPc amstradPc = AmstradFactory.getInstance().createAmstradPc();
+amstradPc.displayInFrame(true);
+amstradPc.start();
 ```
 
 
 ### With an encapsulating AmstradSystem
 
+Starting in the [desktop mode](Run-modes#desktop-mode)
+
+The *AmstradSystem* takes care of installing a menu bar and also a popup menu
+
 ```java
+AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
+AmstradSettings settings = context.getUserSettings();
+settings.set(AmstradContext.SETTING_AMSTRAD_SYSTEM, "DESKTOP");
+AmstradSystem system = context.setupAmstradSystem();
+system.launch();
+AmstradPc amstradPc = system.getAmstradPc();
 ```
 
 
-
-
-## Terminate an instance of AmstradPc
-
-### Without an encapsulating AmstradSystem
+## Loading a Basic program
 
 ```java
+AmstradPc amstradPc = ...
+AmstradProgram program = AmstradFactory.getInstance().createBasicProgram(new File("test.bas"));
+AmstradProgramLoader loader = AmstradProgramLoaderFactory.getInstance().createLoaderFor(program, amstradPc);
+try {
+	loader.load(program);
+} catch (AmstradProgramException e) {
+	// failed to load the program
+}
 ```
 
 
-### With an encapsulating AmstradSystem
+## Listing Basic code in memory
 
 ```java
+AmstradPc amstradPc = ...
+BasicRuntime basic = amstradPc.getBasicRuntime();
+basic.waitUntilReady();
+basic.sendKeyboardInputIfReady("LIST");
+```
+
+
+## Pausing and Resuming an AmstradPc
+
+```java
+AmstradPc amstradPc = ...
+amstradPc.pause();
+// wait for something
+amstradPc.resume();
+```
+
+
+## Terminating an AmstradPc
+
+```java
+AmstradPc amstradPc = ...
+AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
+context.powerOff(amstradPc);
 ```
 
 
