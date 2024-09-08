@@ -38,7 +38,7 @@ Also of interest is the (singleton) class [AmstradFactory](https://github.com/ja
 
 ### Without an AmstradSystem
 
-Note there is no menu bar by default. One could create and set one via `amstradPc.getFrame().installMenuBar()`
+There is no menu bar by default. One could create a custom [AmstradMenuBar](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/menu/AmstradMenuBar.java) and install it via `amstradMenuBar.install()`
 
 ```java
 AmstradPc amstradPc = AmstradFactory.getInstance().createAmstradPc();
@@ -55,8 +55,7 @@ The example code forces the [desktop mode](Run-modes#desktop-mode)
 
 ```java
 AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
-AmstradSettings settings = context.getUserSettings();
-settings.set(AmstradContext.SETTING_AMSTRAD_SYSTEM, "DESKTOP");
+context.getUserSettings().set(AmstradContext.SETTING_AMSTRAD_SYSTEM, "DESKTOP");
 AmstradSystem system = context.setupAmstradSystem();
 system.launch();
 AmstradPc amstradPc = system.getAmstradPc();
