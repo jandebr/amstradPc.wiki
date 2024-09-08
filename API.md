@@ -67,7 +67,6 @@ AmstradPc amstradPc = system.getAmstradPc();
 Using the API from device `AmstradTape`
 
 ```java
-AmstradPc amstradPc = ...
 try {
 	amstradPc.getTape().loadSourceCodeFromFile(new File("test.bas"));
 } catch (IOException e) {
@@ -80,7 +79,6 @@ try {
 Or alternatively using an `AmstradProgramLoader`
 
 ```java
-AmstradPc amstradPc = ...
 AmstradProgram program = AmstradFactory.getInstance().createBasicProgram(new File("test.bas"));
 AmstradProgramLoader loader = AmstradProgramLoaderFactory.getInstance().createLoaderFor(program, amstradPc);
 try {
@@ -91,10 +89,9 @@ try {
 ```
 
 
-## Listing Basic code in memory
+## Listing Basic code
 
 ```java
-AmstradPc amstradPc = ...
 BasicRuntime basic = amstradPc.getBasicRuntime();
 basic.waitUntilReady();
 basic.sendKeyboardInputIfReady("LIST");
@@ -104,7 +101,6 @@ basic.sendKeyboardInputIfReady("LIST");
 ## Pausing and Resuming an AmstradPc
 
 ```java
-AmstradPc amstradPc = ...
 amstradPc.pause();
 // wait for something
 amstradPc.resume();
@@ -114,7 +110,6 @@ amstradPc.resume();
 ## Terminating an AmstradPc
 
 ```java
-AmstradPc amstradPc = ...
 AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
 context.powerOff(amstradPc);
 ```
