@@ -64,7 +64,7 @@ AmstradPc amstradPc = system.getAmstradPc();
 
 ## Loading a Basic program
 
-Using the API from device `AmstradTape`
+Using a convenience API from device `AmstradTape`
 
 ```java
 try {
