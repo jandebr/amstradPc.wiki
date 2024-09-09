@@ -34,11 +34,14 @@ Also of interest is the (singleton) class [AmstradFactory](https://github.com/ja
 
 
 
-## Creating and starting an AmstradPc
+## Code examples
 
-### Without an AmstradSystem
+### Creating and starting an AmstradPc
 
-There is no menu bar by default. One could create a custom [AmstradMenuBar](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/menu/AmstradMenuBar.java) and install it via `amstradMenuBar.install()`
+Used outside the context of an `AmstradSystem`, an `AmstradPc` can be easily created using `AmstradFactory`
+
+In this case however, there is no menu bar by default
+> One could create a custom [AmstradMenuBar](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/menu/AmstradMenuBar.java) and install it via `amstradMenuBar.install()`
 
 ```java
 AmstradPc amstradPc = AmstradFactory.getInstance().createAmstradPc();
@@ -46,12 +49,7 @@ amstradPc.displayInFrame(true);
 amstradPc.start();
 ```
 
-
-### With an AmstradSystem
-
-The *AmstradSystem* takes care of installing a menu bar and also a popup menu
-
-The example code forces the [desktop mode](Run-modes#desktop-mode)
+Alternatively, a higher-level `AmstradSystem` can be setup that takes care of creating and configuring an `AmstradPc`, as well as installing a menu bar and popup menus for the different screens. The below example code forces the [desktop mode](Run-modes#desktop-mode)
 
 ```java
 AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
@@ -62,7 +60,28 @@ AmstradPc amstradPc = system.getAmstradPc();
 ```
 
 
-## Loading a Basic program
+### Adding a listener
+
+Listeners can be attached to `AmstradPc` and any of its devices. The example below illustrates the concept for `AmstradMonitor`
+> Most *Listener* interfaces come with a similarly named *Adapter* abstract class, which implements the interface and allows easy subclassing to override only the methods of interest
+
+```java
+amstradPc.getMonitor().addMonitorListener(new MyMonitorListener());
+
+private static class MyMonitorListener extends AmstradMonitorAdapter {
+
+	@Override
+	public void amstradMonitorModeChanged(AmstradMonitor monitor) {
+		if (AmstradMonitorMode.COLOR.equals(monitor.getMode())) {
+			System.out.println("Monitor switched to color");
+		}
+	}
+	
+}
+```
+
+
+### Loading a Basic program
 
 Using a convenience API from device `AmstradTape`
 
@@ -76,7 +95,7 @@ try {
 }
 ```
 
-Or alternatively using an `AmstradProgramLoader`
+Alternatively, using an `AmstradProgramLoader`
 
 ```java
 AmstradProgram program = AmstradFactory.getInstance().createBasicProgram(new File("test.bas"));
@@ -89,15 +108,7 @@ try {
 ```
 
 
-## Listing Basic code
-
-```java
-BasicRuntime basic = amstradPc.getBasicRuntime();
-basic.sendKeyboardInputIfReady("LIST");
-```
-
-
-## Pausing and Resuming an AmstradPc
+### Pausing and resuming an AmstradPc
 
 ```java
 amstradPc.pause();
@@ -106,11 +117,19 @@ amstradPc.resume();
 ```
 
 
-## Terminating an AmstradPc
+### Terminating an AmstradPc
+
+Using a convenience API from `AmstradContext`, which ensures recently modified settings are persisted and which terminates the `AmstradSystem`, if any
 
 ```java
 AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
 context.powerOff(amstradPc);
+```
+
+Alternatively, without an `AmstradSystem` one could terminate just the `AmstradPc`
+
+```java
+amstradPc.terminate();
 ```
 
 
@@ -122,10 +141,12 @@ An instance of `AmstradPc` references an (abstract) [BasicRuntime](https://githu
 
 For the time being, there is a single implementation [LocomotiveBasicRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/basic/locomotive/LocomotiveBasicRuntime.java) supporting *Locomotive Basic 1.0*
 
-The Basic support in *Amstrad PC* can be used "standalone" by other Java applications, so outside the context of an `AmstradPc` instance. Below are some code examples featuring the use of a Basic compiler, decompiler and parser
+The Basic support in *Amstrad PC* can be used "standalone" by other Java applications, so outside the context of an `AmstradPc` instance
+
+Below are some code examples featuring the use of a Basic compiler, decompiler and parser
 
 
-### Basic compiler example
+### Basic compiler
 
 ```java
 BasicCompiler compiler = new LocomotiveBasicCompiler();
@@ -141,7 +162,7 @@ try {
 ```
 
 
-### Basic decompiler example
+### Basic decompiler
 
 ```java
 BasicDecompiler decompiler = new LocomotiveBasicDecompiler();
@@ -157,7 +178,7 @@ try {
 ```
 
 
-### Basic parser example
+### Basic parser
 
 ```java
 LocomotiveBasicSourceTokenFactory stf = LocomotiveBasicSourceTokenFactory.getInstance();
