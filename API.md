@@ -108,6 +108,39 @@ try {
 ```
 
 
+### Running a Basic program
+
+When previously loaded into Basic memory
+
+```java
+amstradPc.getBasicRuntime().run();
+```
+
+When not already loaded, using a convenience API from `AmstradPc`
+
+```java
+AmstradProgram program = AmstradFactory.getInstance().createBasicProgram(new File("test.bas"));
+try {
+	amstradPc.launch(program);
+} catch (AmstradProgramException e) {
+	// failed to load or run the program
+}
+```
+
+Alternatively when not already loaded, using an `AmstradProgramLoader`
+
+```java
+AmstradProgram program = AmstradFactory.getInstance().createBasicProgram(new File("test.bas"));
+AmstradProgramLoader loader = AmstradProgramLoaderFactory.getInstance().createLoaderFor(program, amstradPc);
+try {
+	AmstradProgramRuntime rt = loader.load(program);
+	rt.run();
+} catch (AmstradProgramException e) {
+	// failed to load or run the program
+}
+```
+
+
 ### Pausing and resuming an AmstradPc
 
 ```java
@@ -126,7 +159,7 @@ AmstradContext context = AmstradFactory.getInstance().getAmstradContext();
 context.powerOff(amstradPc);
 ```
 
-Alternatively, without an `AmstradSystem` one could terminate just the `AmstradPc`
+Alternatively, without an `AmstradSystem` one could terminate the `AmstradPc` directly
 
 ```java
 amstradPc.terminate();
