@@ -109,6 +109,20 @@ try {
 }
 ```
 
+Alternatively, using the `BasicRuntime`
+
+```java
+try {
+    CharSequence source = IOUtils.readTextFileContents(new File("test.bas"));
+    BasicSourceCode sourceCode = new LocomotiveBasicSourceCode(source);
+    amstradPc.getBasicRuntime().load(sourceCode);
+} catch (IOException e) {
+    // failed to read file
+} catch (BasicException e) {
+    // failed to parse or compile source code
+}
+```
+
 
 ### Running a Basic program
 
