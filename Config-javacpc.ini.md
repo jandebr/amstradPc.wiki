@@ -88,9 +88,9 @@ Settings related to the [program repository](Program-repository) and how it is a
 
 
 
-### Program browser UI
+### Program browser
 
-Settings related to the *User Interface* of the [program browser](Features#program-browser)
+Settings related to the [program browser](Features#program-browser)
 
 - `program_browser.style` (*classic*) The program browser style, for the moment only "*classic*" is available
 
