@@ -102,8 +102,8 @@ To support a different type of program, follow these steps
 
 2. To support the `load` and `run` operations in the [program browser](Features#program-browser), implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramLoader.java)
     - The responsibility of the `AmstradProgramLoader` is to load an instance of `AmstradProgram` (of the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
-    - This may likely require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java) as well
-3. To support the `run` operation in the *program browser*, the new *program loader* creates and returns an instance of a subclass of [AmstradProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramRuntime.java)
+    - This may likely require an extension to the API of [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java)
+3. To support the `run` operation in the program browser, the new *program loader* creates and returns an instance of a subclass of [AmstradProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramRuntime.java)
     - The responsibility of the `AmstradProgramRuntime` is to run an already loaded `AmstradProgram` (of the new *program type*) via the method `doRun(...)`
 4. Return an instance of the new *program loader* in the method `createLoaderFor(AmstradProgram program, AmstradPc amstradPc)` of the [AmstradProgramLoaderFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramLoaderFactory.java) as per the *program type* of the argument `program`
 
