@@ -67,8 +67,8 @@ To add a new (style of) [program browser](Features#program-browser), follow thes
     - The browser UI is returned from the abstract method `createDisplaySource()` as an instance of [ProgramBrowserDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/browser/ProgramBrowserDisplaySource.java), which extends [AmstradAlternativeDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradAlternativeDisplaySource.java) (see also [custom displays](#custom-displays))
     - Upon *loading* a program, the method `fireProgramLoaded(AmstradProgram program)` must be invoked on the browser instance
     - Upon *running* a program, the method `fireProgramRun(AmstradProgram program)` must be invoked on the browser instance
-3. Add a new value to the Enum type [AmstradProgramBrowserStyle](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowserStyle.java)
-4. Return an instance of the browser for the new `AmstradProgramBrowserStyle` value in the method `createProgramBrowser(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java) 
+3. Add an enum value for the new browser to [AmstradProgramBrowserStyle](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowserStyle.java)
+4. Return an instance of the browser for the new `AmstradProgramBrowserStyle` value in the method `createProgramBrowser(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java)
 
 Learn by example
 - [ClassicAmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/impl/ClassicAmstradProgramBrowser.java) having browser UI [ClassicProgramBrowserDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/browser/classic/ClassicProgramBrowserDisplaySource.java)
@@ -78,30 +78,38 @@ Learn by example
 
 ## Program repositories
 
-The [AmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowser.java) integrated in the *Amstrad PC* references an instance of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java) that provides the browser with a collection of programs organized in some hierarchy (see [program repository](Program-repository))
+The [AmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowser.java) references an instance of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java) that provides the browser with a collection of programs organized in some hierarchy (see [program repository](Program-repository))
 
 The default repository implementation [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java) returns a collection of Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system
 
 > Note that the *Amstrad Pc* also supports loading and saving of [snapshot files](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradPcSnapshotFile.java) (`.sna` or `.snz`) via the menu but not via the browser
 
-Implementing a different type of repository and/or supporting a different type of programs is a more fundamental work
 
-These are the high-level steps
+To create a new repository, follow these steps
+
+1. Implement the repository as a subclass of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java)
+    - One essential method to implement is the `AmstradProgramRepository.FolderNode.listChildNodes()` as it defines the hierarchy and listing of programs
+    - Another essential method to implement is the `AmstradProgramRepository.ProgramNode.readProgram()` which returns an instance of [AmstradProgram](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgram.java) which has the correct [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
+    - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)` to return an instance of [AmstradProgramStoredInFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramStoredInFile.java). To allow a proper recognition of the program file's *payload* (as either text or binary), add an enum value to [AmstradFileType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFileType.java) matching the programs' file extension
+2. Return an instance of the repository in the method `createProgramRepository()` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java)
+
+
+To support a different type of program, follow these steps
+
+> Note that extending support to a different type of program represents a more fundamental work
 
 1. Add an enum value for the new *program type* to [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
-2. Implement the new *repository type* as a subclass of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java)
-    - One essential method to implement is the `AmstradProgramRepository.FolderNode.listChildNodes()` as it defines the hierarchy and listing of programs
-    - Another essential method to implement is the `AmstradProgramRepository.ProgramNode.readProgram()` which returns an instance of [AmstradProgram](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgram.java) for the new [AmstradProgramType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramType.java)
-    - For file-based repositories, it will be easiest to extend from [FileBasedAmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/FileBasedAmstradProgramRepository.java) and implement the method `createProgram(...)` to return an instance of [AmstradProgramStoredInFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradProgramStoredInFile.java). To allow a proper recognition of the program file's *payload* (as either text or binary), add an enum value to [AmstradFileType](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFileType.java) matching the programs' file extension
-3. To support the `load` and `run` operations in the *program browser*, implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
+
+2. To support the `load` and `run` operations in the *program browser*, implement a new *program loader* as a subclass of [AmstradProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoader.java)
     - The responsibility of the `AmstradProgramLoader` is to load an instance of `AmstradProgram` (of the new *program type*) into the `AmstradPc` via the method `loadProgramIntoAmstradPc(...)`
     - This may likely require an extension to the [AmstradPc](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/AmstradPc.java) as well
-4. To support the `run` operation in the *program browser*, the new *program loader* creates and returns an instance of a subclass of [AmstradProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramRuntime.java)
+3. To support the `run` operation in the *program browser*, the new *program loader* creates and returns an instance of a subclass of [AmstradProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramRuntime.java)
     - The responsibility of the `AmstradProgramRuntime` is to run an already loaded `AmstradProgram` (of the new *program type*) via the method `doRun(...)`
-5. Return an instance of the new *program loader* in the method `createLoaderFor(AmstradProgram program, AmstradPc amstradPc)` of the [AmstradProgramLoaderFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/AmstradProgramLoaderFactory.java) as per the *program type* of the argument `program`
+4. Return an instance of the new *program loader* in the method `createLoaderFor(AmstradProgram program, AmstradPc amstradPc)` of the [AmstradProgramLoaderFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramLoaderFactory.java) as per the *program type* of the argument `program`
+
 
 Learn by example
 - [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)
 - [AmstradBasicProgramFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradBasicProgramFile.java)
-- [BasicProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/BasicProgramLoader.java)
-- [BasicProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/load/basic/BasicProgramRuntime.java)
+- [BasicProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/basic/BasicProgramLoader.java)
+- [BasicProgramRuntime](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/basic/BasicProgramRuntime.java)
