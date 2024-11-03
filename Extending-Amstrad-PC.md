@@ -24,9 +24,9 @@ Learn by example
 
 To add a custom display rendered in Java code, follow these steps
 
-1. Implement the display as a subclass of [AmstradWindowDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradWindowDisplaySource.java)
-    - An instance of [AmstradDisplayCanvas](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/AmstradDisplayCanvas.java) is passed for example in the inherited method `renderWindowContent(AmstradDisplayCanvas canvas)`. It features several emulated drawing operations in the traditional Basic graphics language
-    - By extending `AmstradWindowDisplaySource`, some common UI elements are available by inheritance for example a title bar and a *close* button. The superclass also provides some convenience rendering methods, including modal windows
+1. Implement the display as a class that implements [AmstradAlternativeDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradAlternativeDisplaySource.java) or for convenience, extend from one of its (abstract) subclasses
+    - By extending [AmstradWindowDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradWindowDisplaySource.java), some common UI elements are available for example a title bar and a *close* button. The abstract class also provides some convenience rendering methods, including modal windows
+    - By extending [AmstradEmulatedDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradEmulatedDisplaySource.java) (such as `AmstradWindowDisplaySource`), one can emulate drawing operations in the traditional Basic graphics language so the look is consistent with the native *Amstrad PC* screen. This is achieved using an instance of [AmstradDisplayCanvas](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/AmstradDisplayCanvas.java) that is passed for example in the abstract method `renderContent(AmstradDisplayCanvas canvas)`
 2. Show (open) the display using the method `swapDisplaySource(AmstradAlternativeDisplaySource displaySource)` from [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), passing an instance of the display as the argument
     - This could be triggered from a [custom menu action](#menu-actions) for example
 3. Hide (close) the display using the method `resetDisplaySource()` from [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java)
@@ -57,9 +57,16 @@ Learn by example
 
 
 
+## Program browsers
+
+To be worked out
+
+
+
+
 ## Program repositories
 
-The [program browser](Features#program-browser) integrated in the *Amstrad PC* references an instance of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java) that provides the browser with a collection of programs organized in some hierarchy (see [program repository](Program-repository))
+The [AmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowser.java) integrated in the *Amstrad PC* references an instance of [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java) that provides the browser with a collection of programs organized in some hierarchy (see [program repository](Program-repository))
 
 The default repository implementation [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java) returns a collection of Basic source code files (`.bas`) or Basic byte code files (`.bin`) that are stored as files on the local file system
 
