@@ -38,7 +38,7 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="ENTERTAINMENT" -Djavacpc.a
 
 ## Settings
 
-Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance older [client distributions](Distribute-using-getdown)), the application falls back on default values presented below between parenthesis after the key
+Documented below are the settings (keys) that were added to support the extra [features](Features) of *Amstrad PC*. To remain backwards compatible with older versions of `javacpc.ini` (for instance older [client distributions](Distribute-using-getdown)), the application falls back on default values. Below, default values are presented between parenthesis following the setting key
 
 > Note: Values that are file or folder paths can be either *absolute* or *relative*. When *relative* they are resolved against the *current user folder* of the Java VM
 
@@ -92,9 +92,12 @@ Settings related to the [program repository](Program-repository) and how it is a
 
 Settings related to the *User Interface* of the [program browser](Features#program-browser)
 
-- `program_browser.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
-- `program_browser.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
-- `program_browser.theme.*` A group of settings defining visual properties of the program browser including colors
+- `program_browser.style` (*classic*) The program browser style, for the moment only "*classic*" is available
+
+When `program_browser.style` is *classic*, the following settings apply
+- `program_browser.classic.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
+- `program_browser.classic.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
+- `program_browser.classic.theme.*` A group of settings defining visual properties of the program browser including colors
 
 
 
