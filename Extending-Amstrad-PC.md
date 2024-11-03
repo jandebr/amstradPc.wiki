@@ -59,7 +59,19 @@ Learn by example
 
 ## Program browsers
 
-To be worked out
+To add a new (style of) [program browser](Features#program-browser), follow these steps
+
+1. Implement the browser as a subclass of [AmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowser.java)
+    - The constructor takes a reference to an [AmstradProgramRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/AmstradProgramRepository.java)
+2. Implement the browser UI
+    - The browser UI is returned from the abstract method `createDisplaySource()` as an instance of [ProgramBrowserDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/browser/ProgramBrowserDisplaySource.java), which extends [AmstradAlternativeDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradAlternativeDisplaySource.java) (see also [custom displays](#custom-displays))
+    - Upon *loading* a program, the method `fireProgramLoaded(AmstradProgram program)` must be invoked on the browser instance
+    - Upon *running* a program, the method `fireProgramRun(AmstradProgram program)` must be invoked on the browser instance
+3. Add a new value to the Enum type [AmstradProgramBrowserStyle](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowserStyle.java)
+4. Return an instance of the browser for the new `AmstradProgramBrowserStyle` value in the method `createProgramBrowser(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java) 
+
+Learn by example
+- [ClassicAmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/impl/ClassicAmstradProgramBrowser.java) having browser UI [ClassicProgramBrowserDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/browser/classic/ClassicProgramBrowserDisplaySource.java)
 
 
 
