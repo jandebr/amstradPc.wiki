@@ -171,6 +171,31 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 
 
 
+## Emulator commands
+
+When a *staged* program is run, a few special *emulator commands* can be used. The commands reside in the program source code following a `REM` (remark). This avoids syntax errors when run without *staging*
+
+> Note that *emulator commands* are not part of the Basic language
+
+For example, to force a reboot of the *Amstrad PC*
+
+```basic
+100 REM _REBOOT
+```
+
+To run a set of Basic instructions (much) faster than normal, enclose them with a pair of *turbo* commands
+
+> Use and test *turbo* commands carefully (not when music is playing, not when user input is requested etc.)
+
+```basic
+100 REM _TURBO ON
+...
+200 REM _TURBO OFF
+```
+
+
+
+
 ## Disabling staging
 
 *Staging* can be disabled in several ways
