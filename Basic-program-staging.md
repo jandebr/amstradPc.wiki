@@ -166,14 +166,14 @@ The table below lists the (custom) error codes from *staged* IO instructions and
 |35|Failure with `LOAD`|Check the [System logs](Features#system-logs) for error details|
 |36|Failure with `SAVE`|Check the [System logs](Features#system-logs) for error details|
 |37|Failure with `OPENIN`, `[LINE] INPUT #9` or `CLOSEIN`|Check the [System logs](Features#system-logs) for error details|
-|38|Failure with `CLOSEOUT`, `PRINT #9` or `CLOSEOUT`|Check the [System logs](Features#system-logs) for error details|
+|38|Failure with `OPENOUT`, `PRINT #9` or `CLOSEOUT`|Check the [System logs](Features#system-logs) for error details|
 
 
 
 
 ## Emulator commands
 
-When a *staged* program is run, a few special *emulator commands* can be used. The commands reside in the program source code following a `REM` (remark). This avoids syntax errors when run without *staging*
+When a *staged* program is run, a few special *emulator commands* can be used. The commands reside in the program source code following a `REM` keyword (remark). This avoids syntax errors when run without *staging*
 
 > Note that *emulator commands* are not part of the Basic language
 
