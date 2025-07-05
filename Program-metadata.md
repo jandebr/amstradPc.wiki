@@ -111,8 +111,8 @@ All metadata is informative and optional, except the `FILEREFS` may be required 
     - `FILEREFS[]: target.bas DESCRIBED BY target.amd` to support for example `RUN ""`
     - `FILEREFS[]: target.bas` to support for example `CHAIN MERGE ""`
 - `FLAGS` A comma-separated list of flags. The following flags are supported
-    - "*HIDE*" to hide this program in the [program browser](Features#program-browser)
-    - "*FEATURED*" to make this the featured program inside a folder of the [program browser](Features#program-browser)
+    - "*HIDE*" to hide this program from the [program browser](Features#program-browser)
+    - "*FEATURED*" to make this the featured program of its parent folder in the [program browser](Features#program-browser)
     - "*NO-LAUNCH*" to disable `load` or `run` menu options in the [program browser](Features#program-browser)
     - "*NO-STAGE*" to disable [staging](Basic-program-staging) for this program
     - "*NO-DIRECTJOY*" to disable *direct joystick* operation when [staging](Basic-program-staging) this program (*direct joystick* improves joystick polling in Basic programs, but breaks the alternative joystick operation from the keyboard)
