@@ -10,11 +10,11 @@ To add a new menu action, follow these steps
 
 1. Implement the action as a subclass of [AmstradPcAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/AmstradPcAction.java)
 2. Provide a reference to the action from within [AmstradPcActions](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/AmstradPcActions.java)
-3. Add the action to a menu from within the [AmstradPcMenuMaker](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/AmstradPcMenuMaker.java)
+3. Add the action to a menu from within the [AmstradPcMenuMaker](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/menu/maker/AmstradMenuMaker.java)
 
-Learn by example
+Examples
 - [PowerOffAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/PowerOffAction.java)
-- [AmstradSystemColorsDisplayAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/colors/AmstradSystemColorsDisplayAction.java)
+- [AmstradSystemColorsDisplayAction](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/action/AmstradSystemColorsDisplayAction.java)
 
 
 
@@ -33,7 +33,7 @@ To add a custom display rendered in Java code, follow these steps
     - This could be triggered from the same [custom menu action](#menu-actions)
     - Clicking the display's *close* button will by default invoke `resetDisplaySource()`
 
-Learn by example
+Examples
 - [AmstradSystemColorsDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/colors/AmstradSystemColorsDisplaySource.java)
 - [BasicMemoryDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/memory/BasicMemoryDisplaySource.java)
 
@@ -51,7 +51,7 @@ To add a custom display overlay, follow these steps
 1. Create a class for the overlay implementing the [AmstradDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/AmstradDisplayOverlay.java) interface
 2. Add an instance of the overlay to the stack of overlays in the method `createDisplayOverlay(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java)
 
-Learn by example
+Example
 - [PauseDisplayOverlay](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/overlay/PauseDisplayOverlay.java)
 
 
@@ -70,7 +70,7 @@ To add a new (style of) [program browser](Features#program-browser), follow thes
 3. Add an enum value for the new browser to [AmstradProgramBrowserStyle](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/AmstradProgramBrowserStyle.java)
 4. Return an instance of the browser for the new `AmstradProgramBrowserStyle` value in the method `createProgramBrowser(AmstradPc amstradPc)` of [AmstradFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/AmstradFactory.java)
 
-Learn by example
+Example
 - [ClassicAmstradProgramBrowser](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/browser/impl/ClassicAmstradProgramBrowser.java) having browser UI [ClassicProgramBrowserDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/browser/classic/ClassicProgramBrowserDisplaySource.java)
 
 
@@ -108,7 +108,7 @@ To support a different type of program, follow these steps
 4. Return an instance of the new *program loader* in the method `createLoaderFor(AmstradProgram program, AmstradPc amstradPc)` of the [AmstradProgramLoaderFactory](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/AmstradProgramLoaderFactory.java) as per the *program type* of the argument `program`
 
 
-Learn by example
+Examples
 - [BasicProgramFileRepository](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/repo/file/BasicProgramFileRepository.java)
 - [AmstradBasicProgramFile](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/AmstradBasicProgramFile.java)
 - [BasicProgramLoader](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/program/load/basic/BasicProgramLoader.java)

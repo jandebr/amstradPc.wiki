@@ -106,7 +106,7 @@ When `program_browser.style` is *classic*, the following settings apply
 Settings related to the [staging](Basic-program-staging) of Basic source code programs
 
 - `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
-- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artifically delayed for a more authentic reproduction (for example, binary loading a screen image block by block into the graphics memory)
+- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artificially delayed for a more authentic reproduction (for example, binary loading a screen image block by block into the graphics memory)
 - `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
 - `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged
 

@@ -29,22 +29,23 @@ The software is created using the Java Development Kit (JDK) 9 and is compatible
 
 *Amstrad PC* provides several enhancements over *JavaCPC* / *JEMU*
 
-- Complete keyboard mapping
+- Modern keyboard mapping
 - Onscreen keyboard
 - Onscreen popup menu
-- Joystick support including popular gamepads (Xbox, PS)
-- Instant loading and saving of Basic programs
+- Onscreen program info
+- Joystick support (Xbox, PlayStation,...)
 - Integrated program browser
-- Quick access to program info
 - Multiple run modes
-- Basic IO against the host filesystem
-- Insights into Basic memory allocation
-- Extend and integrate
-	- A clean API
-	- Customizable Java AWT displays
+- Basic memory insights
+- Programmer friendly
+	- Modular API
+	- Custom Java AWT displays
+	- Basic IO against the host filesystem
 	- Locomotive Basic parser, compiler and decompiler written in Java
-- Optimized fullscreen rendering
-- Stability fixes
+- Performance enhancements
+	- Instant loading and saving of Basic programs
+	- Fullscreen rendering
+- Stability enhancements and bug fixes
 
 For more information see the [Features](Features) documentation
 
