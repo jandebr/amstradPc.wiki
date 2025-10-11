@@ -13,7 +13,7 @@ The *desktop* run mode starts windowed with the BASIC start prompt. From there, 
 
 This run mode has full [Amstrad PC API](Features#api) support
 
-![Desktop run mode](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Mode-Desktop.png)
+![Desktop run mode](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Mode-Desktop.png)
 
 
 
@@ -25,7 +25,7 @@ The *entertainment* run mode exclusively operates in fullscreen and starts in co
 
 This run mode has full [Amstrad PC API](Features#api) support
 
-![Entertainment run mode](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Mode-Entertainment.png)
+![Entertainment run mode](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Mode-Entertainment.png)
 
 
 
@@ -37,4 +37,4 @@ The *javacpc* run mode starts windowed with the BASIC start prompt, much like th
 
 In this run mode, only partial [Amstrad PC API](Features#api) support is available
 
-![JavaCPC run mode](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Mode-JavaCPC.png)
+![JavaCPC run mode](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Mode-JavaCPC.png)

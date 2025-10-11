@@ -19,8 +19,8 @@ To create a distribution, follow these steps
     - *distribution.id* is your distribution name and should match the web context root in *distribution.appbase*
     - *distribution.programbase* is the relative path of the program collection in the distribution
     - *program-repo.source* is the absolute path to the local program collection to include in the distribution
-    - When successfully run, produces `dist/amstradPc.war`
-3. Deploy `dist/amstradPc.war` on a web server of choice
+    - When successfully run, produces `deploy/amstradPc.war`
+3. Deploy `deploy/amstradPc.war` to a web server of choice
 
 
 
@@ -48,7 +48,7 @@ On the client pc, go into the installation folder and run the launcher with Java
 - `java -jar getdown.jar . javacpc` for classic *JavaCPC* mode
 - `java -jar getdown.jar` to use the same mode from previous run
 
-![Splash screen of the launcher](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Getdown-Launcher.png)
+![Splash screen of the launcher](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Getdown-Launcher.png)
 
 
 
@@ -57,5 +57,5 @@ On the client pc, go into the installation folder and run the launcher with Java
 To update a distribution, follow these steps
 
 1. Make the changes
-2. Create and deploy an updated `dist/amstradPc.war` by following the same steps under [create distribution](#create-a-distribution)
+2. Create and deploy an updated `deploy/amstradPc.war` by following the same steps under [create distribution](#create-a-distribution)
 3. Client pc's connected to the internet will automatically update on the next [application run](#run-a-distribution)

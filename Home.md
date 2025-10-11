@@ -7,9 +7,9 @@ The *Amstrad PC* is a fork of the *JavaCPC* emulator with enhancements for playi
 
 The software is created using the Java Development Kit (JDK) 9 and is compatible with JRE/JDK 9 or higher
 
-![AmstradPC GT65 emulator](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-GT65.png)
+![AmstradPC GT65 emulator](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-GT65.png)
 
-![AmstradPC CTM644 emulator](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-CTM644.png)
+![AmstradPC CTM644 emulator](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-CTM644.png)
 
 
 
@@ -49,7 +49,7 @@ The software is created using the Java Development Kit (JDK) 9 and is compatible
 
 For more information see the [Features](Features) documentation
 
-![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Menu.png)
+![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
 
 
 
@@ -59,7 +59,7 @@ For more information see the [Features](Features) documentation
 To get started
 
 1. Download the project sources from [github](https://github.com/jandebr/amstradPc)
-2. From the parent directory, run `java -Djava.library.path=system/jinput -jar dist/amstradPc.jar`
+2. From the parent directory, run `java -Djava.library.path=system/jinput -jar deploy/amstradPc.jar`
 
 Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [distribution](Distribute-using-getdown) documentation
 

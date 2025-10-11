@@ -20,7 +20,7 @@ Examples
 
 ## Custom displays
 
-![Amstrad Colors display](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Colors.png)
+![Amstrad Colors display](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Colors.png)
 
 To add a custom display rendered in Java code, follow these steps
 

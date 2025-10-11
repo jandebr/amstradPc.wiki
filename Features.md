@@ -3,7 +3,7 @@ This page highlights a selection of *Amstrad PC* features
 
 ## Program Browser
 
-![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Menu.png)
+![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
 
 The integrated *program browser* is designed to navigate through a collection (*repository*) of programs, inspect programs before loading or running. For more details see [program repository](Program-repository) and [program metadata](Program-metadata)
 
@@ -11,7 +11,7 @@ The browser can be accessed at any time by pressing `Ctrl-B` (also available fro
 
 To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the program collection. You can also choose an alternate navigation by nested facets (as opposed to nested folders) and filter by search
 
-![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Setup.png)
+![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Setup.png)
 
 To navigate in the browser, the keyboard or `Joystick 0` can be used (see [joysticks](#joysticks))
 - `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) or the assigned `Joystick navigation` to go up, down, left and right
@@ -30,7 +30,7 @@ To exit the browser, click its top-right *close* button or press `Esc`
 
 When navigating to a program and pressing `Enter`, a *program menu* pops up that lists a number of options. Options may be either disabled or not shown when not available
 
-![Program menu](https://github.com/jandebr/amstradPc/blob/main/docs/Program-menu.png)
+![Program menu](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Menu.png)
 
 - `Return` Takes you back to the *Basic prompt* following an ended program run. Not available in [entertainment mode](Run-modes#entertainment-mode)
 - `Run` Loads the program and immediately runs it
@@ -55,7 +55,7 @@ As with the original Amstrad, up to two joysticks can be attached. They are refe
 
 The joysticks can be configured, independently enabled or disabled from the `Emulator` menu
 
-![Joystick configuration](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Joystick-Configuration.png)
+![Joystick configuration](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Joystick-Configuration.png)
 
 
 
@@ -66,7 +66,7 @@ The joysticks can be configured, independently enabled or disabled from the `Emu
 
 In fullscreen mode and depending on available space, the keyboard will be shown next to the monitor. Alternatively, the keyboard will be shown as a monitor display overlay
 
-![Onscreen keyboard fullscreen](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Onscreen-Keyboard-Fullscreen.png)
+![Onscreen keyboard fullscreen](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Onscreen-Keyboard-Fullscreen.png)
 
 
 
@@ -128,4 +128,4 @@ For troubleshooting purposes, the logs from the *Amstrad PC* can be consulted vi
 The *System Logs* can be accessed from the `Emulator` menu
 > The logs are not available in for example the [entertainment mode](Run-modes#entertainment-mode) as it exposes internal details
 
-![System Logs](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-System-Logs.png)
+![System Logs](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-System-Logs.png)

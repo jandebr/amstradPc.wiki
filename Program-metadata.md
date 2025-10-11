@@ -75,7 +75,7 @@ FLAGS:
 
 For illustration, a visual representation of (most parts of) this file in the [program browser](Features#program-browser)
 
-![Program info](https://github.com/jandebr/amstradPc/blob/main/docs/Program-metadata.png)
+![Program info](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Metadata.png)
 
 
 
@@ -134,19 +134,19 @@ The *program metadata* is used on several places in the *Amstrad PC*
 
 Example *cover image* in the program browser
 
-![Program cover image](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser.png)
+![Program cover image](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser.png)
 
 
 Example *info window* in the program browser
 
-![Program info](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Info.png)
+![Program info](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Info.png)
 
 
 Example *images window* in the program browser
 
-![Program images](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Images.png)
+![Program images](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Images.png)
 
 
 Example *file references window* in the program browser
 
-![Program file references](https://github.com/jandebr/amstradPc/blob/main/screenshots/AmstradPC-Program-Browser-Filerefs.png)
+![Program file references](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Filerefs.png)
