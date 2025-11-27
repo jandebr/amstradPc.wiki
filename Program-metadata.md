@@ -105,7 +105,7 @@ All metadata is informative and optional, except the `FILEREFS` may be required 
     - `IMAGES[i%]FILEREF` Path to the image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
     - `IMAGES[i%]CAPTION` A short caption that describes the image
 - `COVERIMAGE` Path to the cover image file, relative to the location of the metadata file. Supported image formats are PNG and JPG
-- `COVERIMAGE-BADGE-ID` Suggested badge identifier for the cover image. Applicable only for invented cover images
+- `COVERIMAGE-BADGE-ID` Suggested badge identifier for the cover image. Applicable only for auto-generated cover images
 - `FILEREFS` Maps a source filename as mentioned in the program's code to a target file path on the native file system. The target file path (as well as its own metadata file) is relative to the location of the metadata file. The source filename is case sensitive. The character '!' as sometimes used in the source code must not be included and spaces should be escaped e.g. `FILEREFS[DINOSAURS\ 1]`. The filename can be empty to denote the "next program on tape". Some example variations to `FILEREFS` lines
     - `FILEREFS[source]: target` to support for example `OPENOUT "source"`
     - `FILEREFS[source]: target.bas DESCRIBED BY target.amd` to support for example `RUN "source"`
