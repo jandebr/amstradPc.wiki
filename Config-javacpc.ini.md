@@ -1,4 +1,4 @@
-The *Amstrad PC* application requires the `javacpc.ini` configuration file from *JavaCPC* although it can be extended
+The *Amstrad PC* application requires the `javacpc.ini` configuration file from *JavaCPC* (with some optional extensions)
 
 
 ## Syntax
@@ -26,10 +26,16 @@ java -Djavacpc-ini-read="javacpc.ini" -Djavacpc-ini-write="javacpc.ini" ...
 
 ## Startup overrides
 
-One can override a configuration value in the startup command by setting a system property `javacpc.<key>=<value>`. For example to start the *Amstrad PC* in [entertainment mode](Run-modes#entertainment-mode) with audio muted, one could use
+One can override a configuration value in the startup command by setting a system property `javacpc.<key>=<value>`. For example, to start the *Amstrad PC* in [entertainment mode](Run-modes#entertainment-mode) with audio muted, one could use
 
 ```
 java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.mode="ENTERTAINMENT" -Djavacpc.audio="false" ...
+```
+
+To override the value only when the configuration file does not yet define a value for `key`, prepend the `value` with `??`. For example, to apply the classic browser style in [desktop mode](Run-modes#desktop-mode) when it has no style defined yet, one could use
+
+```
+java -Djavacpc-ini-read="javacpc.ini" -Djavacpc.program_browser.style.desktop="??classic" ...
 ```
 
 > Note: Startup overrides also persist to the *output configuration file*, when defined
