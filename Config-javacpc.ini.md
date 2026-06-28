@@ -54,7 +54,7 @@ Documented below are the settings (keys) that were added to support the extra [f
 
 Some general settings
 
-- `mode` (*DESKTOP*) The [run mode](Run-modes) of the application as either *DESKTOP*, *ENTERTAINMENT* or *JAVACPC*. The value may also be specified in lowercase
+- `mode` (*DESKTOP*) The [run mode](Run-modes) of the application as either "*DESKTOP*", "*ENTERTAINMENT*" or "*JAVACPC*". The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
 
 
@@ -98,7 +98,9 @@ Settings related to the [program repository](Program-repository) and how it is a
 
 Settings related to the [program browser](Features#program-browser)
 
-- `program_browser.style` (*classic*) The program browser style. For the moment only "*classic*" is available
+- `program_browser.startup_animation.control` (*DELAYED*) Controls when to show an animation at program browser startup, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
+- `program_browser.startup_animation.force_color` (*false*) When *true*, an animation at program browser startup will be rendered in color. When *false*, the color scheme follows the current monitor mode
+- `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
 - `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
 
 When the style is *classic*, the following settings apply
