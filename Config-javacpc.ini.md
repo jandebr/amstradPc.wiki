@@ -98,10 +98,10 @@ Settings related to the [program repository](Program-repository) and how it is a
 
 Settings related to the [program browser](Features#program-browser)
 
-- `program_browser.startup_animation.control` (*DELAYED*) Controls when to show an animation at program browser startup, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
-- `program_browser.startup_animation.force_color` (*false*) When *true*, an animation at program browser startup will be rendered in color. When *false*, the color scheme follows the current monitor mode
 - `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
 - `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
+- `program_browser.startup_animation.control` (*DELAYED*) Controls when to show an animation at program browser startup, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
+- `program_browser.startup_animation.force_color` (*false*) When *true*, an animation at program browser startup will be rendered in color. When *false*, the color scheme follows the current monitor mode
 
 When the style is *classic*, the following settings apply
 - `program_browser.classic.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
