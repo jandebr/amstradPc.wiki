@@ -108,6 +108,9 @@ When the style is *classic*, the following settings apply
 - `program_browser.classic.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
 - `program_browser.classic.theme.*` A group of settings defining visual properties of the program browser including colors
 
+When the style is *modern*, the following settings apply
+- `program_browser.modern.covers.show_featured_programs` (*true*) When *true*, the featured program of a folder is shown in that folder's cover image
+
 
 
 ### Basic program staging
