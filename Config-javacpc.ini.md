@@ -109,7 +109,7 @@ When the style is *classic*, the following settings apply
 - `program_browser.classic.theme.*` A group of settings defining visual properties of the program browser including colors
 
 When the style is *modern*, the following settings apply
-- `program_browser.modern.covers.show_featured_programs` (*true*) When *true*, the featured program of a folder is shown in that folder's cover image
+- `program_browser.modern.cover_images.show_featured_programs` (*true*) When *true*, the featured program of a folder is shown in that folder's cover image
 
 
 
