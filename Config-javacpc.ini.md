@@ -100,7 +100,7 @@ Settings related to the [program browser](Features#program-browser)
 
 - `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
 - `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
-- `program_browser.startup_animation.control` (*DELAYED*) Controls when to show an animation at program browser startup, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase. This setting is ignored by program browsers not featuring startup animations
+- `program_browser.startup_animation.control` (*DELAYED*) For program browsers that feature a startup animation, controls when to show the animation, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
 - `program_browser.startup_animation.force_color` (*false*) When *true*, an animation at program browser startup will be rendered in color. When *false*, the color scheme follows the current monitor mode
 
 When the style is *classic*, the following settings apply
@@ -110,6 +110,7 @@ When the style is *classic*, the following settings apply
 
 When the style is *modern*, the following settings apply
 - `program_browser.modern.cover_images.show_featured_programs` (*true*) When *true*, the featured program of a folder is shown in that folder's cover image
+- `program_browser.modern.outlines.border_clipping_fix` (*true*) When *true*, prevents the clipping of outline borders, a visual artefact observed on some displays
 
 
 
@@ -118,9 +119,9 @@ When the style is *modern*, the following settings apply
 Settings related to the [staging](Basic-program-staging) of Basic source code programs
 
 - `basic_staging.enable` (*true*) When *true*, enables the emulation of file IO instructions in Basic source code programs. This is a global setting that can be overridden by individual programs via their [program metadata](Program-metadata)
-- `basic_staging.delayFileOperations` (*true*) When *true*, file IO instructions are artificially delayed for a more authentic reproduction (for example, binary loading a screen image block by block into the graphics memory)
+- `basic_staging.delay_file_operations` (*true*) When *true*, file IO instructions are artificially delayed for a more authentic reproduction (for example, binary loading a screen image block by block into the graphics memory)
 - `basic_staging.minify.level` (*2*) The minification level used to reduce the Basic source code after staging expansion. Higher values change the original source code more substantially. The value range is from 0 (no minification) to 10 (maximum minification)
-- `basic_staging.minify.printStats` (*false*) When *true*, minification statistics (before vs after) are logged
+- `basic_staging.minify.print_stats` (*false*) When *true*, minification statistics (before vs after) are logged
 
 
 
