@@ -20,12 +20,12 @@ Examples
 
 ## Custom displays
 
-![Amstrad Colors display](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Colors.png)
+![Amstrad colors viewer](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Colors.png)
 
 To add a custom display rendered in Java code, follow these steps
 
 1. Implement the display as a class that implements [AmstradAlternativeDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradAlternativeDisplaySource.java) or for convenience, extend from one of its (abstract) subclasses
-    - By extending [AmstradWindowDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradWindowDisplaySource.java), some common UI elements are available for example a title bar and a *close* button. The abstract class also provides some convenience rendering methods, including modal windows
+    - By extending [AmstradWindowDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradWindowDisplaySource.java), some common UI elements are available for example a title bar featuring a *refresh* and a *close* button. The abstract class also provides some convenience rendering methods, including modal windows
     - By extending [AmstradEmulatedDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/source/AmstradEmulatedDisplaySource.java) (such as `AmstradWindowDisplaySource`), one can emulate drawing operations in the traditional Basic graphics language so the look is consistent with the native *Amstrad PC* screen. This is achieved using an instance of [AmstradDisplayCanvas](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/display/AmstradDisplayCanvas.java) that is passed for example in the abstract method `renderContent(AmstradDisplayCanvas canvas)`
 2. Show (open) the display using the method `swapDisplaySource(AmstradAlternativeDisplaySource displaySource)` from [AmstradMonitor](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/pc/monitor/AmstradMonitor.java), passing an instance of the display as the argument
     - This could be triggered from a [custom menu action](#menu-actions) for example
@@ -36,6 +36,7 @@ To add a custom display rendered in Java code, follow these steps
 Examples
 - [AmstradSystemColorsDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/colors/AmstradSystemColorsDisplaySource.java)
 - [BasicMemoryDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/memory/BasicMemoryDisplaySource.java)
+- [BasicSymbolsDisplaySource](https://github.com/jandebr/amstradPc/blob/main/src/org/maia/amstrad/gui/symbols/BasicSymbolsDisplaySource.java)
 
 
 

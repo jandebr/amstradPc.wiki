@@ -89,6 +89,24 @@ In fullscreen mode and depending on available space, the keyboard will be shown 
 
 
 
+## Viewers
+
+In [desktop mode](Run-modes#desktop-mode), a number of viewers are available from the `Emulator` menu
+
+Example viewers are
+- `Amstrad Colors` Displays the native *Amstrad PC* color palette
+- `Basic Memory 64K` Displays the Basic runtime's memory usage and custom variables
+- `Basic Symbols` Displays the Basic symbols, both system-defined and custom symbols
+
+![Amstrad colors viewer](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Colors.png)
+
+![Basic memory viewer](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Basic-Memory.png)
+
+![Basic symbols viewer](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Basic-Symbols.png)
+
+
+
+
 ## Run modes
 
 The *Amstrad PC* can be launched in so-called *run modes*. A *run mode* fits a specific purpose and comes with a corresponding look & feel
