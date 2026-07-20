@@ -94,7 +94,7 @@ In fullscreen mode and depending on available space, the keyboard will be shown 
 In [desktop mode](Run-modes#desktop-mode), a number of viewers are available from the `Emulator` menu
 
 Example viewers are
-- `Amstrad Colors` Displays the native *Amstrad PC* color palette
+- `Amstrad Colors` Displays the monitor's native color palette
 - `Basic Memory 64K` Displays the Basic runtime's memory usage and custom variables
 - `Basic Symbols` Displays the Basic symbols, both system-defined and custom symbols
 
