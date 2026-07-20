@@ -3,13 +3,17 @@ Welcome to the *Amstrad PC* wiki
 
 ## Introduction
 
-The *Amstrad PC* is a fork of the *JavaCPC* emulator with enhancements for playing a collection of Basic program files
+The *Amstrad PC* is a fork of the *JavaCPC* emulator, enhanced to browse and play Basic program files
 
 The software is created using the Java Development Kit (JDK) 9 and is compatible with JRE/JDK 9 or higher
 
 ![AmstradPC GT65 emulator](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-GT65.png)
 
 ![AmstradPC CTM644 emulator](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-CTM644.png)
+
+![Integrated program browser, classic style](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
+
+![Integrated program browser, modern style](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Modern.png)
 
 
 
@@ -29,18 +33,18 @@ The software is created using the Java Development Kit (JDK) 9 and is compatible
 
 *Amstrad PC* provides several enhancements over *JavaCPC* / *JEMU*
 
+- Multiple run modes (desktop, entertainment, javacpc)
 - Modern keyboard mapping
 - Onscreen keyboard
 - Onscreen popup menu
 - Onscreen program info
 - Joystick support (Xbox, PlayStation,...)
-- Integrated program browser
-- Multiple run modes
+- Integrated program browser in different styles
+- Integrated viewers (colors, memory, variables, symbols)
+- Basic IO against the host filesystem
 - Programmer friendly
 	- Modular API
-	- Custom Java AWT displays
-	- Basic memory insights
-	- Basic IO against the host filesystem
+	- Custom Java (emulated) displays
 	- Locomotive Basic parser, compiler and decompiler written in Java
 - Performance enhancements
 	- Instant loading and saving of Basic programs
@@ -48,8 +52,6 @@ The software is created using the Java Development Kit (JDK) 9 and is compatible
 - Stability enhancements and bug fixes
 
 For more information see the [Features](Features) documentation
-
-![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
 
 
 
@@ -63,9 +65,9 @@ To get started
 
 Alternatively, one can distribute *Amstrad PC* to end user computers using [getdown](https://github.com/threerings/getdown) as detailed in the [distribution](Distribute-using-getdown) documentation
 
-A *getdown distribution* may ship with a (managed) collection of Basic program files. It is *managed* so not intended to make local changes as these will get overridden upon update
+A *getdown distribution* may ship with a managed collection of Basic program files. It is *managed* so not intended to make local changes as these will get overridden upon update
 
-To setup your own (local) program collection, see the [repository](Program-repository) documentation
+To setup your own *local* program collection, see the [repository](Program-repository) documentation
 
 
 

@@ -3,17 +3,17 @@ This page highlights a selection of *Amstrad PC* features
 
 ## Program Browser
 
-![Integrated program browser](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
-
 The integrated *program browser* is designed to navigate through a collection (*repository*) of programs, inspect programs before loading or running. For more details see [program repository](Program-repository) and [program metadata](Program-metadata)
 
 The browser can be accessed at any time by pressing `Ctrl-B` (also available from the `File` or popup menu). When starting *Amstrad PC* in [entertainment mode](Run-modes#entertainment-mode), the browser shows up as the home screen
 
-To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the program collection. You can also choose an alternate navigation by nested facets (as opposed to nested folders) and filter by search
 
-![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Setup.png)
 
-To navigate in the browser, the keyboard or `Joystick 0` can be used (see [joysticks](#joysticks))
+### Classic browser
+
+![Integrated program browser, classic style](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Menu.png)
+
+To navigate in the classic browser, the keyboard or `Joystick 0` can be used (see [joysticks](#joysticks))
 - `Arrow keys` (or `Numpad` `8`, `2`, `4`, `6`) or the assigned `Joystick navigation` to go up, down, left and right
 - `Page Up` to quickly go up a list
 - `Page Down` to quickly go down a list
@@ -43,6 +43,24 @@ When navigating to a program and pressing `Enter`, a *program menu* pops up that
 Instead of entering the *program menu*, there are keyboard shortcuts for some of the menu options (when available)
 - `Ctrl+F1` for showing the program information
 - `SPACE` for running the program
+
+
+
+### Modern browser
+
+![Integrated program browser, modern style](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Modern.png)
+
+The modern browser is most suited for browsing and playing programs in the [entertainment mode](Run-modes#entertainment-mode). It does not feature a `Load` or `File refs` option found in the classic browser.
+
+Navigation in the modern browser is intuitive. Either the keyboard or the `Joystick 0` can be used (see [joysticks](#joysticks))
+
+
+
+### Browser setup
+
+To configure the browser, enter the *browser setup* panel by pressing `Ctrl+Shift-B` (also available from the `File` or popup menu). Most importantly this is where you can set the *home folder* for the program collection. You can also select a browser style (classic or modern), choose an alternate navigation by nested facets (as opposed to nested folders) and filter by search
+
+![Program browser setup](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-Program-Browser-Setup.png)
 
 
 

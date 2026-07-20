@@ -4,7 +4,9 @@ When a Basic program is `run` from the [program browser](Features#program-browse
 
 - When a program ends, instead of entering the Basic prompt, one returns to the program browser
     > In the program browser, one can still go back to the Basic prompt using the `Return` menu option, except in [entertainment mode](Run-modes#entertainment-mode) where this option is not available
-- When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setups are needed (see [Basic IO](#basic-io) below)
+- When a program contains IO instructions, they are implemented against the native file system. No disc images or disc setups are needed (see [Basic IO](#basic-io) below). This also allows a seamless transitioning between running programs using the Basic `CHAIN` or `RUN` instructions
+- Joystick polling in Basic programs is greatly improved through a method called *direct joystick*
+    > Note that *direct joystick* is not compatible with the alternative joystick operation from the keyboard
 
 
 
