@@ -56,6 +56,8 @@ Some general settings
 
 - `mode` (*DESKTOP*) The [run mode](Run-modes) of the application as either "*DESKTOP*", "*ENTERTAINMENT*" or "*JAVACPC*". The value may also be specified in lowercase
 - `current_dir` (*.*) The path of the most recently used folder for loading and saving files. When empty or missing, defaults to the *current user folder*
+- `console` (*true*) When *true*, logs are available from the [System Logs](Features#system-logs) window
+- `console.file` (*""*) The path to the file where to output console logs. When empty, logs are output on *stdout* and *stderr*
 
 
 
