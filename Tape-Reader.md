@@ -27,4 +27,4 @@ Integrated code and metadata editor
 Follow these steps to start using *Amstrad Tape Reader*
 
 1. Download the project sources from [github](https://github.com/jandebr/amstradPc)
-2. From the parent directory, run `java -Xmx1024m -Djava.library.path=system/jinput -jar deploy/amstradPc.jar org.maia.amstrad.tape.TapeReaderMain`
+2. From the parent directory, run `java -Xmx1024m -Djava.library.path=system/jinput -cp deploy/amstradPc.jar org.maia.amstrad.tape.TapeReaderMain`
