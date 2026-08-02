@@ -15,15 +15,18 @@ Integrated code and metadata editor
 ![screenshot](https://github.com/jandebr/amstradPc/blob/main/resources/images/amstradpc/AmstradPC-TapeReader-Code-Editor.png)
 
 
-## WAV file assumptions
+
+## WAV file specs
+Audio files need to be in WAV format and have the following specs:
 * Single audio channel (**mono track**)
-* The audio sample size is **16-bit**
+* The sample rate is **48 kHz or more**
+* The sample size is **16-bit**
     * stored as 2's-complement signed integers, ranging from -32768 to 32767
     * byte ordering is little-endian
 
+
     
 ## Getting started
-
 Follow these steps to start using *Amstrad Tape Reader*
 
 1. Download the project sources from [github](https://github.com/jandebr/amstradPc)
