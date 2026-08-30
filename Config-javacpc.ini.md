@@ -71,7 +71,7 @@ Settings to tweak the (display) performance
 - `lowperformance.allow_bilinear` (*false*) When *true*, the setting `bilinear` can be toggled when `lowperformance` is set to *true*
 - `images.cache_capacity` (*20*) The maximum number of images to keep in memory cache
 - `display.booster` (*true*) When *true*, the display *vSync* rate is monitored for degradation (this happens on some systems for reasons yet unknown) and an attempt is made to restore it automatically
-- `display.render.maxfps` (*50* or *25* when `lowperformance` is *true*) The maximum display render rate, in frames per second
+- `display.render.maxfps` (*50* ; *25* when `lowperformance` is *true*) The maximum display render rate, in frames per second
 - `display.render.delegate` (*canvas*) The display render strategy, being either "*classic*", "*staged*" or "*canvas*". One can experiment with these alternative rendering strategies, which may trade off rendering quality for performance. Performance can be inspected by enabling *Onscreen system info* in the monitor settings
 
 When `display.render.delegate` is *canvas*, the following settings apply
@@ -102,7 +102,7 @@ Settings related to the [program browser](Features#program-browser)
 
 - `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
 - `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
-- `program_browser.startup_animation.control` (*DELAYED*) For program browsers that feature a startup animation, controls when to show the animation, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
+- `program_browser.startup_animation.trigger` (*DELAYED*) For program browsers that feature a startup animation, defines when the animation is triggered, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
 
 When the style is *classic*, the following settings apply
 - `program_browser.classic.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
