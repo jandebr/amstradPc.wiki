@@ -36,7 +36,7 @@ A better support for HDMI comes with the Arch Linux ARM distros from [Archdroid]
 - `lowperformance.allow_scanlines` set to *true*
 - `lowperformance.allow_bilinear` set to *true*
 - `display.render.delegate` set to *canvas*
-- `display.render.canvas.maxfps` set to *25* (optional, to give the CPU some slack as it heats up quickly)
+- `display.render.maxfps` set to *25* (optional, to give the CPU some slack as it heats up quickly)
 
 > It seems there is not much use of GPU hardware optimization by OpenJDK in this setup (especially antialiasing / image smoothing proved problematic). This makes the *classic* rendering strategy (the one employed by *JavaCPC*) not a viable option. The *canvas* rendering strategy on the other hand is optimized in software and more heavy on CPU but Odroid's multi-core CPU is well equiped to handle that
 
