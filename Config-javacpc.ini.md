@@ -101,11 +101,11 @@ Settings related to the [program repository](Program-repository) and how it is a
 Settings related to the [program browser](Features#program-browser)
 
 - `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
-- `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
-- `program_browser.cover_images.folders` (*repository*) The cover image to show for folders in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)), "*featured*" (featured program inside the folder) or "*none*" (some browsers may autogenerate a cover image in this case)
-- `program_browser.cover_images.folders.<style>` (*featured* for "modern" style) Overrides the general `program_browser.cover_images.folders` for a specific program browser style being either "*classic*" or "*modern*"
-- `program_browser.cover_images.programs` (*repository*) The cover image to show for programs in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)) or "*none*" (some browsers may autogenerate a cover image in this case)
-- `program_browser.cover_images.programs.<style>` (*""*) Overrides the general `program_browser.cover_images.programs` for a specific program browser style being either "*classic*" or "*modern*"
+- `program_browser.style.<mode>` (*""*) Overrides the general setting `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
+- `program_browser.cover_images.folders` (*repository*) The cover image to show for folders in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)), "*featured*" (featured program inside the folder) or "*none*" (some browsers may autogenerate a placeholder image in this case)
+- `program_browser.cover_images.folders.<style>` (*featured* for "*modern*" style) Overrides the general setting `program_browser.cover_images.folders` for a specific program browser style being either "*classic*" or "*modern*"
+- `program_browser.cover_images.programs` (*repository*) The cover image to show for programs in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)) or "*none*" (some browsers may autogenerate a placeholder image in this case)
+- `program_browser.cover_images.programs.<style>` (*""*) Overrides the general setting `program_browser.cover_images.programs` for a specific program browser style being either "*classic*" or "*modern*"
 - `program_browser.startup_animation.trigger` (*DELAYED*) For program browsers that feature a startup animation, defines when the animation is triggered, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
 
 When the style is *classic*, the following settings apply
@@ -134,4 +134,4 @@ Settings related to powering off the *Amstrad PC*
 
 - `poweroff.animate.message` (*"Goodbye"*) The message shown in animation when powering off. Alternative messages can be concatenated using the pipe character ('|') as the message separator. The animation also provides a delay allowing the configured *system command* (see next) to be cancelled by pressing `Shift-Esc`. The animation may be cancelled while still executing the *system command* by pressing just `Esc`
 - `poweroff.command` (*""*) A host *system command* to be executed when powering off, for example a shell script or executable
-- `poweroff.command.<mode>` (*""*) Overrides the general `poweroff.command` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
+- `poweroff.command.<mode>` (*""*) Overrides the general setting `poweroff.command` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
