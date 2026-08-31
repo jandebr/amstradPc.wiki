@@ -95,7 +95,7 @@ To make this work, all the items in a folder must conform to this naming convent
 
 ### Cover images
 
-A program repository can contain *cover images* for programs (see [program metadata](Program-metadata)) and/or folders. The available display area for cover images measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
+A program repository can contain *cover images* for programs (see [program metadata](Program-metadata)) and/or folders. The available display area for cover images in the classic [program browser](Features#program-browser) measures 320 pixels wide by 368 pixels high. Larger images will be downscaled to fit the area. Smaller images will be centered inside the area
 
 
 
