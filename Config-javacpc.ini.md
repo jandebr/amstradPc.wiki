@@ -102,15 +102,17 @@ Settings related to the [program browser](Features#program-browser)
 
 - `program_browser.style` (*classic*) The program browser style as either "*classic*" or "*modern*"
 - `program_browser.style.<mode>` (*""*) Overrides the general `program_browser.style` for a specific [run mode](Run-modes) being either "*desktop*", "*entertainment*" or "*javacpc*"
+- `program_browser.cover_images.folders` (*repository*) The cover image to show for folders in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)), "*featured*" (featured program inside the folder) or "*none*" (some browsers may autogenerate a cover image in this case)
+- `program_browser.cover_images.folders.<style>` (*featured* for "modern" style) Overrides the general `program_browser.cover_images.folders` for a specific program browser style being either "*classic*" or "*modern*"
+- `program_browser.cover_images.programs` (*repository*) The cover image to show for programs in the program browser, as either "*repository*" (sourced from the [program repository](Program-repository)) or "*none*" (some browsers may autogenerate a cover image in this case)
+- `program_browser.cover_images.programs.<style>` (*""*) Overrides the general `program_browser.cover_images.programs` for a specific program browser style being either "*classic*" or "*modern*"
 - `program_browser.startup_animation.trigger` (*DELAYED*) For program browsers that feature a startup animation, defines when the animation is triggered, as either "*ALWAYS*", "*NEVER*" or "*DELAYED*". The value may also be specified in lowercase
 
 When the style is *classic*, the following settings apply
-- `program_browser.classic.cover_images.show` (*true*) When *true*, cover images are shown inside the program browser
 - `program_browser.classic.mini_info.show` (*true*) When *true*, some information about the currently selected program is shown while browsing
 - `program_browser.classic.theme.*` A group of settings defining visual properties of the program browser including colors
 
 When the style is *modern*, the following settings apply
-- `program_browser.modern.cover_images.show_featured_programs` (*true*) When *true*, the featured program of a folder is shown in that folder's cover image
 - `program_browser.modern.outlines.border_clipping_fix` (*true*) When *true*, prevents the clipping of outline borders, a visual artefact observed on some displays
 
 
